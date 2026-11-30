@@ -2204,6 +2204,69 @@
           "url": "https://es.euronews.com/2026/10/30/italia-lidera-la-inflacion-de-octubre-entre-alemania-francia-y-espana"
         }
       ]
+    },
+    {
+      "id": "pp-vox-privatizar-publico",
+      "claim": "PP y Vox van a privatizar la sanidad, las pensiones, las ayudas y las becas",
+      "verdict": "prediccion",
+      "summary": "Es una predicción sobre un Gobierno que aún no existe, así que no puede ser cierta ni falsa hoy. Lo comprobable es qué dicen los programas: ninguno de los dos que hemos revisado propone privatizar la sanidad pública; el de Vox sí amplía la colaboración con la privada, y en Extremadura, donde gobiernan juntos, la oposición habla de «privatización encubierta».",
+      "facts": [
+        "Vox propone reconocer la colaboración con el sector privado como herramienta complementaria para reducir demoras, con criterios de transparencia y control del gasto, y excluir de la asistencia pública ordinaria a los extranjeros en situación irregular (salvo urgencias graves o vitales).",
+        "El PP propone un pacto de Estado por la sanidad pública, un plan contra las listas de espera y al menos 4.500 médicos más en Atención Primaria; en el resumen revisado no aparece ninguna privatización de sanidad, pensiones o servicios sociales.",
+        "Según el resumen del programa del PP, las pensiones seguirían revalorizándose con el IPC; algunas medidas sobre mayores quedaron reservadas para la campaña.",
+        "En las cuentas de Extremadura para 2026 (gobierno de PP y Vox), las partidas de derivación a la privada suben a 15,9 millones (Paracelso) y 14,5 millones (Galeno), frente a 6,4 y 5,2 millones en 2023 según el PSOE. PSOE y Unidas por Extremadura lo llaman «privatización encubierta»; el PP lo niega.",
+        "Sobre pensiones, Maldita recoge que el modelo mixto de Vox no es una privatización total (ver ficha «Vox quiere privatizar las pensiones»).",
+        "No hemos encontrado en las fuentes consultadas propuestas concretas sobre privatizar becas."
+      ],
+      "date": "2026-11-30",
+      "topics": [
+        "sanidad",
+        "pensiones"
+      ],
+      "about": [
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "privatizar",
+        "privatizacion",
+        "privatizar sanidad",
+        "sanidad publica",
+        "servicios publicos",
+        "lo publico",
+        "acabar con lo publico",
+        "becas",
+        "ayudas",
+        "pensiones",
+        "pp y vox"
+      ],
+      "sources": [
+        {
+          "name": "Redacción Médica: sanidad en el programa de Vox",
+          "url": "https://www.redaccionmedica.com/politica/20261112/vox-propone-una-tarjeta-sanitaria-unica-mas-colaboracion-publico-privada-poner-fin-al-turismo-sanitario/365019_0.html"
+        },
+        {
+          "name": "Europa Press (vía Diario Estrategia): sanidad en el programa del PP",
+          "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/6086068/pp-promete-pacto-estado-sanidad-publica-reducir-listas-espera-e-incorporar-4500-medicos-ap"
+        },
+        {
+          "name": "Demócrata: programa del PP",
+          "url": "https://www.democrata.es/elecciones-generales-espana/programa-electoral-pp-29n-propuestas/"
+        },
+        {
+          "name": "elDiario.es: presupuestos de Extremadura",
+          "url": "https://www.eldiario.es/extremadura/politica/presupuestos-pp-vox-extremadura-triplican-fondos-derivaciones-sanidad-privada_1_13294835.amp.html"
+        },
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ],
+      "realData": {
+        "value": "15,9 M€ + 14,5 M€",
+        "detail": "Partidas de derivación a la sanidad privada (Paracelso y Galeno) en los presupuestos extremeños de 2026, frente a 6,4 M€ y 5,2 M€ en 2023 según el PSOE. Es un dato autonómico, no del programa nacional.",
+        "source": "https://www.eldiario.es/extremadura/politica/presupuestos-pp-vox-extremadura-triplican-fondos-derivaciones-sanidad-privada_1_13294835.amp.html"
+      }
     }
   ]
 }
