@@ -2267,6 +2267,63 @@
         "detail": "Partidas de derivación a la sanidad privada (Paracelso y Galeno) en los presupuestos extremeños de 2026, frente a 6,4 M€ y 5,2 M€ en 2023 según el PSOE. Es un dato autonómico, no del programa nacional.",
         "source": "https://www.eldiario.es/extremadura/politica/presupuestos-pp-vox-extremadura-triplican-fondos-derivaciones-sanidad-privada_1_13294835.amp.html"
       }
+    },
+    {
+      "id": "lightyear-bezana",
+      "claim": "PP y Vox censuraron una película de niños (Disney, Toy Story o princesas) por tener personajes LGTBI",
+      "verdict": "contexto",
+      "summary": "Hay un caso documentado y concreto: en julio de 2023, el gobierno municipal de PP y Vox de Santa Cruz de Bezana (Cantabria) retiró del cine de verano la película infantil «Lightyear», derivada de Toy Story, que incluye un beso entre dos mujeres. Pero es un único ayuntamiento, no una decisión de los partidos en general, y no es una película de princesas Disney. Las fuentes consultadas no recogen una explicación oficial del motivo: la relación con el beso es la que atribuyen los medios.",
+      "facts": [
+        "La decisión fue de la concejalía de Cultura de Santa Cruz de Bezana, dirigida por Manuela Bolado (Vox), con el visto bueno de la alcaldesa Carmen Pérez Tejedor (PP), según 3Cat. Gobiernan en coalición.",
+        "La película retirada es «Lightyear» (Disney), que cuenta el origen del personaje Buzz de Toy Story y tiene una escena con un beso entre dos mujeres. La proyección estaba prevista para el 7 de julio de 2023 y se sustituyó por «Los tipos malos», según la prensa citada.",
+        "Ni eldiario.es, ni El Salto ni Ondavasca recogen una explicación oficial del ayuntamiento sobre el motivo; los medios vinculan la retirada con la escena del beso.",
+        "La alcaldesa calificó la polémica de «ficticia» y de «campaña de acoso», según Ondavasca. El colectivo LGTBI y el PSOE la llamaron censura. En esa fuente no consta que se rectificara la decisión.",
+        "No hemos encontrado en estas fuentes casos de retirada de películas de princesas Disney ni de otras películas de Toy Story por parte de PP o Vox.",
+        "eldiario.es recoge otros casos distintos de contenido con temática LGTBI, como el veto en Valdemorillo (Madrid) a una versión teatral de «Orlando»; Vox dijo allí que no había nada contratado."
+      ],
+      "date": "2026-11-30",
+      "topics": [
+        "derechos",
+        "cultura"
+      ],
+      "about": [
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "lightyear",
+        "toy story",
+        "princesas disney",
+        "disney",
+        "pelicula de ninos",
+        "pelicula infantil",
+        "personajes lgtbi",
+        "lgtbi",
+        "beso",
+        "dos mujeres",
+        "bezana",
+        "censura",
+        "cine de verano",
+        "buzz"
+      ],
+      "sources": [
+        {
+          "name": "El Salto: PP y Vox retiran una película en Bezana",
+          "url": "https://www.elsaltodiario.com/actualidad-lgtbiq+/censura-continua-pp-vox-prohiben-una-pelicula-bezana-un-beso-dos-mujeres"
+        },
+        {
+          "name": "3Cat: un ayuntamiento de PP y Vox retira «Lightyear»",
+          "url": "https://www.3cat.cat/3catinfo/un-ajuntament-de-pp-i-vox-censura-la-pellicula-lightyear-on-surt-un-peto-lesbic/noticia/3238549/"
+        },
+        {
+          "name": "Ondavasca: protesta en Bezana por la retirada de «Lightyear»",
+          "url": "https://www.ondavasca.com/decenas-de-personas-se-besan-en-bezana-contra-la-retirada-del-film-lightyear/"
+        },
+        {
+          "name": "elDiario.es: Vox y los contenidos culturales LGTBI",
+          "url": "https://www.eldiario.es/politica/vox-inicia-cruzada-instituciones-producciones-culturalescontenido-lgtbi_1_10347243.html"
+        }
+      ]
     }
   ]
 }
