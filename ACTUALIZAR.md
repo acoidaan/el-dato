@@ -1,0 +1,41 @@
+# Cómo se actualiza El dato
+
+Cada mañana una tarea automática revisa los verificadores y, si hay algo nuevo, abre un pull request en una rama `actualizacion/AAAA-MM-DD`. Nada se publica sin que alguien lo apruebe y lo fusione en `main`.
+
+Si no hay nada nuevo, no se abre ningún PR.
+
+## Qué buscar
+
+En este orden, solo lo publicado desde la fecha de `updated` en `data/claims.json`:
+
+1. Maldita: recopilación de bulos del 29N, la Buloteca y sus investigaciones (maldita.es).
+2. Newtral: sección «Comprobado 29N» (newtral.es).
+3. EFE Verifica y la alianza Comprobado (comprobado.es).
+4. Verificat (verificat.cat).
+5. Fuentes oficiales para datos: Ministerio del Interior (resultados), Junta Electoral Central, INE, BOE.
+
+Además, revisar si alguna verificación existente ha cambiado: casos `abierto` que ya tengan veredicto, resultados provisionales que pasen a definitivos tras el escrutinio general del 4 de diciembre, o una fuente que haya rectificado.
+
+## Reglas para escribir una ficha
+
+- **Solo hechos que estén en una fuente enlazada.** Si un dato no aparece en ninguna fuente, no se escribe.
+- **Se verifica todo, venga de donde venga.** Bulos contra cualquier partido, contra el Gobierno o contra el sistema electoral entran por igual. No se descarta un bulo porque perjudique a un lado concreto.
+- **El veredicto describe la afirmación, no al partido.** Se usa uno de: `falso`, `enganoso`, `sin-pruebas`, `contexto`, `cierto`, `prediccion`, `abierto`.
+- **Las predicciones no reciben un falso ni un cierto.** «Vamos a perder derechos» o «van a privatizar la sanidad» son `prediccion`: la ficha enseña qué dicen los programas y qué está documentado.
+- **Las opiniones no se verifican.** Si la frase es una valoración («es una vergüenza»), no se hace ficha.
+- **Redacción propia.** Se resume con palabras propias, sin copiar párrafos de las fuentes. Las citas literales, cortas y solo si la frase exacta importa.
+- **Tono neutro.** Sin adjetivos sobre partidos ni personas.
+- `about` lista los actores implicados: quien hace la afirmación y a quien señala o perjudica (`PP`, `PSOE`, `Vox`, `Sumar/izquierda`, `Sistema electoral`, `Migrantes`…), para que el balance de la portada sea honesto.
+- `keywords`: palabras que la gente usaría al contarlo, incluidas las coloquiales. Si hace falta, añadir sinónimos a `data/synonyms.json`.
+- Si una ficha entra en la cronología, se añade el evento en `data/timeline.json`, en orden.
+
+## Antes de abrir el PR
+
+```sh
+node scripts/validate.mjs
+node scripts/search-test.mjs
+```
+
+Añadir a `scripts/search-test.mjs` al menos una frase coloquial por cada ficha nueva y comprobar que la encuentra. Actualizar `updated` en `data/claims.json`.
+
+El PR lleva en la descripción la lista de fichas nuevas o cambiadas, con su veredicto y su fuente principal, para que se pueda revisar en dos minutos.

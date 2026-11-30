@@ -1,0 +1,32 @@
+{
+  "_info": "Cada grupo junta palabras que la gente usa para lo mismo. El buscador trata como equivalentes las palabras de un mismo grupo. Escríbelas sin tildes y en minúscula.",
+  "groups": [
+    ["papeleta", "papeletas", "boleta", "boletas", "sobre", "sobres", "voto nulo", "nulo", "nulas", "tachar", "tachado", "tachaduras"],
+    ["fraude", "pucherazo", "trampa", "trampas", "robo", "robado", "robar", "amanar", "amanado", "manipular", "manipulado", "chanchullo", "tongo", "fraudulento"],
+    ["correo", "correos", "cartero", "carteros", "postal", "por correo"],
+    ["voto", "votos", "votar", "votacion", "votando", "votado", "urna", "urnas", "colegio electoral", "mesa", "mesas"],
+    ["recuento", "escrutinio", "contar", "conteo", "actas", "acta", "resultados", "resultado"],
+    ["encuesta", "encuestas", "sondeo", "sondeos", "cis", "estimacion", "pronostico"],
+    ["aborto", "abortar", "interrupcion del embarazo", "embarazo"],
+    ["trans", "transexual", "transexuales", "lgtbi", "lgtb", "gays", "gay", "lesbianas", "autodeterminacion", "genero"],
+    ["memoria", "memoria democratica", "memoria historica", "franco", "franquismo", "concordia", "fosas"],
+    ["pensiones", "pension", "jubilacion", "jubilados", "pensionistas", "abuelos"],
+    ["mayores", "ancianos", "residencias", "residencia", "abuelos"],
+    ["inmigrantes", "inmigracion", "migrantes", "extranjeros", "pateras", "ilegales", "irregulares", "menas", "moros", "magrebies", "musulmanes", "musulmana", "hiyab", "velo"],
+    ["nacionalidad", "nacionalizados", "nacionalizar", "papeles", "ley de nietos", "nietos", "ciudadania"],
+    ["censo", "empadronados", "empadronamiento", "padron", "tarjeta censal", "muertos", "fallecidos", "difuntos"],
+    ["derechos", "retroceso", "retroceder", "retrocesos", "recortes", "perder", "quitar", "quitaran", "derogar", "derogacion"],
+    ["ia", "inteligencia artificial", "falso video", "montaje", "fake", "deepfake", "generado", "trucado", "editado"],
+    ["violaciones", "agresiones sexuales", "violadores", "solo si es si", "abusos"],
+    ["sanidad", "hospitales", "sanidad publica", "medicos"],
+    ["economia", "pib", "crecimiento", "paro", "empleo"],
+    ["movil", "moviles", "telefono", "dispositivos", "dni digital", "qr", "tablet"],
+    ["mordaza", "ley mordaza", "protestas", "manifestaciones", "desordenes publicos"],
+    ["pp", "populares", "feijoo", "tellado", "ayuso", "genova"],
+    ["psoe", "socialistas", "sanchez", "pedro sanchez", "ferraz", "moncloa", "gobierno"],
+    ["vox", "abascal", "ultraderecha", "extrema derecha"],
+    ["sumar", "frente amplio", "colau", "podemos", "izquierda"],
+    ["amnistia internacional", "ong", "derechos humanos"],
+    ["mayoria", "mayoria absoluta", "escanos", "diputados", "ganar", "ganado", "gana", "quien gana"]
+  ]
+}

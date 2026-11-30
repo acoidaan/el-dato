@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El dato · Bulos y verificaciones del 29N</title>
+  <meta name="description" content="Escribe lo que te han contado sobre las elecciones del 29N y mira qué dicen los datos, con fuentes enlazadas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#buscar">Ir al buscador</a>
+
+  <header class="site">
+    <a class="brand" href="./" aria-label="El dato, inicio">
+      <span class="brand-mark" aria-hidden="true">¿y el</span>
+      <span class="brand-word">dato?</span>
+    </a>
+    <nav aria-label="Secciones">
+      <a href="#buscar">Buscar</a>
+      <a href="#cronologia">Cronología</a>
+      <a href="#balance">Balance</a>
+      <a href="#metodo">Cómo verificamos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="buscar" aria-labelledby="hero-title">
+      <h1 id="hero-title">¿Qué te han contado?</h1>
+      <p class="hero-lede">Escríbelo como te llegó: por WhatsApp, en la cola del súper o en la cena. Te enseñamos qué dicen los datos sobre las elecciones del 29N, con las fuentes para que lo compruebes tú.</p>
+
+      <form class="ask" role="search" id="ask-form">
+        <label for="q" class="visually-hidden">Lo que te han contado</label>
+        <div class="slip">
+          <input id="q" name="q" type="search" autocomplete="off" spellcheck="true"
+                 placeholder="Por ejemplo: pasó algo raro con unas papeletas">
+          <button type="submit">Comprobar</button>
+        </div>
+      </form>
+
+      <div class="tries" aria-label="Ejemplos de búsqueda">
+        <span>Prueba con</span>
+        <button type="button" data-try="dicen que hubo pucherazo con el voto por correo">pucherazo con el voto por correo</button>
+        <button type="button" data-try="vox va a quitar el aborto">Vox va a quitar el aborto</button>
+        <button type="button" data-try="vamos a perder derechos">vamos a perder derechos</button>
+        <button type="button" data-try="los moros votando en el consulado">vídeo de gente votando en un consulado</button>
+        <button type="button" data-try="una encuesta daba ganador al psoe">una encuesta daba ganador al PSOE</button>
+      </div>
+    </section>
+
+    <section class="results" aria-labelledby="results-title">
+      <div class="results-head">
+        <h2 id="results-title">Todas las verificaciones</h2>
+        <p id="results-count" class="count" aria-live="polite"></p>
+      </div>
+
+      <fieldset class="filters">
+        <legend class="visually-hidden">Filtrar por veredicto</legend>
+        <div id="verdict-filters" class="chips"></div>
+        <label class="topic">
+          <span>Tema</span>
+          <select id="topic-filter"></select>
+        </label>
+      </fieldset>
+
+      <ol id="claims" class="claims"></ol>
+      <p id="empty" class="empty" hidden>
+        No tenemos nada verificado que encaje con eso. Prueba con otras palabras o busca en
+        <a href="https://maldita.es/buloteca/">la Buloteca de Maldita</a> y en
+        <a href="https://www.newtral.es/">Newtral</a>. Si nadie lo ha verificado, desconfía hasta que alguien aporte una fuente.
+      </p>
+    </section>
+
+    <section class="timeline-sec" id="cronologia" aria-labelledby="tl-title">
+      <h2 id="tl-title">Del cierre del censo al escrutinio</h2>
+      <p class="sec-lede">Qué pasó, cuándo, y qué bulos circularon alrededor de cada momento.</p>
+      <ol id="timeline" class="timeline"></ol>
+    </section>
+
+    <section class="balance" id="balance" aria-labelledby="bal-title">
+      <h2 id="bal-title">Balance</h2>
+      <p class="sec-lede">Una web de verificación se mide por si verifica a todo el mundo. Aquí está el reparto de lo publicado, para que lo juzgues tú.</p>
+      <div class="bal-grid">
+        <figure>
+          <figcaption>Veredictos</figcaption>
+          <div id="bal-verdicts" class="bars"></div>
+        </figure>
+        <figure>
+          <figcaption>Actores implicados (quien lo dice o a quien señala)</figcaption>
+          <div id="bal-about" class="bars"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="method" id="metodo" aria-labelledby="met-title">
+      <h2 id="met-title">Cómo verificamos</h2>
+      <div class="method-cols">
+        <div>
+          <p>Cada ficha resume una afirmación que ha circulado, la contrasta con datos públicos y enlaza las fuentes. No escribimos nada que no esté en una fuente enlazada: si una ficha no se puede comprobar, no debería estar aquí.</p>
+          <p>Partimos del trabajo de verificadores profesionales (Maldita, Newtral, EFE Verifica, Verificat, miembros de la IFCN y la EFCSN), de los programas electorales y de datos oficiales (Interior, INE, Junta Electoral Central). La web se revisa cada mañana y los cambios se publican en <a href="https://github.com/acoidaan/el-dato">GitHub</a>, donde cualquiera puede ver el historial.</p>
+          <p>Que un hecho moleste a un partido no lo hace falso, y que beneficie a otro no lo hace cierto. Si ves un error, <a href="https://github.com/acoidaan/el-dato/issues/new">avísanos</a>.</p>
+        </div>
+        <dl id="legend" class="legend"></dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <p>Actualizado el <time id="updated"></time>. Código y datos abiertos en <a href="https://github.com/acoidaan/el-dato">GitHub</a>.</p>
+  </footer>
+
+  <script src="assets/search.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1359 @@
+{
+  "updated": "2026-11-30",
+  "claims": [
+    {
+      "id": "retroceso-derechos",
+      "claim": "Con PP y Vox en el Gobierno vamos a retroceder en derechos",
+      "verdict": "prediccion",
+      "summary": "Es una predicción sobre lo que hará un Gobierno que aún no existe, así que hoy no puede ser ni verdadera ni falsa. Lo que sí se puede comprobar es qué prometen los programas y qué han documentado organizaciones independientes.",
+      "facts": [
+        "PP (132) y Vox (52) suman 184 escaños: por encima de los 176 de la mayoría absoluta.",
+        "El programa del PP propone derogar la Ley de Memoria Democrática (sustituida por una Ley de Concordia) y revisar la Ley Trans para eliminar la autodeterminación registral del sexo.",
+        "El programa de Vox para el 29N ya no pide derogar las leyes del aborto, la eutanasia ni la de Memoria Democrática, que sí figuraban en su programa de 2023.",
+        "Amnistía Internacional analizó 267 medidas de los programas: 162 las valora como positivas, 57 como retrocesos (concentrados en PP y Vox) y 48 dependen de cómo se apliquen.",
+        "Newtral recuerda, citando a ONU Mujeres, que se pueden erosionar derechos sin derogar leyes (por ejemplo, vía presupuesto o aplicación)."
+      ],
+      "date": "2026-11-30",
+      "topics": [
+        "derechos",
+        "resultados"
+      ],
+      "about": [
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "retroceder",
+        "retroceso",
+        "derechos",
+        "perder derechos",
+        "nos quitan",
+        "gobierno pp vox",
+        "ultraderecha"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: datos de los resultados",
+          "url": "https://maldita.es/prebunking/20261130/datos-elecciones-29n/"
+        },
+        {
+          "name": "Demócrata: programa del PP",
+          "url": "https://www.democrata.es/elecciones-generales-espana/programa-electoral-pp-29n-propuestas/"
+        },
+        {
+          "name": "El Español: programa de Vox",
+          "url": "https://www.elespanol.com/espana/politica/20261112/vox-rebaja-exigencias-aborto-memoria-no-pide-derogar-leyes-vuelca-programa-inmigracion/1003744456278_0.html"
+        },
+        {
+          "name": "Newtral: Amnistía Internacional",
+          "url": "https://www.newtral.es/factcheck-amnistia-dinero-publico-abascal/20261127/"
+        },
+        {
+          "name": "Newtral: erosionar derechos sin derogar leyes",
+          "url": "https://www.newtral.es/derogar-leyes-extrema-derecha/20261127/"
+        }
+      ]
+    },
+    {
+      "id": "vox-aborto",
+      "claim": "Vox lleva en su programa derogar la ley del aborto",
+      "verdict": "falso",
+      "summary": "El programa de Vox para el 29N no menciona el aborto. La derogación sí aparecía en su programa de 2023, y en 2019 proponía sacarlo de la sanidad pública.",
+      "facts": [
+        "El programa del 29N tiene 54 páginas y 115 medidas, centradas sobre todo en inmigración.",
+        "Tampoco pide ya derogar la eutanasia ni la Ley de Memoria Democrática, ni suprimir el Ministerio de Igualdad.",
+        "Que no esté en el programa no dice nada de lo que Vox votaría o negociaría: eso no es verificable hoy."
+      ],
+      "date": "2026-11-18",
+      "topics": [
+        "derechos"
+      ],
+      "about": [
+        "Vox"
+      ],
+      "keywords": [
+        "aborto",
+        "abortar",
+        "interrupcion del embarazo",
+        "eutanasia",
+        "quitar el aborto",
+        "prohibir aborto"
+      ],
+      "sources": [
+        {
+          "name": "Newtral",
+          "url": "https://www.newtral.es/vox-medidas-genero-femonacionalismo/20261118/"
+        },
+        {
+          "name": "El Español",
+          "url": "https://www.elespanol.com/espana/politica/20261112/vox-rebaja-exigencias-aborto-memoria-no-pide-derogar-leyes-vuelca-programa-inmigracion/1003744456278_0.html"
+        }
+      ]
+    },
+    {
+      "id": "pp-memoria",
+      "claim": "El PP derogará la Ley de Memoria Democrática",
+      "verdict": "cierto",
+      "summary": "Está en su programa electoral: derogarla y aprobar en su lugar una Ley de Concordia.",
+      "facts": [
+        "El secretario general del PP, Miguel Tellado, dijo que se derogaría en el primer Consejo de Ministros de Feijóo.",
+        "Es una promesa de programa: se cumplirá o no según lo que se apruebe en las Cortes."
+      ],
+      "date": "2026-11-09",
+      "topics": [
+        "derechos"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "memoria democratica",
+        "memoria historica",
+        "ley de concordia",
+        "franco",
+        "fosas"
+      ],
+      "sources": [
+        {
+          "name": "Demócrata: programa del PP",
+          "url": "https://www.democrata.es/elecciones-generales-espana/programa-electoral-pp-29n-propuestas/"
+        },
+        {
+          "name": "elDiario.es",
+          "url": "https://www.eldiario.es/1_d05189"
+        },
+        {
+          "name": "elDiario.es: Tellado y la Ley de Memoria",
+          "url": "https://www.eldiario.es/1_cc457a"
+        }
+      ]
+    },
+    {
+      "id": "pp-ley-trans",
+      "claim": "El PP quitará la autodeterminación de género de la Ley Trans",
+      "verdict": "cierto",
+      "summary": "Su programa propone revisar la Ley Trans y eliminar la libre autodeterminación registral del sexo. También usar el sexo biológico en las categorías deportivas femeninas.",
+      "facts": [
+        "La propuesta figura en el apartado de igualdad del programa del PP para el 29N.",
+        "Vox va más allá y pide derogar esa legislación."
+      ],
+      "date": "2026-11-09",
+      "topics": [
+        "derechos"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "trans",
+        "ley trans",
+        "autodeterminacion",
+        "lgtbi",
+        "lgtb",
+        "genero",
+        "cambio de sexo"
+      ],
+      "sources": [
+        {
+          "name": "Artículo14",
+          "url": "https://www.articulo14.es/politica/el-programa-electoral-del-pp-feijoo-eliminara-la-libre-autodeterminacion-registral-del-sexo-20261109.html"
+        },
+        {
+          "name": "El Constitucional",
+          "url": "https://elconstitucional.es/es/nacional/politica/igualdad-propone-cada-partido-29n-blindaje-aborto-derogacion-leyes-genero-vox_10788_102.html"
+        }
+      ]
+    },
+    {
+      "id": "pp-programa-mordaza",
+      "claim": "El programa de Feijóo reforma la Constitución, trae una nueva Ley Mordaza y recorta pensiones y sueldos públicos",
+      "verdict": "enganoso",
+      "summary": "El programa no incluye reforma constitucional, recentralización ni recortes de pensiones o sueldos. Lo que sí propone es reforzar el delito de desórdenes públicos.",
+      "facts": [
+        "También propone más cobertura a la actuación policial ante \"violencia organizada\" y más multas por vandalismo.",
+        "Maldita lo verificó con el programa disponible a 18 de noviembre."
+      ],
+      "date": "2026-11-18",
+      "topics": [
+        "derechos",
+        "pensiones"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "ley mordaza",
+        "constitucion",
+        "recentralizar",
+        "pensiones",
+        "sueldos",
+        "funcionarios",
+        "recortes",
+        "protestas",
+        "manifestarse"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261118/el-programa-electoral-de-feijoo-propone-reformar-la-constitucion-para-recentralizar-el-estado-aplicar-una-nueva-ley-mordaza-y-recortar-pensiones-y-sueldos-publicos/"
+        }
+      ]
+    },
+    {
+      "id": "amnistia-57",
+      "claim": "Amnistía Internacional ha visto 57 retrocesos en derechos humanos en los programas de PP y Vox",
+      "verdict": "cierto",
+      "summary": "Lo dijo Sánchez en el debate y es lo que publicó la ONG el 24 de noviembre tras analizar 267 medidas de los programas de los grandes partidos.",
+      "facts": [
+        "162 medidas las valoró como positivas, 57 como retrocesos y 48 dependen de su aplicación.",
+        "Es la valoración de una organización, no un hecho jurídico: otros pueden discrepar del criterio."
+      ],
+      "date": "2026-11-24",
+      "topics": [
+        "derechos",
+        "debate"
+      ],
+      "about": [
+        "PSOE",
+        "PP",
+        "Vox",
+        "ONG"
+      ],
+      "keywords": [
+        "amnistia internacional",
+        "derechos humanos",
+        "57",
+        "retrocesos",
+        "informe",
+        "ong"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: verificaciones del debate",
+          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+        },
+        {
+          "name": "Newtral",
+          "url": "https://www.newtral.es/factcheck-amnistia-dinero-publico-abascal/20261127/"
+        }
+      ]
+    },
+    {
+      "id": "amnistia-dinero-publico",
+      "claim": "Amnistía Internacional está mantenida con dinero público",
+      "verdict": "falso",
+      "summary": "Lo dijo Abascal al responder a Sánchez en el debate. Newtral comprobó que la organización no se financia con dinero público de los españoles.",
+      "facts": [
+        "La afirmación surgió en el rifirrafe sobre el informe de los 57 retrocesos."
+      ],
+      "date": "2026-11-27",
+      "topics": [
+        "debate",
+        "derechos"
+      ],
+      "about": [
+        "Vox",
+        "ONG"
+      ],
+      "keywords": [
+        "amnistia internacional",
+        "subvenciones",
+        "dinero publico",
+        "financiacion",
+        "abascal"
+      ],
+      "sources": [
+        {
+          "name": "Newtral",
+          "url": "https://www.newtral.es/factcheck-amnistia-dinero-publico-abascal/20261127/"
+        }
+      ]
+    },
+    {
+      "id": "violaciones-triplicado",
+      "claim": "Con Sánchez se han triplicado las violaciones",
+      "verdict": "enganoso",
+      "summary": "La cifra sale de comparar datos que se cuentan de forma distinta desde 2022: el dato actual agrupa abusos y agresiones con penetración y el de 2018 solo una de las dos categorías.",
+      "facts": [
+        "El cambio metodológico llegó con la ley de libertad sexual (\"solo sí es sí\").",
+        "Comparando las mismas categorías, el aumento no llega a triplicarse ni al 247%."
+      ],
+      "date": "2026-11-26",
+      "topics": [
+        "debate",
+        "seguridad"
+      ],
+      "about": [
+        "Vox",
+        "PSOE"
+      ],
+      "keywords": [
+        "violaciones",
+        "agresiones sexuales",
+        "triplicado",
+        "inseguridad",
+        "abascal",
+        "delitos"
+      ],
+      "sources": [
+        {
+          "name": "Newtral: debate a cuatro",
+          "url": "https://www.newtral.es/verificacion-directo-debate-a-cuatro-elecciones-29n/20261126/"
+        },
+        {
+          "name": "Maldita: debate a cuatro",
+          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+        }
+      ]
+    },
+    {
+      "id": "solo-si-es-si-1400",
+      "claim": "Con el 'solo sí es sí' se excarceló a 1.400 violadores",
+      "verdict": "enganoso",
+      "summary": "Según el CGPJ, las excarcelaciones fueron 126. La cifra de 1.400 corresponde a rebajas de pena, y Feijóo la matizó así en el debate a cuatro.",
+      "facts": [
+        "Lo dijo en el cara a cara con Sánchez; una semana después habló de 1.400 rebajas de condena."
+      ],
+      "date": "2026-11-27",
+      "topics": [
+        "debate",
+        "seguridad"
+      ],
+      "about": [
+        "PP",
+        "PSOE"
+      ],
+      "keywords": [
+        "solo si es si",
+        "excarcelados",
+        "violadores",
+        "rebajas de pena",
+        "feijoo",
+        "presos"
+      ],
+      "sources": [
+        {
+          "name": "Newtral: balance de la campaña",
+          "url": "https://www.newtral.es/verificaciones-29n/20261127/"
+        }
+      ]
+    },
+    {
+      "id": "economia-mas-crece",
+      "claim": "La economía española es la que más crece de toda Europa",
+      "verdict": "falso",
+      "summary": "Lo dijo Sánchez en el debate a cuatro. España creció un 2,7% interanual en el tercer trimestre de 2026 según Eurostat, pero no es la que más crece.",
+      "facts": [
+        "En la misma revisión, su frase \"jamás ha habido tantos trabajadores\" sí resultó exacta."
+      ],
+      "date": "2026-11-28",
+      "topics": [
+        "debate",
+        "economia"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "economia",
+        "pib",
+        "crecimiento",
+        "europa",
+        "cohete",
+        "sanchez"
+      ],
+      "sources": [
+        {
+          "name": "Mapa Electoral",
+          "url": "https://mapaelectoral.es/actualidad/verificacion-debate-a-cuatro-datos-29n/"
+        }
+      ]
+    },
+    {
+      "id": "sanchez-origen-migrantes",
+      "claim": "El 40% de los inmigrantes son europeos, el 40% latinoamericanos y el 20% africanos o asiáticos",
+      "verdict": "falso",
+      "summary": "Lo dijo Sánchez, pero el INE (2024) no da esos porcentajes: los europeos son el 22,9%, los latinoamericanos el 48,2%, África el 18,7% y Asia el 7,5%.",
+      "facts": [
+        "Solo Sudamérica ya supone el 40,7%."
+      ],
+      "date": "2026-11-17",
+      "topics": [
+        "migracion"
+      ],
+      "about": [
+        "PSOE",
+        "Migrantes"
+      ],
+      "keywords": [
+        "inmigrantes",
+        "inmigracion",
+        "extranjeros",
+        "europeos",
+        "latinoamericanos",
+        "africanos",
+        "origen"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "inmigracion-irregular-21",
+      "claim": "La inmigración irregular ha bajado un 21% desde 2018",
+      "verdict": "enganoso",
+      "summary": "El 21% compara solo del 1 de enero al 14 de noviembre y deja fuera las entradas en Ceuta del 30 y 31 de julio de 2026 (entre 72.000 y 80.000 personas según la fuente).",
+      "facts": [
+        "Contándolas, 2026 sumaría unas 116.238 llegadas.",
+        "Las series de datos no son comparables en todo el periodo."
+      ],
+      "date": "2026-11-20",
+      "topics": [
+        "migracion"
+      ],
+      "about": [
+        "PSOE",
+        "Migrantes"
+      ],
+      "keywords": [
+        "inmigracion irregular",
+        "pateras",
+        "ceuta",
+        "llegadas",
+        "frontera",
+        "21%"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "vox-privatizar-pensiones",
+      "claim": "Vox quiere privatizar las pensiones",
+      "verdict": "enganoso",
+      "summary": "El portavoz económico de Vox describió un modelo mixto de reparto y capitalización, no una privatización. Su diputado lo calificó de \"objetivamente falso\".",
+      "facts": [
+        "Un sistema mixto sí cambia el modelo actual: la discusión legítima es sobre sus efectos, no sobre si es una privatización total."
+      ],
+      "date": "2026-10-04",
+      "topics": [
+        "pensiones"
+      ],
+      "about": [
+        "Vox"
+      ],
+      "keywords": [
+        "pensiones",
+        "privatizar",
+        "jubilacion",
+        "jubilados",
+        "capitalizacion",
+        "mochila"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "feijoo-hacer-la-cama",
+      "claim": "Feijóo ha dicho que \"hacer la cama no es sanidad\"",
+      "verdict": "contexto",
+      "summary": "La frase es real pero de 2012, en una entrevista en ABC como presidente de la Xunta, no de esta campaña. En la misma entrevista dijo que la sanidad puede seguir siendo pública.",
+      "facts": [],
+      "date": "2026-11-21",
+      "topics": [
+        "sanidad"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "sanidad",
+        "privatizar sanidad",
+        "hacer la cama",
+        "hospitales",
+        "feijoo"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "pucherazo-29n",
+      "claim": "El Gobierno preparaba un pucherazo el 29N",
+      "verdict": "sin-pruebas",
+      "summary": "Ayuso, Abascal y otros dirigentes pidieron no votar por correo alegando un posible fraude, pero ninguno aportó pruebas. Los verificadores desmontaron decenas de piezas concretas de esta narrativa.",
+      "facts": [
+        "Maldita contó al menos 1.612 publicaciones en X con \"pucherazo\" o \"fraude electoral\" en 57 días.",
+        "Según EFE, más de 80 de unos 300 artículos de verificación de la campaña desmentían sospechas de fraude.",
+        "El escrutinio oficial lo hacen las juntas electorales provinciales el 4 de diciembre, con interventores de los partidos."
+      ],
+      "date": "2026-11-30",
+      "topics": [
+        "proceso",
+        "voto-correo"
+      ],
+      "about": [
+        "Sistema electoral",
+        "PSOE"
+      ],
+      "keywords": [
+        "pucherazo",
+        "fraude",
+        "fraude electoral",
+        "trampa",
+        "robo",
+        "amanado",
+        "amañado",
+        "elecciones robadas"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: la narrativa del pucherazo",
+          "url": "https://maldita.es/investigaciones/20261130/narrativa-pucherazo-elecciones-generales-noviembre2026/"
+        },
+        {
+          "name": "Verificat",
+          "url": "https://www.verificat.cat/es/abascal-ayuso-voto-por-correo-fraude/"
+        },
+        {
+          "name": "EFE vía Infobae",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/30/una-cuarta-parte-de-la-desinformacion-del-29n-difunde-sospechas-sobre-un-fraude-electoral/"
+        }
+      ]
+    },
+    {
+      "id": "correo-impide-votar",
+      "claim": "Si pides el voto por correo ya no puedes votar en tu mesa",
+      "verdict": "cierto",
+      "summary": "Una vez expedido el certificado, el censo te marca y no puedes votar en persona, lo envíes o no (artículo 73 de la LOREG).",
+      "facts": [],
+      "date": "2026-10-06",
+      "topics": [
+        "voto-correo",
+        "proceso"
+      ],
+      "about": [
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "voto por correo",
+        "correos",
+        "votar en persona",
+        "mesa",
+        "certificado"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261125/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "plazo-correo-psoe",
+      "claim": "El PSOE amplió el plazo del voto por correo para hacer trampa",
+      "verdict": "falso",
+      "summary": "La ampliación la pidió el PP y la aceptó la Junta Electoral Central, hasta el 26 de noviembre a las 14:00. Ya hubo ampliaciones en 2019 y 2023.",
+      "facts": [],
+      "date": "2026-11-21",
+      "topics": [
+        "voto-correo",
+        "proceso"
+      ],
+      "about": [
+        "PSOE",
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "plazo",
+        "voto por correo",
+        "ampliacion",
+        "correos",
+        "junta electoral"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "correos-rompen-papeletas",
+      "claim": "Vídeos de empleados de Correos rompiendo papeletas y metiendo votos del PSOE",
+      "verdict": "falso",
+      "summary": "Son más de diez vídeos generados con inteligencia artificial que simulan escenas de fraude.",
+      "facts": [],
+      "date": "2026-10-07",
+      "topics": [
+        "voto-correo",
+        "ia"
+      ],
+      "about": [
+        "PSOE",
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "correos",
+        "romper papeletas",
+        "triturar",
+        "video",
+        "cartero",
+        "votos del psoe"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261106/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "tachar-puente",
+      "claim": "Si tachas el nombre de Óscar Puente en la papeleta, el voto sigue siendo válido",
+      "verdict": "falso",
+      "summary": "La Junta Electoral Central corrigió a la junta de Valladolid: una papeleta con tachaduras es nula según la instrucción de 2012.",
+      "facts": [],
+      "date": "2026-11-13",
+      "topics": [
+        "papeletas"
+      ],
+      "about": [
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "tachar",
+        "tachaduras",
+        "papeleta",
+        "nulo",
+        "oscar puente",
+        "valladolid",
+        "voto nulo"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "papeletas-tono",
+      "claim": "Las papeletas con otro tono o con erratas de impresión no valen",
+      "verdict": "falso",
+      "summary": "Según la Junta Electoral Central, las ligeras diferencias de impresión no anulan la papeleta si la intención del voto está clara y no se pone en riesgo el secreto. Es el caso de las papeletas de Alicante.",
+      "facts": [
+        "Las papeletas que mandan los partidos a casa las verifican las juntas electorales provinciales."
+      ],
+      "date": "2026-11-23",
+      "topics": [
+        "papeletas"
+      ],
+      "about": [
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "papeletas",
+        "color",
+        "tono",
+        "diferentes",
+        "alicante",
+        "impresion",
+        "erratas",
+        "nulas"
+      ],
+      "sources": [
+        {
+          "name": "Newtral",
+          "url": "https://www.newtral.es/revision-papeletas-electorales/20261019/"
+        },
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "papeletas-senado-ceuta",
+      "claim": "Las papeletas del Senado en Ceuta son de 2023 y serán nulas",
+      "verdict": "enganoso",
+      "summary": "Las papeletas del Senado deben ser de color sepia; las blancas solo son para los votantes del exterior (CERA) que las imprimen en casa. No se ha podido confirmar que se estén usando papeletas de 2023.",
+      "facts": [],
+      "date": "2026-11-28",
+      "topics": [
+        "papeletas"
+      ],
+      "about": [
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "ceuta",
+        "senado",
+        "papeletas",
+        "2023",
+        "sepia",
+        "blancas"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "sobres-pp-pontevedra",
+      "claim": "Los sobres del PP en Pontevedra traen papeletas del Senado marcadas para el PSOE",
+      "verdict": "enganoso",
+      "summary": "La Junta Electoral de Zona aclara que no son papeletas oficiales sino propaganda enviada por los partidos.",
+      "facts": [],
+      "date": "2026-11-27",
+      "topics": [
+        "papeletas"
+      ],
+      "about": [
+        "PSOE",
+        "PP"
+      ],
+      "keywords": [
+        "pontevedra",
+        "sobres",
+        "papeletas marcadas",
+        "senado",
+        "buzoneo",
+        "propaganda"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "papeletas-pp-huelva",
+      "claim": "En Huelva no están llegando las papeletas del PP a algunas casas",
+      "verdict": "abierto",
+      "summary": "Es un caso abierto en la Buloteca de Maldita: todavía no hay conclusión. Que un partido no buzonee papeletas no impide votarlo: en el colegio hay papeletas de todas las candidaturas.",
+      "facts": [
+        "El envío de papeletas a domicilio lo hacen los partidos, no la Administración."
+      ],
+      "date": "2026-11-28",
+      "topics": [
+        "papeletas",
+        "voto-correo"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "huelva",
+        "papeletas",
+        "no llegan",
+        "buzon",
+        "casa",
+        "pp"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: Buloteca",
+          "url": "https://maldita.es/buloteca/"
+        }
+      ]
+    },
+    {
+      "id": "nacionalizados-votan",
+      "claim": "Correos está entregando nacionalidades para que voten el 29N",
+      "verdict": "falso",
+      "summary": "El censo para el 29N se cerró el 1 de agosto. Nadie nacionalizado después de esa fecha puede votar en estas elecciones.",
+      "facts": [],
+      "date": "2026-11-23",
+      "topics": [
+        "censo",
+        "migracion"
+      ],
+      "about": [
+        "PSOE",
+        "Migrantes"
+      ],
+      "keywords": [
+        "nacionalidad",
+        "nacionalizados",
+        "correos",
+        "censo",
+        "extranjeros votan",
+        "papeles"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261123/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "ley-nietos-indra",
+      "claim": "Con la 'ley de nietos' el Gobierno se salta al Supremo, e Indra controla el recuento",
+      "verdict": "enganoso",
+      "summary": "El Supremo mantuvo sus medidas cautelares, así que las personas afectadas no votan el 29N. Indra no cuenta votos: solo publica los resultados provisionales.",
+      "facts": [
+        "El recuento lo hacen las mesas y el escrutinio oficial, las juntas electorales provinciales."
+      ],
+      "date": "2026-10-08",
+      "topics": [
+        "censo",
+        "proceso"
+      ],
+      "about": [
+        "PSOE",
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "ley de nietos",
+        "indra",
+        "recuento",
+        "supremo",
+        "nacionalidad",
+        "escrutinio",
+        "consulados"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261106/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        },
+        {
+          "name": "EFE vía Infobae",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/30/una-cuarta-parte-de-la-desinformacion-del-29n-difunde-sospechas-sobre-un-fraude-electoral/"
+        }
+      ]
+    },
+    {
+      "id": "moviles-mesas",
+      "claim": "Los móviles de las mesas tienen control remoto para hacer un pucherazo",
+      "verdict": "enganoso",
+      "summary": "Interior contrató 61.603 móviles Android que solo leen el QR del DNI digital. No registran votos. Según los expertos, la gestión remota (bloqueo o borrado) es habitual en este tipo de dispositivos.",
+      "facts": [
+        "Ningún contenido explica cómo podrían alterar el resultado."
+      ],
+      "date": "2026-11-24",
+      "topics": [
+        "proceso"
+      ],
+      "about": [
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "moviles",
+        "mesas",
+        "dni digital",
+        "control remoto",
+        "qr",
+        "dispositivos",
+        "tablets"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261125/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        },
+        {
+          "name": "Xataka",
+          "url": "https://www.xataka.com/magnet/sombra-pucherazo-esta-marcando-recta-final-29n-pregunta-donde-viene-posible-espana"
+        }
+      ]
+    },
+    {
+      "id": "movil-en-casa",
+      "claim": "Deja el móvil en casa al ir a votar para evitar el fraude",
+      "verdict": "falso",
+      "summary": "El Estado no puede acceder a tu ubicación sin orden judicial, esos datos los tienen las operadoras y la localización por antenas no es precisa. Para votar hace falta identificarse igualmente.",
+      "facts": [],
+      "date": "2026-11-26",
+      "topics": [
+        "proceso"
+      ],
+      "about": [
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "movil",
+        "dejar el movil",
+        "ubicacion",
+        "rastrear",
+        "localizacion"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "moncloa-22-30",
+      "claim": "La Moncloa retendrá los resultados hasta las 22:30",
+      "verdict": "falso",
+      "summary": "Los resultados se publican desde el cierre de los colegios. Las 22:30 era la hora de una rueda de prensa, según aclaró Interior.",
+      "facts": [],
+      "date": "2026-11-29",
+      "topics": [
+        "resultados",
+        "proceso"
+      ],
+      "about": [
+        "PSOE",
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "moncloa",
+        "retener resultados",
+        "22:30",
+        "escrutinio",
+        "esconder",
+        "retrasar"
+      ],
+      "sources": [
+        {
+          "name": "Newtral",
+          "url": "https://www.newtral.es/moncloa-no-retendra-resultados-elecciones-29n-22-30/20261129/"
+        }
+      ]
+    },
+    {
+      "id": "actas-fotografiar",
+      "claim": "Fotografiando las actas se puede verificar el resultado de verdad",
+      "verdict": "contexto",
+      "summary": "Cualquiera puede fotografiar el acta de su mesa, según la JEC. Pero el resultado oficial es el escrutinio general de las juntas provinciales del 4 de diciembre, no las sumas que hagan webs privadas.",
+      "facts": [
+        "Webs como \"Recuento Ciudadano\", \"Fotoacta\" o \"Escrutinia\" piden subir esas fotos."
+      ],
+      "date": "2026-11-29",
+      "topics": [
+        "resultados",
+        "proceso"
+      ],
+      "about": [
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "actas",
+        "fotografiar",
+        "recuento ciudadano",
+        "fotoacta",
+        "escrutinia",
+        "escrutinio"
+      ],
+      "sources": [
+        {
+          "name": "Newtral",
+          "url": "https://www.newtral.es/webs-actas-elecciones-29n-recuento-ciudadano/20261129/"
+        }
+      ]
+    },
+    {
+      "id": "tarjeta-censal-fallecido",
+      "claim": "Una diputada de Vox recibió la tarjeta censal de su marido fallecido: prueba de fraude",
+      "verdict": "enganoso",
+      "summary": "Recibir una tarjeta censal no permite votar por otra persona: en la mesa hay que identificarse. Según el INE, la muerte no se había comunicado y la tarjeta ya le llegó en 2023.",
+      "facts": [],
+      "date": "2026-11-24",
+      "topics": [
+        "censo"
+      ],
+      "about": [
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "tarjeta censal",
+        "muertos votan",
+        "fallecido",
+        "censo",
+        "difuntos"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "musulmanes-belgica",
+      "claim": "Vídeo de musulmanes con pasaporte español votando en Bélgica el 29N",
+      "verdict": "enganoso",
+      "summary": "El vídeo es de 2024, de las elecciones europeas. Se difunde como si fuera actual. Además, la religión no impide votar a nadie con nacionalidad española.",
+      "facts": [
+        "Circula también otro de colas en el consulado de París con el mismo mensaje."
+      ],
+      "date": "2026-11-23",
+      "topics": [
+        "migracion",
+        "proceso"
+      ],
+      "about": [
+        "Migrantes"
+      ],
+      "keywords": [
+        "musulmanes",
+        "moros",
+        "magrebies",
+        "votando",
+        "consulado",
+        "belgica",
+        "paris",
+        "video",
+        "colas"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261123/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "mujer-ayudas-vox",
+      "claim": "Vídeo de una mujer migrante: \"si gana Vox me vuelvo a mi país porque se acaban las ayudas\"",
+      "verdict": "falso",
+      "summary": "Está generado con inteligencia artificial; la propia cuenta de TikTok de origen lo etiqueta como contenido de IA.",
+      "facts": [],
+      "date": "2026-11-06",
+      "topics": [
+        "migracion",
+        "ia"
+      ],
+      "about": [
+        "Migrantes"
+      ],
+      "keywords": [
+        "ayudas",
+        "paguitas",
+        "mujer",
+        "migrante",
+        "musulmana",
+        "tiktok",
+        "vuelvo a mi pais"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "hiyab-psoe",
+      "claim": "Una mujer con hiyab pide el voto para el PSOE",
+      "verdict": "falso",
+      "summary": "En el vídeo original pide ayuda al rey para su hermano, herido en un accidente en Marruecos. No menciona al PSOE ni las elecciones.",
+      "facts": [],
+      "date": "2026-11-04",
+      "topics": [
+        "migracion"
+      ],
+      "about": [
+        "PSOE",
+        "Migrantes"
+      ],
+      "keywords": [
+        "hiyab",
+        "velo",
+        "mujer",
+        "voto psoe",
+        "video",
+        "marruecos"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "residencias-sevilla",
+      "claim": "Voluntarios de PP y Vox reparten papeletas y regalos en residencias de mayores de Sevilla",
+      "verdict": "sin-pruebas",
+      "summary": "Ni la Junta Electoral Provincial ni la policía tienen constancia, y la foto que se usa es de 2023.",
+      "facts": [],
+      "date": "2026-11-25",
+      "topics": [
+        "papeletas"
+      ],
+      "about": [
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "residencias",
+        "mayores",
+        "ancianos",
+        "sevilla",
+        "papeletas",
+        "regalos",
+        "compra de votos"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261125/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "encuesta-imop",
+      "claim": "Encuesta de IMOP: la izquierda tiene mayoría absoluta con 178 escaños",
+      "verdict": "falso",
+      "summary": "No existe: no hay rastro de ese sondeo, y los que había publicado IMOP daban mayoría a PP y Vox.",
+      "facts": [],
+      "date": "2026-11-14",
+      "topics": [
+        "encuestas"
+      ],
+      "about": [
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "encuesta",
+        "imop",
+        "mayoria izquierda",
+        "178",
+        "sondeo",
+        "milei"
+      ],
+      "sources": [
+        {
+          "name": "Newtral",
+          "url": "https://www.newtral.es/encuesta-falsa-imop-mayoria-absoluta-bloque-izquierda-29n/20261114/"
+        }
+      ]
+    },
+    {
+      "id": "encuesta-gad3-243",
+      "claim": "Encuesta de GAD3 en OKDiario: 243 escaños para la derecha",
+      "verdict": "falso",
+      "summary": "Ni GAD3 ni OKDiario la publicaron. El presidente de GAD3 lo negó y la imagen sale de una página satírica de Facebook.",
+      "facts": [],
+      "date": "2026-11-27",
+      "topics": [
+        "encuestas"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "encuesta",
+        "gad3",
+        "okdiario",
+        "243",
+        "sondeo",
+        "derecha arrasa"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "encuesta-le-monde",
+      "claim": "Le Monde publica dos encuestas de Ipsos que dan la victoria al PSOE",
+      "verdict": "falso",
+      "summary": "El documento se presenta a sí mismo como una \"simulación\", el logo no es el de Le Monde, su corresponsal lo desmiente e Ipsos niega haber hecho el estudio.",
+      "facts": [
+        "Circuló durante la veda de encuestas (del 24 al 28 de noviembre)."
+      ],
+      "date": "2026-11-28",
+      "topics": [
+        "encuestas"
+      ],
+      "about": [
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "le monde",
+        "ipsos",
+        "encuesta",
+        "gana psoe",
+        "francia",
+        "sondeo"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "koldo-tellado-ia",
+      "claim": "Foto de una reunión entre Koldo, Miguel Tellado y Ester Muñoz",
+      "verdict": "falso",
+      "summary": "La imagen está generada con inteligencia artificial.",
+      "facts": [],
+      "date": "2026-11-16",
+      "topics": [
+        "ia"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "koldo",
+        "tellado",
+        "ester munoz",
+        "foto",
+        "reunion",
+        "ia"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261123/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "sabina-abascal",
+      "claim": "Sabina cantó con Abascal contra el PSOE en el Teatro La Latina",
+      "verdict": "falso",
+      "summary": "No hay rastro de ese acto, la canción no existe en su discografía y el teatro dice que es \"totalmente falso\".",
+      "facts": [],
+      "date": "2026-10-22",
+      "topics": [
+        "ia"
+      ],
+      "about": [
+        "PSOE",
+        "Vox"
+      ],
+      "keywords": [
+        "sabina",
+        "abascal",
+        "la latina",
+        "concierto",
+        "cancion"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261122/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "colau-ia",
+      "claim": "Vídeos de Ada Colau bailando y cantando",
+      "verdict": "falso",
+      "summary": "Están generados con inteligencia artificial; su partido lo niega y la primera publicación es del 21 de noviembre.",
+      "facts": [],
+      "date": "2026-11-26",
+      "topics": [
+        "ia"
+      ],
+      "about": [
+        "Sumar/izquierda"
+      ],
+      "keywords": [
+        "colau",
+        "bailando",
+        "cantando",
+        "video",
+        "frente amplio",
+        "ia"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        }
+      ]
+    },
+    {
+      "id": "mayoria-pp-vox",
+      "claim": "PP y Vox tienen mayoría absoluta",
+      "verdict": "cierto",
+      "summary": "Según el escrutinio provisional, el PP ganó con 132 escaños y el 32,53% de los votos, y Vox obtuvo 52. Juntos suman 184, por encima de los 176 de la mayoría absoluta.",
+      "facts": [
+        "El PSOE quedó segundo con 116 escaños y el 28,87%.",
+        "El PP saca cinco escaños menos que en 2023; Vox, 19 más.",
+        "Participación: 70,40%.",
+        "Los datos oficiales definitivos llegan con el escrutinio general del 4 de diciembre."
+      ],
+      "date": "2026-11-30",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "resultados",
+        "escanos",
+        "mayoria absoluta",
+        "quien ha ganado",
+        "gana el pp",
+        "176",
+        "184"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: datos de los resultados",
+          "url": "https://maldita.es/prebunking/20261130/datos-elecciones-29n/"
+        },
+        {
+          "name": "Público: resultados",
+          "url": "https://www.publico.es/resultados-elecciones"
+        }
+      ]
+    },
+    {
+      "id": "recuento-psoe-delante",
+      "claim": "El PSOE iba ganando al principio del recuento y luego le dieron la vuelta: es raro",
+      "verdict": "contexto",
+      "summary": "Ocurrió: el PSOE fue en cabeza al inicio y el PP le adelantó a partir del 10% escrutado. No es una anomalía: el resultado parcial depende del orden en que llegan los datos de cada mesa, y las primeras no son representativas del total.",
+      "facts": [],
+      "date": "2026-11-30",
+      "topics": [
+        "resultados",
+        "proceso"
+      ],
+      "about": [
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "recuento",
+        "remontada",
+        "vuelta",
+        "iba ganando",
+        "escrutinio",
+        "cambio",
+        "raro"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: datos de los resultados",
+          "url": "https://maldita.es/prebunking/20261130/datos-elecciones-29n/"
+        }
+      ]
+    }
+  ]
+}

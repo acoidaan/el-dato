@@ -1,0 +1,37 @@
+// Comprueba que frases coloquiales típicas encuentran la verificación correcta.
+// Si añades verificaciones nuevas, añade aquí una o dos frases para ellas.
+// Uso: node scripts/search-test.mjs
+
+import { createRequire } from 'node:module';
+import { readFileSync } from 'node:fs';
+
+const require = createRequire(import.meta.url);
+const { Index } = require('../assets/search.js');
+const read = (p) => JSON.parse(readFileSync(new URL('../' + p, import.meta.url), 'utf8'));
+
+const index = new Index(read('data/claims.json').claims, read('data/synonyms.json').groups);
+
+// [frase, id esperado, posición máxima aceptable]
+const CASES = [
+  ['pasó algo con unas papeletas', 'papeletas-tono', 6],
+  ['las papeltas de otro color no valen', 'papeletas-tono', 2],
+  ['hubo pucherazo', 'pucherazo-29n', 2],
+  ['vox va a quitar el aborto', 'vox-aborto', 1],
+  ['vamos a perder derechos', 'retroceso-derechos', 1],
+  ['me han dicho que los muertos votan', 'tarjeta-censal-fallecido', 1],
+  ['una encuesta francesa daba ganador al psoe', 'encuesta-le-monde', 2],
+  ['feijoo va a recortar las pensiones', 'pp-programa-mordaza', 1],
+  ['quién ha ganado las elecciones', 'mayoria-pp-vox', 1],
+  ['lo de que deje el móvil en casa', 'movil-en-casa', 2],
+  ['que pasa con la ley trans', 'pp-ley-trans', 1],
+  ['indra cuenta los votos', 'ley-nietos-indra', 2],
+];
+
+let failed = 0;
+for (const [q, id, maxPos] of CASES) {
+  const pos = index.search(q, 20).findIndex((r) => r.claim.id === id) + 1;
+  const ok = pos > 0 && pos <= maxPos;
+  if (!ok) failed++;
+  console.log(`${ok ? '✓' : '✗'} "${q}" → ${id} en posición ${pos || 'ninguna'} (máx. ${maxPos})`);
+}
+if (failed) { console.error(`\n${failed} búsqueda(s) no encuentran lo esperado`); process.exit(1); }
