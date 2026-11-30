@@ -254,7 +254,12 @@
           "name": "Amnistía: cuadro por partidos (PDF)",
           "url": "https://www.es.amnesty.org/fileadmin/user_upload/Manga_29N26_los_programas_frente_a_los_derechos_humanos.pdf"
         }
-      ]
+      ],
+      "realData": {
+        "value": "56 de 266",
+        "detail": "La cifra corregida por Amnistía: 29 del PP, 24 de Vox, 2 del PSOE y 1 de Podemos.",
+        "source": "https://www.es.amnesty.org/fileadmin/user_upload/Manga_29N26_los_programas_frente_a_los_derechos_humanos.pdf"
+      }
     },
     {
       "id": "amnistia-dinero-publico",
@@ -289,12 +294,11 @@
     },
     {
       "id": "violaciones-triplicado",
-      "claim": "Con Sánchez se han triplicado las violaciones",
+      "claim": "Con Sánchez las agresiones sexuales han subido un 247% (se han triplicado)",
       "verdict": "enganoso",
-      "summary": "La cifra sale de comparar datos que se cuentan de forma distinta desde 2022: el dato actual agrupa abusos y agresiones con penetración y el de 2018 solo una de las dos categorías.",
+      "summary": "Lo dijo Abascal en el debate a cuatro. La cifra sale de comparar datos que se cuentan de forma distinta desde 2022: el dato actual agrupa abusos y agresiones con penetración, y el de 2018 solo las agresiones. Comparando lo mismo, el aumento real es del 95,7%: casi el doble, no el triple.",
       "facts": [
-        "El cambio metodológico llegó con la ley de libertad sexual (\"solo sí es sí\").",
-        "Comparando las mismas categorías, el aumento no llega a triplicarse ni al 247%."
+        "Desde octubre de 2022, con la ley de libertad sexual («solo sí es sí»), los abusos sexuales con penetración pasaron a contarse como agresiones sexuales con penetración. Por eso hay que sumar las dos categorías de 2018 para comparar."
       ],
       "date": "2026-11-26",
       "topics": [
@@ -315,14 +319,19 @@
       ],
       "sources": [
         {
-          "name": "Newtral: debate a cuatro",
-          "url": "https://www.newtral.es/verificacion-directo-debate-a-cuatro-elecciones-29n/20261126/"
+          "name": "Maldita: verificaciones del debate a cuatro",
+          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
         },
         {
-          "name": "Maldita: debate a cuatro",
-          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+          "name": "Newtral: debate a cuatro",
+          "url": "https://www.newtral.es/verificacion-directo-debate-a-cuatro-elecciones-29n/20261126/"
         }
-      ]
+      ],
+      "realData": {
+        "value": "+95,7%",
+        "detail": "Es lo que subieron las agresiones sexuales con penetración entre 2018 y 2025 comparando lo mismo: 2.744 en 2018 (1.700 agresiones y 1.044 abusos con penetración, que desde 2022 cuentan juntos) frente a 5.370 en 2025, según Interior. Casi se duplican, pero no se triplican ni suben un 247%.",
+        "source": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+      }
     },
     {
       "id": "solo-si-es-si-1400",
@@ -354,15 +363,20 @@
           "name": "Newtral: balance de la campaña",
           "url": "https://www.newtral.es/verificaciones-29n/20261127/"
         }
-      ]
+      ],
+      "realData": {
+        "value": "126",
+        "detail": "Excarcelaciones con la ley del «solo sí es sí», según el Consejo General del Poder Judicial. Los 1.400 que citó Feijóo son rebajas de condena, no salidas de prisión.",
+        "source": "https://www.newtral.es/verificaciones-29n/20261127/"
+      }
     },
     {
       "id": "economia-mas-crece",
       "claim": "La economía española es la que más crece de toda Europa",
       "verdict": "falso",
-      "summary": "Lo dijo Sánchez en el debate a cuatro. España creció un 2,7% interanual en el tercer trimestre de 2026 según Eurostat, pero no es la que más crece.",
+      "summary": "Lo dijo Sánchez en el debate a cuatro. España crece por encima de la media europea, pero no es la que más: siete países de la UE crecieron más en el tercer trimestre de 2026.",
       "facts": [
-        "En la misma revisión, su frase \"jamás ha habido tantos trabajadores\" sí resultó exacta."
+        "En la misma revisión, su frase «jamás ha habido tantos trabajadores» resultó exacta."
       ],
       "date": "2026-11-28",
       "topics": [
@@ -384,8 +398,17 @@
         {
           "name": "Mapa Electoral",
           "url": "https://mapaelectoral.es/actualidad/verificacion-debate-a-cuatro-datos-29n/"
+        },
+        {
+          "name": "Maldita: verificaciones del debate a cuatro",
+          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
         }
-      ]
+      ],
+      "realData": {
+        "value": "8.º de 23",
+        "detail": "España creció un 2,7% interanual en el tercer trimestre de 2026 (media de la UE: 1,5%). Crecieron más Polonia, Irlanda, Eslovenia, Dinamarca, Chipre, Croacia y Suecia. España sí crece más que Alemania (1,1%), Italia (0,8%) y Francia (−0,1%).",
+        "source": "https://mapaelectoral.es/actualidad/verificacion-debate-a-cuatro-datos-29n/"
+      }
     },
     {
       "id": "sanchez-origen-migrantes",
@@ -417,13 +440,18 @@
           "name": "Maldita",
           "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
         }
-      ]
+      ],
+      "realData": {
+        "value": "22,9% europeos",
+        "detail": "Según el INE (2024): Europa 22,9%, Latinoamérica 48,2% (solo Sudamérica, 40,7%), África 18,7% y Asia 7,5%.",
+        "source": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+      }
     },
     {
       "id": "inmigracion-irregular-21",
       "claim": "La inmigración irregular ha bajado un 21% desde 2018",
       "verdict": "enganoso",
-      "summary": "El 21% compara solo del 1 de enero al 14 de noviembre y deja fuera las entradas en Ceuta del 30 y 31 de julio de 2026 (entre 72.000 y 80.000 personas según la fuente).",
+      "summary": "El 21% compara solo del 1 de enero al 14 de noviembre y deja fuera las entradas en Ceuta del 30 y 31 de julio de 2026. Además, respecto al año pasado la llegada irregular ha subido, no bajado.",
       "facts": [
         "Contándolas, 2026 sumaría unas 116.238 llegadas.",
         "Las series de datos no son comparables en todo el periodo."
@@ -448,8 +476,17 @@
         {
           "name": "Maldita",
           "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+        },
+        {
+          "name": "Maldita: verificaciones del debate a cuatro",
+          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
         }
-      ]
+      ],
+      "realData": {
+        "value": "+39,4% en 2026",
+        "detail": "Del 1 de enero al 15 de noviembre llegaron 44.238 personas de forma irregular, frente a 31.742 en el mismo periodo de 2025. Sumando las entradas de Ceuta de julio (entre 72.000 y 80.000 según la fuente), 2026 rondaría las 116.238.",
+        "source": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+      }
     },
     {
       "id": "vox-privatizar-pensiones",
@@ -550,7 +587,12 @@
           "name": "EFE vía Infobae",
           "url": "https://www.infobae.com/espana/agencias/2026/11/30/una-cuarta-parte-de-la-desinformacion-del-29n-difunde-sospechas-sobre-un-fraude-electoral/"
         }
-      ]
+      ],
+      "realData": {
+        "value": "0 pruebas",
+        "detail": "Ningún dirigente que habló de fraude aportó pruebas. Más de 80 de los unos 300 artículos de verificación de la campaña desmentían sospechas de fraude.",
+        "source": "https://www.infobae.com/espana/agencias/2026/11/30/una-cuarta-parte-de-la-desinformacion-del-29n-difunde-sospechas-sobre-un-fraude-electoral/"
+      }
     },
     {
       "id": "correo-impide-votar",
@@ -730,7 +772,12 @@
           "name": "Maldita",
           "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
         }
-      ]
+      ],
+      "realData": {
+        "value": "Sepia",
+        "detail": "Color obligatorio de las papeletas oficiales del Senado. Las blancas solo son válidas para quienes votan desde el extranjero y las imprimen en casa.",
+        "source": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+      }
     },
     {
       "id": "sobres-pp-pontevedra",
@@ -820,7 +867,12 @@
           "name": "Maldita",
           "url": "https://maldita.es/desinfo/20261123/bulos-desinformaciones-elecciones-29-noviembre-2026/"
         }
-      ]
+      ],
+      "realData": {
+        "value": "1 de agosto",
+        "detail": "Fecha de cierre del censo: nadie nacionalizado después puede votar el 29N.",
+        "source": "https://maldita.es/desinfo/20261123/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+      }
     },
     {
       "id": "ley-nietos-indra",
@@ -892,7 +944,12 @@
           "name": "Xataka",
           "url": "https://www.xataka.com/magnet/sombra-pucherazo-esta-marcando-recta-final-29n-pregunta-donde-viene-posible-espana"
         }
-      ]
+      ],
+      "realData": {
+        "value": "61.603 móviles",
+        "detail": "Solo leen el código QR del DNI digital para comprobar la identidad. No registran ni cuentan votos.",
+        "source": "https://maldita.es/desinfo/20261125/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+      }
     },
     {
       "id": "movil-en-casa",
@@ -949,7 +1006,12 @@
           "name": "Newtral",
           "url": "https://www.newtral.es/moncloa-no-retendra-resultados-elecciones-29n-22-30/20261129/"
         }
-      ]
+      ],
+      "realData": {
+        "value": "Desde las 20:00",
+        "detail": "Los resultados provisionales empiezan a publicarse al cierre de los colegios. A las 22:30 había convocada una rueda de prensa.",
+        "source": "https://www.newtral.es/moncloa-no-retendra-resultados-elecciones-29n-22-30/20261129/"
+      }
     },
     {
       "id": "actas-fotografiar",
@@ -1041,7 +1103,12 @@
           "name": "Maldita",
           "url": "https://maldita.es/desinfo/20261123/bulos-desinformaciones-elecciones-29-noviembre-2026/"
         }
-      ]
+      ],
+      "realData": {
+        "value": "2024",
+        "detail": "Año del vídeo: es de las elecciones europeas, no del 29N.",
+        "source": "https://maldita.es/desinfo/20261123/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+      }
     },
     {
       "id": "mujer-ayudas-vox",
@@ -1159,7 +1226,12 @@
           "name": "Newtral",
           "url": "https://www.newtral.es/encuesta-falsa-imop-mayoria-absoluta-bloque-izquierda-29n/20261114/"
         }
-      ]
+      ],
+      "realData": {
+        "value": "184 escaños",
+        "detail": "El resultado real fue el contrario: PP (132) y Vox (52) suman mayoría absoluta.",
+        "source": "https://maldita.es/prebunking/20261130/datos-elecciones-29n/"
+      }
     },
     {
       "id": "encuesta-gad3-243",
@@ -1187,7 +1259,12 @@
           "name": "Maldita",
           "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
         }
-      ]
+      ],
+      "realData": {
+        "value": "184, no 243",
+        "detail": "PP (132) y Vox (52) suman 184 escaños en el escrutinio provisional.",
+        "source": "https://maldita.es/prebunking/20261130/datos-elecciones-29n/"
+      }
     },
     {
       "id": "encuesta-le-monde",
@@ -1218,7 +1295,12 @@
           "name": "Maldita",
           "url": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
         }
-      ]
+      ],
+      "realData": {
+        "value": "PP 132, PSOE 116",
+        "detail": "Ganó el PP, con el 32,53% de los votos frente al 28,87% del PSOE.",
+        "source": "https://maldita.es/prebunking/20261130/datos-elecciones-29n/"
+      }
     },
     {
       "id": "koldo-tellado-ia",
@@ -1341,7 +1423,12 @@
           "name": "Público: resultados",
           "url": "https://www.publico.es/resultados-elecciones"
         }
-      ]
+      ],
+      "realData": {
+        "value": "184 de 350",
+        "detail": "PP 132 + Vox 52. La mayoría absoluta está en 176.",
+        "source": "https://maldita.es/prebunking/20261130/datos-elecciones-29n/"
+      }
     },
     {
       "id": "recuento-psoe-delante",
@@ -1416,7 +1503,12 @@
           "name": "Valladolid Plural",
           "url": "https://www.valladolidplural.com/cultura/cultura-desmiente-que-vaya-prohibir-proyeccion-pelicula-bola-negra-cines-castilla-leon/20261023181748073698.html"
         }
-      ]
+      ],
+      "realData": {
+        "value": "7 de 7 cines",
+        "detail": "Todos los cines consultados por Maldita en Castilla y León dijeron que no habían recibido ninguna orden de retirarla.",
+        "source": "https://maldita.es/desinfo/20261023/castilla-y-leon-va-a-quitar-de-la-cartelera-la-pelicula-la-bola-negra/"
+      }
     },
     {
       "id": "bola-negra-ayudas",
@@ -1559,6 +1651,503 @@
         {
           "name": "OKDiario Navarra: protesta de Vox en el Parlamento",
           "url": "https://navarra.okdiario.com/articulo/politica/vox-presenta-protesta-parlamento-navarra-impedirles-enmienda-agresion-homofoba-pamplona/20261109125109667081.html"
+        }
+      ]
+    },
+    {
+      "id": "hucha-pensiones-x3",
+      "claim": "Sánchez: «Multipliqué por tres la hucha de las pensiones: me la dejaron en 5.000 millones y hoy está en 20.000»",
+      "verdict": "falso",
+      "summary": "Cuando Sánchez llegó, la hucha tenía unos 8.000 millones, no 5.000: los 5.043 millones fueron lo que quedó tras una retirada de 3.000 millones hecha ya con él en el Gobierno. Con la proyección de cierre de 2026 se multiplica por 2,45, no por tres.",
+      "facts": [
+        "Cierre de 2017: 8.085 millones; octubre de 2018: 8.061 millones (Seguridad Social).",
+        "Marzo de 2026: 15.267 millones. Proyección a final de 2026: 19.841 millones."
+      ],
+      "realData": {
+        "value": "×2,45",
+        "detail": "De 8.085 millones (cierre de 2017) a unos 19.841 previstos a final de 2026.",
+        "source": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+      },
+      "date": "2026-11-28",
+      "topics": [
+        "pensiones",
+        "debate"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "hucha de las pensiones",
+        "fondo de reserva",
+        "pensiones",
+        "multiplicado por tres",
+        "20.000 millones",
+        "sanchez"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: verificaciones del debate a cuatro",
+          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+        }
+      ]
+    },
+    {
+      "id": "alquiler-476000",
+      "claim": "Sánchez: «Desde la ley de vivienda, la oferta de alquiler ha aumentado en 476.000 viviendas»",
+      "verdict": "falso",
+      "summary": "Esa cifra corresponde a 2021-2025, no al periodo desde la ley (mayo de 2023). Para ese periodo el propio Ministerio de Vivienda da 420.000, y otras fuentes, como Idealista, hablan de caída de la oferta.",
+      "facts": [
+        "Idealista calcula que la oferta anunciada cayó un 30% desde la ley; el Observatorio del Alquiler, más de 120.000 viviendas menos comercializadas entre 2022 y 2024.",
+        "Las fuentes miden cosas distintas (contratos declarados a Hacienda frente a anuncios), por eso dan cifras opuestas."
+      ],
+      "realData": {
+        "value": "420.000",
+        "detail": "Viviendas incorporadas al alquiler desde la entrada en vigor de la ley, según el Ministerio de Vivienda.",
+        "source": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+      },
+      "date": "2026-11-28",
+      "topics": [
+        "vivienda",
+        "debate"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "alquiler",
+        "oferta de alquiler",
+        "ley de vivienda",
+        "476.000",
+        "pisos",
+        "sanchez"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: verificaciones del debate a cuatro",
+          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+        }
+      ]
+    },
+    {
+      "id": "viviendas-726000",
+      "claim": "Sánchez: «Hemos terminado en estos ocho años 726.000 viviendas»",
+      "verdict": "cierto",
+      "summary": "La cifra oficial es muy cercana: 719.602 viviendas terminadas entre el tercer trimestre de 2018 y el segundo de 2026.",
+      "facts": [],
+      "realData": {
+        "value": "719.602",
+        "detail": "Viviendas terminadas según el Observatorio de Vivienda y Suelo del Ministerio de Vivienda.",
+        "source": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+      },
+      "date": "2026-11-28",
+      "topics": [
+        "vivienda",
+        "debate"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "viviendas construidas",
+        "726.000",
+        "obra nueva",
+        "sanchez"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: verificaciones del debate a cuatro",
+          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+        }
+      ]
+    },
+    {
+      "id": "record-trabajadores",
+      "claim": "Sánchez: «Jamás ha habido tantos trabajadores en nuestro país»",
+      "verdict": "cierto",
+      "summary": "Es el máximo de la Encuesta de Población Activa, que empieza en 2002.",
+      "facts": [
+        "Son 3.508.500 ocupados más que en el segundo trimestre de 2018."
+      ],
+      "realData": {
+        "value": "22.852.600",
+        "detail": "Ocupados en el tercer trimestre de 2026, según la EPA del INE.",
+        "source": "https://mapaelectoral.es/actualidad/verificacion-debate-a-cuatro-datos-29n/"
+      },
+      "date": "2026-11-28",
+      "topics": [
+        "economia",
+        "debate"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "empleo",
+        "trabajadores",
+        "ocupados",
+        "paro",
+        "record",
+        "epa",
+        "sanchez"
+      ],
+      "sources": [
+        {
+          "name": "Mapa Electoral",
+          "url": "https://mapaelectoral.es/actualidad/verificacion-debate-a-cuatro-datos-29n/"
+        }
+      ]
+    },
+    {
+      "id": "renta-hogares-10",
+      "claim": "Sánchez: «La renta de los hogares ha subido un 10% por encima de la inflación»",
+      "verdict": "cierto",
+      "summary": "La renta disponible real por habitante subió un 10,03% entre el segundo trimestre de 2018 y el cuarto de 2025, según el indicador de la OCDE.",
+      "facts": [],
+      "realData": {
+        "value": "+10,03%",
+        "detail": "Renta disponible per cápita real, 2018-2025 (OCDE).",
+        "source": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+      },
+      "date": "2026-11-28",
+      "topics": [
+        "economia",
+        "debate"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "renta",
+        "hogares",
+        "poder adquisitivo",
+        "inflacion",
+        "sueldos",
+        "sanchez"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: verificaciones del debate a cuatro",
+          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+        }
+      ]
+    },
+    {
+      "id": "vivienda-76",
+      "claim": "Feijóo: «Comprar una vivienda es un 76% más caro» desde que gobierna Sánchez",
+      "verdict": "contexto",
+      "summary": "Depende del índice. Con el precio de los anuncios (Idealista), la compra subió un 75,9% desde junio de 2018: la frase cuadra. Con el índice oficial del INE, que mide compraventas reales, subió un 69,5%.",
+      "facts": [
+        "El alquiler anunciado subió un 45,2% en el mismo periodo (Idealista)."
+      ],
+      "realData": {
+        "value": "+69,5%",
+        "detail": "Índice de Precios de Vivienda del INE, del segundo trimestre de 2018 al segundo de 2026. Con precios de oferta de Idealista: +75,9%.",
+        "source": "https://mapaelectoral.es/actualidad/verificacion-debate-a-cuatro-datos-29n/"
+      },
+      "date": "2026-11-28",
+      "topics": [
+        "vivienda",
+        "debate"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "vivienda",
+        "precio",
+        "comprar piso",
+        "76%",
+        "mas caro",
+        "feijoo",
+        "alquiler"
+      ],
+      "sources": [
+        {
+          "name": "Mapa Electoral",
+          "url": "https://mapaelectoral.es/actualidad/verificacion-debate-a-cuatro-datos-29n/"
+        },
+        {
+          "name": "Maldita: verificaciones del debate a cuatro",
+          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+        }
+      ]
+    },
+    {
+      "id": "irregular-40",
+      "claim": "Feijóo: «La inmigración irregular ha subido un 40%»",
+      "verdict": "cierto",
+      "summary": "Comparando el 1 de enero al 15 de noviembre de 2026 con el mismo periodo de 2025, el aumento es del 39,4%, sin contar las entradas masivas en Ceuta de julio.",
+      "facts": [],
+      "realData": {
+        "value": "+39,4%",
+        "detail": "44.238 llegadas en 2026 frente a 31.742 en 2025. Con Ceuta, más de un 200%.",
+        "source": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+      },
+      "date": "2026-11-28",
+      "topics": [
+        "migracion",
+        "debate"
+      ],
+      "about": [
+        "PP",
+        "Migrantes"
+      ],
+      "keywords": [
+        "inmigracion irregular",
+        "pateras",
+        "40%",
+        "llegadas",
+        "feijoo"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: verificaciones del debate a cuatro",
+          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+        }
+      ]
+    },
+    {
+      "id": "pisos-turisticos-1",
+      "claim": "Feijóo: «Los pisos turísticos son un 1%»",
+      "verdict": "contexto",
+      "summary": "A nivel nacional es casi así: el INE los sitúa en el 1,28% de las viviendas (máximo de 1,52% en agosto de 2024). Pero en distritos de Málaga, Baleares o Las Palmas superan el 20%.",
+      "facts": [],
+      "realData": {
+        "value": "1,28%",
+        "detail": "Pisos turísticos sobre el total de viviendas, según el INE.",
+        "source": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+      },
+      "date": "2026-11-28",
+      "topics": [
+        "vivienda",
+        "debate"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "pisos turisticos",
+        "airbnb",
+        "vivienda turistica",
+        "1%",
+        "feijoo"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: verificaciones del debate a cuatro",
+          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+        }
+      ]
+    },
+    {
+      "id": "colau-pp-organizacion",
+      "claim": "Colau: «Han condenado al PP por organización criminal»",
+      "verdict": "falso",
+      "summary": "El PP no ha sido condenado penalmente. En el caso Gürtel fue condenado a título civil, como partícipe a título lucrativo (devolver el dinero del que se benefició), y en los papeles de Bárcenas como responsable civil subsidiario.",
+      "facts": [
+        "Sí hubo condenas por asociación ilícita, pero a personas, no al partido."
+      ],
+      "realData": {
+        "value": "0 condenas penales",
+        "detail": "Al partido: responsabilidad civil en Gürtel (2018 y 2022) y en los papeles de Bárcenas (2021).",
+        "source": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+      },
+      "date": "2026-11-28",
+      "topics": [
+        "debate"
+      ],
+      "about": [
+        "Sumar/izquierda",
+        "PP"
+      ],
+      "keywords": [
+        "gurtel",
+        "organizacion criminal",
+        "condenado",
+        "corrupcion",
+        "pp condenado",
+        "colau"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: verificaciones del debate a cuatro",
+          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+        },
+        {
+          "name": "Mapa Electoral",
+          "url": "https://mapaelectoral.es/actualidad/verificacion-debate-a-cuatro-datos-29n/"
+        }
+      ]
+    },
+    {
+      "id": "colau-smi",
+      "claim": "Colau: «El PP ha votado hasta cuatro veces en contra de subir el salario mínimo»",
+      "verdict": "falso",
+      "summary": "El salario mínimo no se vota en el Congreso: lo fija el Gobierno por decreto, tras consultar a patronal y sindicatos.",
+      "facts": [],
+      "realData": null,
+      "date": "2026-11-28",
+      "topics": [
+        "economia",
+        "debate"
+      ],
+      "about": [
+        "Sumar/izquierda",
+        "PP"
+      ],
+      "keywords": [
+        "salario minimo",
+        "smi",
+        "votar en contra",
+        "colau",
+        "sueldo"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: verificaciones del debate a cuatro",
+          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+        }
+      ]
+    },
+    {
+      "id": "colau-pensiones-smi",
+      "claim": "Colau: «Millones de personas cobran una pensión por debajo del salario mínimo»",
+      "verdict": "cierto",
+      "summary": "En octubre de 2026, más de la mitad de las pensiones contributivas estaban por debajo del SMI (1.221 euros brutos al mes en 2026).",
+      "facts": [],
+      "realData": {
+        "value": "5.926.902",
+        "detail": "Pensiones contributivas por debajo del SMI: el 56,1% del total.",
+        "source": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+      },
+      "date": "2026-11-28",
+      "topics": [
+        "pensiones",
+        "debate"
+      ],
+      "about": [
+        "Sumar/izquierda"
+      ],
+      "keywords": [
+        "pensiones",
+        "salario minimo",
+        "pensiones bajas",
+        "colau"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: verificaciones del debate a cuatro",
+          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+        }
+      ]
+    },
+    {
+      "id": "abascal-dependencia",
+      "claim": "Abascal: «Más de 30.000 personas mueren al año esperando la dependencia»",
+      "verdict": "cierto",
+      "summary": "Según el Observatorio Estatal para la Dependencia, en 2025 murieron 32.704 personas en lista de espera (34.252 en 2024).",
+      "facts": [
+        "En los nueve primeros meses de 2026, 21.374: 78 al día."
+      ],
+      "realData": {
+        "value": "32.704",
+        "detail": "Personas fallecidas en lista de espera de la dependencia en 2025.",
+        "source": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+      },
+      "date": "2026-11-28",
+      "topics": [
+        "sanidad",
+        "debate"
+      ],
+      "about": [
+        "Vox"
+      ],
+      "keywords": [
+        "dependencia",
+        "listas de espera",
+        "muertos",
+        "abascal",
+        "ayudas dependencia"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: verificaciones del debate a cuatro",
+          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+        }
+      ]
+    },
+    {
+      "id": "abascal-seis-millones",
+      "claim": "Abascal: «En los últimos seis años han entrado en España seis millones de personas, según el INE»",
+      "verdict": "enganoso",
+      "summary": "El INE no publica esa cifra. Entre 2021 y 2024 llegaron 4,69 millones, pero también se fueron 2,5 millones. La población nacida en el extranjero creció en 3,16 millones en seis años.",
+      "facts": [
+        "Con el ritmo de 2022-2024, las entradas de seis años podrían superar los seis millones, pero es una estimación, no un dato publicado."
+      ],
+      "realData": {
+        "value": "+3,16 millones",
+        "detail": "Aumento neto de la población nacida en el extranjero entre julio de 2020 y julio de 2026 (de 7,14 a 10,30 millones, INE). Saldo migratorio 2021-2024: 2,19 millones.",
+        "source": "https://mapaelectoral.es/actualidad/verificacion-debate-a-cuatro-datos-29n/"
+      },
+      "date": "2026-11-28",
+      "topics": [
+        "migracion",
+        "debate"
+      ],
+      "about": [
+        "Vox",
+        "Migrantes"
+      ],
+      "keywords": [
+        "seis millones",
+        "inmigrantes",
+        "han entrado",
+        "extranjeros",
+        "abascal",
+        "invasion"
+      ],
+      "sources": [
+        {
+          "name": "Mapa Electoral",
+          "url": "https://mapaelectoral.es/actualidad/verificacion-debate-a-cuatro-datos-29n/"
+        }
+      ]
+    },
+    {
+      "id": "abascal-no-cotizan",
+      "claim": "Abascal: «La mitad de los extranjeros extracomunitarios no cotizan»",
+      "verdict": "enganoso",
+      "summary": "Cruzando afiliados a la Seguridad Social (2,7 millones) con la población extracomunitaria en edad de trabajar (4,4 millones), sale un 38%, no un 50%. En la población general la proporción es del 31%.",
+      "facts": [
+        "La tasa de empleo de los extracomunitarios es del 64,4%, frente al 69,7% de los españoles.",
+        "Son fuentes distintas, así que el cálculo es aproximado."
+      ],
+      "realData": {
+        "value": "38%",
+        "detail": "Extracomunitarios de 15 a 64 años sin afiliación a la Seguridad Social (31% en el conjunto de la población).",
+        "source": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+      },
+      "date": "2026-11-28",
+      "topics": [
+        "migracion",
+        "debate"
+      ],
+      "about": [
+        "Vox",
+        "Migrantes"
+      ],
+      "keywords": [
+        "no cotizan",
+        "extracomunitarios",
+        "paguitas",
+        "seguridad social",
+        "inmigrantes trabajan",
+        "abascal"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: verificaciones del debate a cuatro",
+          "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
         }
       ]
     }

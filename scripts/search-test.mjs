@@ -30,6 +30,11 @@ const CASES = [
   ['vox quita las ayudas al cine', 'bola-negra-ayudas', 2],
   ['le dieron una paliza a un gay en la sede de vox', 'agresion-bambu-29n', 1],
   ['paliza homofoba en pamplona', 'agresion-pamplona', 1],
+  ['abascal dijo que las violaciones se triplicaron', 'violaciones-triplicado', 1],
+  ['la hucha de las pensiones', 'hucha-pensiones-x3', 1],
+  ['los extranjeros no cotizan', 'abascal-no-cotizan', 2],
+  ['el pp condenado por organizacion criminal', 'colau-pp-organizacion', 1],
+  ['los pisos estan un 76% mas caros', 'vivienda-76', 1],
 ];
 
 let failed = 0;

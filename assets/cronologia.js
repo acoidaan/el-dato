@@ -9,7 +9,7 @@
     'derechos': 'Derechos y leyes', 'proceso': 'Proceso electoral', 'voto-correo': 'Voto por correo',
     'papeletas': 'Papeletas', 'censo': 'Censo y nacionalidad', 'resultados': 'Resultados', 'encuestas': 'Encuestas',
     'debate': 'Debate a cuatro', 'migracion': 'Inmigración', 'pensiones': 'Pensiones', 'seguridad': 'Seguridad',
-    'economia': 'Economía', 'sanidad': 'Sanidad', 'ia': 'Montajes e IA', 'cultura': 'Cultura',
+    'economia': 'Economía', 'sanidad': 'Sanidad', 'ia': 'Montajes e IA', 'cultura': 'Cultura', 'vivienda': 'Vivienda',
   };
   const KEY_DATES = new Set(['2026-10-05', '2026-11-29']);
 
@@ -40,6 +40,10 @@
           el('span', { class: 'day-claim-q', text: c.claim })),
         el('div', { class: 'day-claim-body' },
           el('p', { text: c.summary }),
+          c.realData ? el('div', { class: 'real' },
+            el('span', { class: 'real-label', text: 'El dato real' }),
+            el('strong', { class: 'real-value', text: c.realData.value }),
+            el('p', { class: 'real-detail', text: c.realData.detail })) : null,
           el('p', { class: 'day-claim-links' },
             el('a', { href: './#' + c.id, text: 'Ver la ficha completa' }), ' ',
             ...c.sources.slice(0, 3).map((s) => [el('span', { 'aria-hidden': 'true', text: '/' }), ' ', el('a', { href: s.url, rel: 'noopener', text: s.name }), ' ']).flat()))

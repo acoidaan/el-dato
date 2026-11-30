@@ -27,6 +27,7 @@
     'sanidad': 'Sanidad',
     'ia': 'Montajes e IA',
     'cultura': 'Cultura',
+    'vivienda': 'Vivienda',
   };
 
   const $ = (sel) => document.querySelector(sel);
@@ -52,6 +53,14 @@
     return el('span', { class: 'stamp', 'data-v': v, text: VERDICTS[v].label });
   }
 
+  function realBox(r) {
+    if (!r) return null;
+    return el('div', { class: 'real' },
+      el('span', { class: 'real-label', text: 'El dato real' }),
+      el('strong', { class: 'real-value', text: r.value }),
+      el('p', { class: 'real-detail' }, r.detail + ' ', el('a', { href: r.source, rel: 'noopener', text: 'Fuente' })));
+  }
+
   function claimItem(c, why) {
     const more = el('details', { class: 'more' },
       el('summary', { text: 'Datos y fuentes' }),
@@ -74,6 +83,7 @@
       stamp(c.verdict),
       el('div', { class: 'claim-body' },
         el('p', { text: c.summary }),
+        realBox(c.realData),
         el('div', { class: 'claim-meta' },
           el('span', { text: 'Verificado el ' + fmtDate(c.date) }),
           el('span', { text: c.topics.map((t) => TOPICS[t] || t).join(', ') }),

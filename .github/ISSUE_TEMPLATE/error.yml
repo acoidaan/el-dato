@@ -1,0 +1,25 @@
+name: Hay un error en una ficha
+description: Un dato mal, una fuente que no dice lo que pone o un veredicto que no se sostiene
+title: "[Error] "
+labels: ["error"]
+body:
+  - type: input
+    id: ficha
+    attributes:
+      label: ¿Qué ficha?
+      description: Pega el enlace de la ficha (botón «Copiar enlace»).
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: ¿Qué está mal?
+    validations:
+      required: true
+  - type: textarea
+    id: fuente
+    attributes:
+      label: Fuente que lo demuestra
+      description: Sin fuente no podemos corregirlo.
+    validations:
+      required: true

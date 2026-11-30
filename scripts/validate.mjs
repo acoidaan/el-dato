@@ -6,10 +6,11 @@ import { readFileSync } from 'node:fs';
 
 const VERDICTS = ['falso', 'enganoso', 'sin-pruebas', 'contexto', 'cierto', 'prediccion', 'abierto'];
 const TOPICS = ['derechos', 'proceso', 'voto-correo', 'papeletas', 'censo', 'resultados', 'encuestas',
-  'debate', 'migracion', 'pensiones', 'seguridad', 'economia', 'sanidad', 'ia', 'cultura'];
+  'debate', 'migracion', 'pensiones', 'seguridad', 'economia', 'sanidad', 'ia', 'cultura', 'vivienda'];
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
 
 const errors = [];
+const warnings = [];
 const fail = (msg) => errors.push(msg);
 const load = (p) => {
   try { return JSON.parse(readFileSync(new URL('../' + p, import.meta.url), 'utf8')); }
@@ -41,6 +42,12 @@ if (claimsData) {
       if (!/^https:\/\//.test(s.url || '')) fail(`${where}: la fuente ${j} necesita una URL https`);
     });
     if (!Array.isArray(c.facts)) fail(`${where}: "facts" debe ser una lista (puede estar vacía)`);
+    if (c.realData) {
+      const r = c.realData;
+      if (!r.value || !r.detail || !/^https:\/\//.test(r.source || '')) fail(`${where}: "realData" necesita value, detail y una fuente https`);
+    } else if (/\d/.test(c.claim) && !['prediccion', 'abierto'].includes(c.verdict)) {
+      warnings.push(`${where}: la afirmación tiene cifras pero no "realData" con el dato correcto`);
+    }
   });
 }
 
@@ -86,4 +93,5 @@ if (errors.length) {
   console.error(`✗ ${errors.length} error(es):\n` + errors.map((e) => '  - ' + e).join('\n'));
   process.exit(1);
 }
+if (warnings.length) console.warn(`⚠ ${warnings.length} aviso(s):\n` + warnings.map((w) => '  - ' + w).join('\n'));
 console.log(`✓ ${ids.size} verificaciones y ${(timeline?.events || []).length} eventos correctos`);

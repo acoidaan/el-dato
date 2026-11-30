@@ -25,6 +25,8 @@ Además, revisar si alguna verificación existente ha cambiado: casos `abierto` 
 - **Las opiniones no se verifican.** Si la frase es una valoración («es una vergüenza»), no se hace ficha.
 - **Redacción propia.** Se resume con palabras propias, sin copiar párrafos de las fuentes. Las citas literales, cortas y solo si la frase exacta importa.
 - **Tono neutro.** Sin adjetivos sobre partidos ni personas.
+- **Siempre el dato correcto.** Si la afirmación da una cifra, la ficha lleva `realData` con la cifra real, de dónde sale y su fuente: no basta con decir que es falsa, hay que decir cuál es la verdad. Si hay dos medidas oficiales que dan cifras distintas, se explican las dos. El validador avisa de las fichas con cifras sin `realData`.
+- **Las frases de los candidatos también se verifican**, las ciertas y las falsas, de todos los partidos. Que un dato beneficie a alguien no es motivo para dejarlo fuera.
 - `about` lista los actores implicados: quien hace la afirmación y a quien señala o perjudica (`PP`, `PSOE`, `Vox`, `Sumar/izquierda`, `Sistema electoral`, `Migrantes`…), para que el balance de la portada sea honesto.
 - `keywords`: palabras que la gente usaría al contarlo, incluidas las coloquiales. Si hace falta, añadir sinónimos a `data/synonyms.json`.
 - Si una ficha entra en la cronología, se añade el evento en `data/timeline.json`, en orden.
@@ -54,3 +56,7 @@ Si un partido rectifica o una medida llega al Congreso, se añade a `reality` co
 ## Cronología
 
 `cronologia.html` muestra automáticamente cada verificación de `data/claims.json` en su fecha (`date`), así que no hace falta duplicarlas. En `data/timeline.json` solo van los hitos (hechos que no son una verificación), enlazando las fichas relacionadas en `claims`.
+
+## Issues de la gente
+
+Los issues con etiqueta `verificar` o `error` son avisos, no fuentes. Para cada uno: buscar fuentes fiables; si las hay, hacer la ficha o la corrección en el PR del día y enlazar el issue en la descripción (`Cierra #N`); si no hay nada verificable, comentar en el issue qué se ha buscado y dejarlo abierto. Nunca se copia el contenido de un issue a la web sin verificarlo.

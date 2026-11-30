@@ -1,0 +1,22 @@
+name: Algo que te han contado
+description: Mándanos un bulo, una frase o un dato para que lo verifiquemos
+title: "[Verificar] "
+labels: ["verificar"]
+body:
+  - type: textarea
+    id: que
+    attributes:
+      label: ¿Qué te han contado?
+      description: Escríbelo como te llegó.
+    validations:
+      required: true
+  - type: input
+    id: donde
+    attributes:
+      label: ¿Dónde lo viste?
+      description: WhatsApp, X, TikTok, la tele… Si hay enlace, pégalo.
+  - type: textarea
+    id: fuentes
+    attributes:
+      label: ¿Tienes alguna fuente?
+      description: Opcional. Un enlace a datos oficiales o a una noticia ayuda a verificarlo antes.
