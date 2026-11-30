@@ -35,6 +35,7 @@ const CASES = [
   ['los extranjeros no cotizan', 'abascal-no-cotizan', 2],
   ['el pp condenado por organizacion criminal', 'colau-pp-organizacion', 1],
   ['los pisos estan un 76% mas caros', 'vivienda-76', 1],
+  ['me han dicho que la inflación en españa es la más alta de europa', 'inflacion-mas-alta-europa', 2],
 ];
 
 let failed = 0;

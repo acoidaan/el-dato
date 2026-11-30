@@ -2150,6 +2150,56 @@
           "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
         }
       ]
+    },
+    {
+      "id": "inflacion-mas-alta-europa",
+      "claim": "Con Sánchez la inflación en España es la más alta de Europa",
+      "verdict": "falso",
+      "summary": "España ha estado entre las más altas de las grandes economías del euro (Alemania, Francia, Italia y España), pero no es la más alta de Europa: en septiembre de 2026 había cinco países de la eurozona con una tasa mayor, y en octubre Italia superó a España entre las grandes.",
+      "facts": [
+        "Según el dato adelantado de Eurostat que recoge Euronews, en septiembre de 2026 la eurozona marcó un 3,8% y España un 5,0%: la más alta de las cuatro grandes economías, pero sexta del euro.",
+        "Por delante de España estaban Lituania (6,1%), Bulgaria (5,6%), Chipre (5,2%), Luxemburgo (5,2%) y Grecia (5,1%).",
+        "En octubre de 2026, con las estimaciones de cada oficina estadística nacional, Italia (5,4%; 5,6% armonizada) superó a España (4,9%) entre las cuatro grandes.",
+        "La comparación entre países se hace con el IPCA (índice armonizado), no con el IPC nacional."
+      ],
+      "realData": {
+        "value": "4,9% (IPCA, octubre de 2026)",
+        "detail": "Tasa anual de España según el INE, dato definitivo publicado el 13 de noviembre de 2026, igual que el IPC general (4,9%). En septiembre, según Eurostat, estaba en el 5,0%, sexta del euro; la eurozona estaba en el 3,8%.",
+        "source": "https://www.ine.es/dyngs/Prensa/IPC1026.htm"
+      },
+      "date": "2026-11-30",
+      "topics": [
+        "economia",
+        "debate"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "inflacion",
+        "precios",
+        "ipc",
+        "mas alta de europa",
+        "subida de precios",
+        "vida cara",
+        "sanchez",
+        "eurozona",
+        "debate a cuatro"
+      ],
+      "sources": [
+        {
+          "name": "INE: IPC de octubre de 2026 (datos definitivos)",
+          "url": "https://www.ine.es/dyngs/Prensa/IPC1026.htm"
+        },
+        {
+          "name": "Euronews: inflación de la eurozona en septiembre de 2026 (dato adelantado de Eurostat)",
+          "url": "https://es.euronews.com/2026/10/02/la-inflacion-de-la-eurozona-sube-al-38-esta-su-pais-entre-los-peores"
+        },
+        {
+          "name": "Euronews: inflación de octubre en Alemania, Francia, Italia y España",
+          "url": "https://es.euronews.com/2026/10/30/italia-lidera-la-inflacion-de-octubre-entre-alemania-francia-y-espana"
+        }
+      ]
     }
   ]
 }
