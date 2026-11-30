@@ -25,6 +25,7 @@ const CASES = [
   ['lo de que deje el móvil en casa', 'movil-en-casa', 2],
   ['que pasa con la ley trans', 'pp-ley-trans', 1],
   ['indra cuenta los votos', 'ley-nietos-indra', 2],
+  ['lo de los 56 derechos que quita vox', 'amnistia-57', 2],
 ];
 
 let failed = 0;

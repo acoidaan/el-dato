@@ -1,0 +1,528 @@
+{
+  "updated": "2026-11-30",
+  "report": {
+    "title": "Amnistía Internacional: los programas del 29N frente a los derechos humanos",
+    "published": "2026-11-24",
+    "totals": {
+      "positivas": 162,
+      "divergencias": 48,
+      "retrocesos": 56,
+      "total": 266
+    },
+    "byParty": [
+      {
+        "party": "PP",
+        "positivas": 12,
+        "divergencias": 9,
+        "retrocesos": 29
+      },
+      {
+        "party": "Vox",
+        "positivas": 0,
+        "divergencias": 7,
+        "retrocesos": 24
+      },
+      {
+        "party": "PSOE",
+        "positivas": 38,
+        "divergencias": 12,
+        "retrocesos": 2
+      },
+      {
+        "party": "Podemos",
+        "positivas": 69,
+        "divergencias": 15,
+        "retrocesos": 1
+      },
+      {
+        "party": "Frente Amplio",
+        "positivas": 43,
+        "divergencias": 5,
+        "retrocesos": 0
+      }
+    ],
+    "notes": [
+      "La primera nota de prensa (24 de noviembre) hablaba de 57 retrocesos sobre 267 medidas, y así lo recogió la prensa. Los documentos de Amnistía publicados después dan 56 sobre 266.",
+      "Amnistía advierte de que su recuento recoge las filas seleccionadas en seis temas, no todo cada programa ni su tamaño: que un partido tenga más medidas analizadas no significa que su programa sea más largo.",
+      "Amnistía no ha publicado la lista completa de las 56. Aquí están todas las que describe en sus documentos, agrupadas como las presenta."
+    ],
+    "sources": [
+      {
+        "name": "Amnistía: cuadro por partidos y temas (PDF)",
+        "url": "https://www.es.amnesty.org/fileadmin/user_upload/Manga_29N26_los_programas_frente_a_los_derechos_humanos.pdf"
+      },
+      {
+        "name": "Amnistía: artículo de análisis",
+        "url": "https://www.es.amnesty.org/en-que-estamos/blog/historia/articulo/programas-electorales-2026-derechos-humanos/"
+      },
+      {
+        "name": "Amnistía: nota de prensa",
+        "url": "https://www.es.amnesty.org/en-que-estamos/noticias/noticia/articulo/amnistia-internacional-identifica-al-menos-57-retrocesos-en-derechos-humanos-concentrados-en-los-programas-electorales-de-pp-y-vox/"
+      },
+      {
+        "name": "Amnistía: nota con el detalle por medidas",
+        "url": "https://blogs.es.amnesty.org/castilla-la-mancha/2026/11/24/amnistia-internacional-identifica-al-menos-57-retrocesos-en-derechos-humanos-concentrados-en-los-programas-electorales-de-pp-y-vox/"
+      }
+    ]
+  },
+  "themes": {
+    "vivienda": "Vivienda",
+    "mujeres": "Derechos de las mujeres",
+    "lgtbi": "Derechos LGTBIQ+",
+    "migracion": "Migración y asilo",
+    "protesta": "Protesta y libertad de expresión",
+    "exterior": "Gaza e Israel"
+  },
+  "laws": {
+    "penal": {
+      "label": "Reformar el Código Penal, que es una ley orgánica (Ley Orgánica 10/1995)",
+      "organic": true,
+      "source": "https://www.congreso.es/public_oficiales/L14/CONG/BOCG/B/BOCG-14-B-255-1.PDF"
+    },
+    "extranjeria": {
+      "label": "Reformar la Ley de Extranjería, que es una ley orgánica (Ley Orgánica 4/2000)",
+      "organic": true,
+      "source": "https://repositorio.comillas.edu/rest/bitstreams/415516/retrieve"
+    },
+    "aborto": {
+      "label": "Reformar la ley del aborto, que es una ley orgánica (Ley Orgánica 2/2010)",
+      "organic": true,
+      "source": "https://elderecho.com/ley-del-aborto-avalada-por-tribunal-constitucional"
+    },
+    "vivienda": {
+      "label": "Derogar o cambiar la Ley 12/2023 por el derecho a la vivienda, que es una ley ordinaria",
+      "organic": false,
+      "source": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes/paginas/2023/040523-nueva-ley-vivienda-2023.aspx"
+    },
+    "trans": {
+      "label": "Cambiar la Ley 4/2023 (conocida como Ley Trans), que es una ley ordinaria",
+      "organic": false,
+      "source": "https://www.es.amnesty.org/fileadmin/user_upload/Manga_29N26_los_programas_frente_a_los_derechos_humanos.pdf"
+    }
+  },
+  "majorityNote": {
+    "text": "Una ley orgánica necesita mayoría absoluta del Congreso (176 de 350 diputados) en la votación final. Una ley ordinaria, mayoría simple. Según el escrutinio provisional, PP y Vox suman 184 diputados.",
+    "sources": [
+      {
+        "name": "Constitución, art. 81 (La Moncloa)",
+        "url": "https://www.lamoncloa.gob.es/espana/leyfundamental/paginas/titulo_tercero.aspx"
+      },
+      {
+        "name": "Maldita: resultados del 29N",
+        "url": "https://maldita.es/prebunking/20261130/datos-elecciones-29n/"
+      }
+    ]
+  },
+  "measures": [
+    {
+      "id": "pp-derogar-vivienda",
+      "party": "PP",
+      "number": null,
+      "theme": "vivienda",
+      "proposal": "Derogar la Ley 12/2023 por el derecho a la vivienda.",
+      "amnesty": "Quitaría las herramientas que contienen el precio del alquiler (zonas tensionadas e índice de referencia) en plena crisis de vivienda. Lo considera contrario al principio de no regresión del Pacto Internacional de Derechos Económicos, Sociales y Culturales (art. 2.1).",
+      "reality": [
+        {
+          "text": "La ley permite limitar el alquiler en las zonas que se declaren tensionadas: si el casero es un gran propietario, el precio de un contrato nuevo no puede superar el índice de referencia.",
+          "source": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/paginas/2024/indice-referencia-precio-alquiler-vivienda-sepavi.aspx"
+        },
+        {
+          "text": "Declarar una zona tensionada depende de cada comunidad autónoma, así que el efecto real de la ley varía según dónde vivas.",
+          "source": "https://www.garrigues.com/es_ES/noticia/nueva-ley-vivienda-6-claves"
+        },
+        {
+          "text": "Desde 2025 la subida anual de los alquileres está limitada por un índice que calcula el INE (el IRAV).",
+          "source": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes/paginas/2023/040523-nueva-ley-vivienda-2023.aspx"
+        },
+        {
+          "text": "Vox propone lo mismo. En el lado de los efectos positivos, Amnistía valora el objetivo del PP de un millón de viviendas, aunque critica que no diga cuántas serán sociales.",
+          "source": "https://www.es.amnesty.org/fileadmin/user_upload/Manga_29N26_los_programas_frente_a_los_derechos_humanos.pdf"
+        }
+      ],
+      "law": "vivienda"
+    },
+    {
+      "id": "pp-desalojo-empadronamiento",
+      "party": "PP",
+      "number": "27 y 157",
+      "theme": "vivienda",
+      "proposal": "Recuperar las viviendas ocupadas en 48 horas y anular el empadronamiento de la persona que ocupa.",
+      "amnesty": "Desalojar sin un análisis de proporcionalidad de cada caso. Anular el padrón puede cortar el acceso a la sanidad, la educación y los servicios sociales.",
+      "reality": [
+        {
+          "text": "El PSOE propone algo parecido: juicios rápidos y desalojo de viviendas ocupadas en 48 horas. Amnistía también lo cuenta como retroceso.",
+          "source": "https://www.es.amnesty.org/fileadmin/user_upload/Manga_29N26_los_programas_frente_a_los_derechos_humanos.pdf"
+        }
+      ],
+      "law": null
+    },
+    {
+      "id": "psoe-desalojo-48h",
+      "party": "PSOE",
+      "number": "438",
+      "theme": "vivienda",
+      "proposal": "Juicios rápidos por usurpación y allanamiento, y desalojo de viviendas ocupadas en 48 horas.",
+      "amnesty": "Pone en riesgo el análisis de proporcionalidad que recomienda la ONU antes de cualquier desalojo.",
+      "reality": [
+        {
+          "text": "Es uno de los 2 retrocesos que Amnistía atribuye al PSOE. El PP lleva en su programa una medida similar.",
+          "source": "https://www.es.amnesty.org/fileadmin/user_upload/Manga_29N26_los_programas_frente_a_los_derechos_humanos.pdf"
+        }
+      ],
+      "law": null
+    },
+    {
+      "id": "vox-derogar-vivienda",
+      "party": "Vox",
+      "number": null,
+      "theme": "vivienda",
+      "proposal": "Derogar la Ley de Vivienda y hacer desalojos de viviendas ocupadas en menos de 24 horas.",
+      "amnesty": "El mismo motivo que en el caso del PP: elimina los límites al alquiler y acelera desalojos sin valorar la proporcionalidad.",
+      "reality": [
+        {
+          "text": "Los límites al alquiler de la ley solo se aplican en las zonas que las comunidades autónomas declaren tensionadas.",
+          "source": "https://www.garrigues.com/es_ES/noticia/nueva-ley-vivienda-6-claves"
+        }
+      ],
+      "law": "vivienda"
+    },
+    {
+      "id": "vox-prioridad-vivienda",
+      "party": "Vox",
+      "number": null,
+      "theme": "vivienda",
+      "proposal": "«Las casas, en España, para los españoles»: prioridad nacional en la vivienda protegida y en las ayudas.",
+      "amnesty": "Es discriminación directa por nacionalidad u origen, contraria al Pacto Internacional de Derechos Económicos, Sociales y Culturales (art. 2.2). Además dejaría sin ayudas a las personas en situación irregular.",
+      "reality": [],
+      "law": null
+    },
+    {
+      "id": "vox-alquiler-irregulares",
+      "party": "Vox",
+      "number": null,
+      "theme": "vivienda",
+      "proposal": "Prohibir alquilar a personas en situación irregular, exigir que se acredite la residencia legal para firmar contratos y controlar el empadronamiento.",
+      "amnesty": "Empujaría a estas personas a infraviviendas y a la exclusión.",
+      "reality": [],
+      "law": null
+    },
+    {
+      "id": "pp-burka",
+      "party": "PP",
+      "number": "43",
+      "theme": "mujeres",
+      "proposal": "Prohibir el burka y el niqab en los espacios públicos.",
+      "amnesty": "Lo considera discriminatorio y contrario a la libertad de religión y de expresión (Pacto Internacional de Derechos Civiles y Políticos, arts. 18, 19 y 26).",
+      "reality": [
+        {
+          "text": "El Tribunal Europeo de Derechos Humanos falló en 2014 (S.A.S. contra Francia) que la prohibición francesa del velo integral en espacios públicos no vulnera el Convenio Europeo, apoyándose en el margen de apreciación de cada Estado.",
+          "source": "https://www.cepc.es/sites/default/files/2021-12/37425jaimegajardofalconrdce51.pdf"
+        },
+        {
+          "text": "Amnistía criticó entonces esa sentencia y mantiene la misma postura en este informe.",
+          "source": "https://www.amnesty.org/es/latest/news/2014/07/sentencia-tribunal-eur-ddhh-velo-integral-castiga-mujeres-creencias/"
+        },
+        {
+          "text": "El PP ya llevó esta propuesta al Congreso en marzo de 2026.",
+          "source": "https://www.elespanol.com/espana/politica/20260310/pp-pide-congreso-vetar-uso-burka-niqab-limitar-ley-trans-misma-iniciativa/1003744163191_0.html"
+        }
+      ],
+      "law": null
+    },
+    {
+      "id": "vox-velo-escuelas",
+      "party": "Vox",
+      "number": "71",
+      "theme": "mujeres",
+      "proposal": "Extender la prohibición de cubrirse el rostro a todos los espacios públicos, en especial a los centros educativos, y prohibir el burka y el niqab.",
+      "amnesty": "Los mismos motivos que la medida del PP: libertad religiosa y de expresión, y no discriminación.",
+      "reality": [
+        {
+          "text": "La sentencia S.A.S. contra Francia (2014) avaló una prohibición general del velo integral en la vía pública. Sobre centros educativos en concreto, no hemos encontrado todavía una resolución aplicable.",
+          "source": "https://www.cepc.es/sites/default/files/2021-12/37425jaimegajardofalconrdce51.pdf"
+        }
+      ],
+      "law": null
+    },
+    {
+      "id": "vox-leyes-hombres",
+      "party": "Vox",
+      "number": "47",
+      "theme": "mujeres",
+      "proposal": "Derogar las leyes que, según su programa, «han criminalizado a los hombres».",
+      "amnesty": "Supone negar la violencia de género y choca con el Convenio de Estambul y con la Convención de la ONU contra la discriminación de la mujer (CEDAW).",
+      "reality": [
+        {
+          "text": "La cita de Amnistía no dice qué leyes concretas derogaría. El programa de Vox para el 29N retiró la mayoría de sus medidas antigénero anteriores.",
+          "source": "https://www.newtral.es/vox-medidas-genero-femonacionalismo/20261118/"
+        }
+      ],
+      "law": null
+    },
+    {
+      "id": "vox-vida-concepcion",
+      "party": "Vox",
+      "number": "98",
+      "theme": "mujeres",
+      "proposal": "Defender el «derecho a la vida desde su concepción» y proteger la objeción de conciencia de los sanitarios.",
+      "amnesty": "Restringiría todavía más el acceso al aborto.",
+      "reality": [
+        {
+          "text": "El programa del 29N ya no pide derogar la ley del aborto, a diferencia del de 2023.",
+          "source": "https://www.elespanol.com/espana/politica/20261112/vox-rebaja-exigencias-aborto-memoria-no-pide-derogar-leyes-vuelca-programa-inmigracion/1003744456278_0.html"
+        },
+        {
+          "text": "El Tribunal Constitucional avaló en 2023 el sistema de plazos de la ley de 2010 (sentencia 44/2023, siete votos contra cuatro).",
+          "source": "https://www.elsaltodiario.com/aborto/muere-recurso-del-pp-ley-del-aborto-2010-tribunal-constitucional"
+        },
+        {
+          "text": "Después avaló también la reforma de 2023 que permite abortar a los 16 y 17 años sin permiso de los padres, en respuesta a un recurso de Vox.",
+          "source": "https://okdiario.com/espana/constitucional-avala-aborto-que-menores-16-17-anos-puedan-abortar-sin-permiso-sus-padres-13010079"
+        }
+      ],
+      "law": "aborto"
+    },
+    {
+      "id": "pp-ley-trans",
+      "party": "PP",
+      "number": "115",
+      "theme": "lgtbi",
+      "proposal": "Revisar la Ley Trans: eliminar la libre autodeterminación registral del sexo y usar el sexo biológico en las categorías deportivas femeninas.",
+      "amnesty": "Volvería a imponer requisitos que, según el Experto Independiente de la ONU sobre orientación sexual e identidad de género, atentan contra la dignidad y la intimidad.",
+      "reality": [
+        {
+          "text": "El PP ya presentó en 2022 enmiendas a la Ley Trans para eliminar la autodeterminación registral.",
+          "source": "https://www.deia.eus/actualidad/sociedad/2022/11/02/pp-propone-eliminar-autodeterminacion-genero-6187328.amp.html"
+        },
+        {
+          "text": "Vox no tiene ninguna medida sobre derechos LGTBIQ+ en su programa, ni a favor ni en contra, según Amnistía.",
+          "source": "https://www.es.amnesty.org/fileadmin/user_upload/Manga_29N26_los_programas_frente_a_los_derechos_humanos.pdf"
+        }
+      ],
+      "law": "trans"
+    },
+    {
+      "id": "pp-rechazo-frontera",
+      "party": "PP",
+      "number": "13",
+      "theme": "migracion",
+      "proposal": "Retornos rápidos, readmisiones a través de Marruecos, refuerzo físico de la frontera y aplicar el rechazo en frontera también a quien entra a nado en Ceuta y Melilla.",
+      "amnesty": "Ahondaría en las devoluciones en caliente, que pueden dejar sin garantías a menores y a solicitantes de asilo.",
+      "reality": [
+        {
+          "text": "El Tribunal Constitucional avaló en 2020 el rechazo en frontera de Ceuta y Melilla (sentencia 172/2020), con una interpretación que exige respetar las garantías de los tratados internacionales y permite el control judicial de cada caso.",
+          "source": "https://www.boe.es/boe/dias/2020/12/22/pdfs/BOE-A-2020-16819.pdf"
+        },
+        {
+          "text": "Organizaciones como Migrantes con Derechos subrayan que cada rechazo debe cumplir esas condiciones fijadas por el Constitucional.",
+          "source": "https://www.caritas.es/main-files/uploads/2020/12/Nota-MigrantesConDerechos-Sentencia-TC-Devoluciones-17.12.2020.pdf"
+        }
+      ],
+      "law": null
+    },
+    {
+      "id": "pp-identificacion-7-dias",
+      "party": "PP",
+      "number": "37",
+      "theme": "migracion",
+      "proposal": "Identificar en un plazo de 7 días a quien llegue de forma irregular y ejecutar los retornos «sin demora».",
+      "amnesty": "Riesgo de detenciones de hecho y de procedimientos sin asistencia letrada ni intérprete.",
+      "reality": [],
+      "law": null
+    },
+    {
+      "id": "pp-menores-retorno",
+      "party": "PP",
+      "number": "46",
+      "theme": "migracion",
+      "proposal": "Hacer del retorno de los menores migrantes no acompañados un «objetivo prioritario»: determinar la edad en 72 horas, crear un delito de «fraude de edad», suprimir el informe individual y revisar la tutela automática.",
+      "amnesty": "Es contrario a la Convención sobre los Derechos del Niño, que obliga a valorar el interés superior de cada menor de forma individual.",
+      "reality": [],
+      "law": null
+    },
+    {
+      "id": "pp-asilo-terceros",
+      "party": "PP",
+      "number": "38",
+      "theme": "migracion",
+      "proposal": "Acuerdos con «países seguros» para examinar allí las solicitudes de asilo y crear centros de retorno en terceros países.",
+      "amnesty": "Sacar el examen del asilo fuera de España vacía de garantías el procedimiento.",
+      "reality": [],
+      "law": null
+    },
+    {
+      "id": "vox-expulsion-inmediata",
+      "party": "Vox",
+      "number": null,
+      "theme": "migracion",
+      "proposal": "Expulsar de inmediato a las personas migrantes en situación irregular, sin distinguir a menores ni a solicitantes de asilo. El programa habla de «invasores».",
+      "amnesty": "Ignora la valoración individual de cada caso y el principio de no devolución a un país donde la persona corra peligro.",
+      "reality": [
+        {
+          "text": "Incluso el rechazo en frontera que avaló el Constitucional en 2020 exige garantías individuales y control judicial.",
+          "source": "https://www.boe.es/boe/dias/2020/12/22/pdfs/BOE-A-2020-16819.pdf"
+        }
+      ],
+      "law": "extranjeria"
+    },
+    {
+      "id": "vox-ni-uno-mas",
+      "party": "Vox",
+      "number": null,
+      "theme": "migracion",
+      "proposal": "«Ni uno más»: impedir de por vida que se regularice quien llegue de forma irregular y acabar con el arraigo.",
+      "amnesty": "Condenaría a esas personas a vivir en situación irregular para siempre.",
+      "reality": [],
+      "law": "extranjeria"
+    },
+    {
+      "id": "vox-remigracion",
+      "party": "Vox",
+      "number": null,
+      "theme": "migracion",
+      "proposal": "Repatriar a todas las personas en situación irregular y aplicar la «remigración» a los extranjeros que «no contribuyan».",
+      "amnesty": "Choca con la valoración individual, la no devolución y la prohibición de discriminar.",
+      "reality": [],
+      "law": "extranjeria"
+    },
+    {
+      "id": "vox-espanoles-primero",
+      "party": "Vox",
+      "number": null,
+      "theme": "migracion",
+      "proposal": "«Los españoles primero» en el acceso a vivienda pública, becas, guarderías, sanidad (salvo urgencias) y educación.",
+      "amnesty": "Es discriminación directa por nacionalidad en el acceso a derechos básicos.",
+      "reality": [],
+      "law": null
+    },
+    {
+      "id": "vox-ong",
+      "party": "Vox",
+      "number": "43",
+      "theme": "migracion",
+      "proposal": "«Ni un euro» a las ONG: retirar las subvenciones a ONG, sindicatos y «organismos ideológicos», y cortar la ayuda al desarrollo a los países que no cooperen en los retornos.",
+      "amnesty": "Criminaliza a las organizaciones de rescate y de derechos humanos y reduce el espacio cívico.",
+      "reality": [],
+      "law": null
+    },
+    {
+      "id": "pp-desordenes",
+      "party": "PP",
+      "number": "21",
+      "theme": "protesta",
+      "proposal": "Ampliar el delito de desórdenes públicos y subir sus penas.",
+      "amnesty": "Restringe la protesta pacífica y va contra lo que el Comité de Derechos Humanos de la ONU recomendó a España en 2025.",
+      "reality": [
+        {
+          "text": "El delito de desórdenes públicos ya se reformó en 2022 (Ley Orgánica 14/2022), que creó una modalidad agravada cuando lo comete una multitud organizada.",
+          "source": "https://elderecho.com/en-vigor-reforma-penal-elimina-delito-sedicion"
+        },
+        {
+          "text": "El Comité de Derechos Humanos de la ONU examinó a España en julio de 2025.",
+          "source": "https://ccprcentre.org/files/media/CCPR_C_ESP_CO_7_63781_S_(2).pdf"
+        }
+      ],
+      "law": "penal"
+    },
+    {
+      "id": "pp-sedicion",
+      "party": "PP",
+      "number": null,
+      "theme": "protesta",
+      "proposal": "Recuperar el delito de sedición.",
+      "amnesty": "Lo incluye dentro de las medidas que endurecen la respuesta penal a la protesta.",
+      "reality": [
+        {
+          "text": "La sedición se derogó con la Ley Orgánica 14/2022, en vigor desde el 12 de enero de 2023. En su lugar se creó el delito de desórdenes públicos agravados.",
+          "source": "https://www.boe.es/eli/es/lo/2022/12/22/14/con"
+        },
+        {
+          "text": "El PP ya registró en 2023 una proposición de ley para recuperarla.",
+          "source": "https://www.congreso.es/public_oficiales/L14/CONG/BOCG/B/BOCG-14-B-354-1.PDF"
+        }
+      ],
+      "law": "penal"
+    },
+    {
+      "id": "pp-multa-vandalismo",
+      "party": "PP",
+      "number": null,
+      "theme": "protesta",
+      "proposal": "Multa mínima de 3.000 euros por vandalismo durante desórdenes. El programa no menciona la Ley de Seguridad Ciudadana («ley mordaza»).",
+      "amnesty": "Endurece las sanciones a la protesta sin abordar la reforma de la Ley de Seguridad Ciudadana que pide.",
+      "reality": [
+        {
+          "text": "Maldita comprobó que el programa del PP no incluye una «nueva Ley Mordaza», aunque sí refuerza el delito de desórdenes y las multas por vandalismo.",
+          "source": "https://maldita.es/desinfo/20261118/el-programa-electoral-de-feijoo-propone-reformar-la-constitucion-para-recentralizar-el-estado-aplicar-una-nueva-ley-mordaza-y-recortar-pensiones-y-sueldos-publicos/"
+        }
+      ],
+      "law": null
+    },
+    {
+      "id": "pp-agentes",
+      "party": "PP",
+      "number": "31",
+      "theme": "protesta",
+      "proposal": "Juzgar la actuación de los agentes de policía según las circunstancias que conocían en el momento de actuar.",
+      "amnesty": "Podría aumentar la impunidad en casos de uso excesivo de la fuerza.",
+      "reality": [],
+      "law": null
+    },
+    {
+      "id": "vox-ultrajes",
+      "party": "Vox",
+      "number": "105",
+      "theme": "protesta",
+      "proposal": "Endurecer las penas por ofensas y ultrajes a España, a sus símbolos y a la Corona.",
+      "amnesty": "Va en sentido contrario a la recomendación de 2025 del Comité de Derechos Humanos de la ONU de derogar este tipo de delitos.",
+      "reality": [
+        {
+          "text": "Ya son delito: el artículo 543 del Código Penal castiga las ofensas o ultrajes a España y a sus símbolos, y los artículos 490.3 y 491, las injurias a la Corona.",
+          "source": "https://www.article19.org/wp-content/uploads/2020/10/UPR-Spain_ARTICLE19_July2019-ESrev.pdf"
+        },
+        {
+          "text": "Se han presentado proposiciones de ley para despenalizarlos (por ejemplo, en 2020 y en 2022), pero siguen en el Código Penal.",
+          "source": "https://www.congreso.es/public_oficiales/L14/CONG/BOCG/B/BOCG-14-B-255-1.PDF"
+        },
+        {
+          "text": "Amnistía señala en su informe anual que el Parlamento no derogó en 2025 las disposiciones que considera contrarias a la libertad de expresión.",
+          "source": "https://www.amnesty.org/es/countries/europe-and-central-asia/spain/report-spain/"
+        }
+      ],
+      "law": "penal"
+    },
+    {
+      "id": "pp-israel",
+      "party": "PP",
+      "number": null,
+      "theme": "exterior",
+      "proposal": "Pide proteger a la población civil de Gaza, pero presenta a Israel como «socio clave» y no menciona genocidio, la Corte Penal Internacional ni el control de la venta de armas.",
+      "amnesty": "Omite los crímenes de derecho internacional que la organización atribuye a Israel en el Territorio Palestino Ocupado.",
+      "reality": [
+        {
+          "text": "El programa de Vox no tiene medidas sobre este tema; PSOE y Podemos no tienen retrocesos en él según Amnistía.",
+          "source": "https://www.es.amnesty.org/fileadmin/user_upload/Manga_29N26_los_programas_frente_a_los_derechos_humanos.pdf"
+        }
+      ],
+      "law": null
+    }
+  ],
+  "silences": [
+    {
+      "party": "PP",
+      "text": "No menciona el aborto seguro en la sanidad pública ni la violencia sexual, y plantea pasar la protección de las mujeres al Ministerio del Interior."
+    },
+    {
+      "party": "PSOE",
+      "text": "No se compromete a acabar con las devoluciones en caliente ni tiene posición sobre la frontera sur."
+    },
+    {
+      "party": "Frente Amplio y Podemos",
+      "text": "Sin medidas concretas para dejar de detener a menores solicitantes de asilo en Canarias."
+    },
+    {
+      "party": "Vox",
+      "text": "Ninguna medida sobre derechos LGTBIQ+ ni sobre Gaza."
+    }
+  ]
+}

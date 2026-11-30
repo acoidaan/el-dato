@@ -59,6 +59,29 @@ if (timeline) {
 
 if (synonyms && !Array.isArray(synonyms.groups)) fail('synonyms.json: falta "groups"');
 
+const ai = load('data/amnistia.json');
+if (ai) {
+  const t = ai.report?.totals || {};
+  if (t.positivas + t.divergencias + t.retrocesos !== t.total) fail('amnistia.json: los totales no suman');
+  const sum = (k) => (ai.report?.byParty || []).reduce((a, p) => a + p[k], 0);
+  ['positivas', 'divergencias', 'retrocesos'].forEach((k) => { if (sum(k) !== t[k]) fail(`amnistia.json: ${k} por partido no suma ${t[k]}`); });
+  const seen = new Set();
+  const perParty = {};
+  (ai.measures || []).forEach((m, i) => {
+    const where = `amnistia.measures[${i}] (${m.id || 'sin id'})`;
+    if (!/^[a-z0-9-]+$/.test(m.id || '') || seen.has(m.id)) fail(`${where}: id no válido o repetido`);
+    seen.add(m.id);
+    if (!ai.themes?.[m.theme]) fail(`${where}: tema "${m.theme}" desconocido`);
+    if (!m.proposal || !m.amnesty) fail(`${where}: faltan la propuesta o la valoración de Amnistía`);
+    if (m.law && !ai.laws?.[m.law]) fail(`${where}: ley "${m.law}" no definida`);
+    (m.reality || []).forEach((r, j) => { if (!r.text || !/^https:\/\//.test(r.source || '')) fail(`${where}: el dato ${j} necesita texto y fuente https`); });
+    perParty[m.party] = (perParty[m.party] || 0) + 1;
+  });
+  (ai.report?.byParty || []).forEach((p) => {
+    if ((perParty[p.party] || 0) > p.retrocesos) fail(`amnistia.json: hay más medidas de ${p.party} que retrocesos en el informe`);
+  });
+}
+
 if (errors.length) {
   console.error(`✗ ${errors.length} error(es):\n` + errors.map((e) => '  - ' + e).join('\n'));
   process.exit(1);

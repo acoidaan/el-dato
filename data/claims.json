@@ -10,7 +10,7 @@
         "PP (132) y Vox (52) suman 184 escaños: por encima de los 176 de la mayoría absoluta.",
         "El programa del PP propone derogar la Ley de Memoria Democrática (sustituida por una Ley de Concordia) y revisar la Ley Trans para eliminar la autodeterminación registral del sexo.",
         "El programa de Vox para el 29N ya no pide derogar las leyes del aborto, la eutanasia ni la de Memoria Democrática, que sí figuraban en su programa de 2023.",
-        "Amnistía Internacional analizó 267 medidas de los programas: 162 las valora como positivas, 57 como retrocesos (concentrados en PP y Vox) y 48 dependen de cómo se apliquen.",
+        "Amnistía Internacional analizó 266 medidas de los programas: 56 las valora como retrocesos (29 del PP, 24 de Vox, 2 del PSOE, 1 de Podemos).",
         "Newtral recuerda, citando a ONU Mujeres, que se pueden erosionar derechos sin derogar leyes (por ejemplo, vía presupuesto o aplicación)."
       ],
       "date": "2026-11-30",
@@ -61,6 +61,7 @@
       "summary": "El programa de Vox para el 29N no menciona el aborto. La derogación sí aparecía en su programa de 2023, y en 2019 proponía sacarlo de la sanidad pública.",
       "facts": [
         "El programa del 29N tiene 54 páginas y 115 medidas, centradas sobre todo en inmigración.",
+        "Sí incluye defender el «derecho a la vida desde su concepción» y la objeción de conciencia (medida 98), que Amnistía considera una restricción mayor del aborto.",
         "Tampoco pide ya derogar la eutanasia ni la Ley de Memoria Democrática, ni suprimir el Ministerio de Igualdad.",
         "Que no esté en el programa no dice nada de lo que Vox votaría o negociaría: eso no es verificable hoy."
       ],
@@ -87,6 +88,10 @@
         {
           "name": "El Español",
           "url": "https://www.elespanol.com/espana/politica/20261112/vox-rebaja-exigencias-aborto-memoria-no-pide-derogar-leyes-vuelca-programa-inmigracion/1003744456278_0.html"
+        },
+        {
+          "name": "Amnistía: detalle por medidas",
+          "url": "https://blogs.es.amnesty.org/castilla-la-mancha/2026/11/24/amnistia-internacional-identifica-al-menos-57-retrocesos-en-derechos-humanos-concentrados-en-los-programas-electorales-de-pp-y-vox/"
         }
       ]
     },
@@ -203,10 +208,11 @@
       "id": "amnistia-57",
       "claim": "Amnistía Internacional ha visto 57 retrocesos en derechos humanos en los programas de PP y Vox",
       "verdict": "cierto",
-      "summary": "Lo dijo Sánchez en el debate y es lo que publicó la ONG el 24 de noviembre tras analizar 267 medidas de los programas de los grandes partidos.",
+      "summary": "Es lo que dijo Sánchez en el debate y lo que publicó la ONG el 24 de noviembre. Sus documentos posteriores corrigen la cifra a 56 retrocesos sobre 266 medidas: 29 del PP, 24 de Vox, 2 del PSOE y 1 de Podemos.",
       "facts": [
-        "162 medidas las valoró como positivas, 57 como retrocesos y 48 dependen de su aplicación.",
-        "Es la valoración de una organización, no un hecho jurídico: otros pueden discrepar del criterio."
+        "162 medidas las valora como positivas, 56 como retrocesos y 48 como divergencias que dependen de su aplicación.",
+        "Es la valoración de una organización según sus propios criterios, no un hecho jurídico.",
+        "Amnistía no ha publicado la lista completa: en la vista detallada están todas las que describe, medida a medida, con el contexto legal de cada una."
       ],
       "date": "2026-11-24",
       "topics": [
@@ -225,9 +231,17 @@
         "57",
         "retrocesos",
         "informe",
-        "ong"
+        "ong",
+        "56",
+        "56 derechos",
+        "vox 56",
+        "medidas"
       ],
       "sources": [
+        {
+          "name": "Vista detallada: las medidas una a una",
+          "url": "https://acoidaan.github.io/el-dato/amnistia.html"
+        },
         {
           "name": "Maldita: verificaciones del debate",
           "url": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
@@ -235,6 +249,10 @@
         {
           "name": "Newtral",
           "url": "https://www.newtral.es/factcheck-amnistia-dinero-publico-abascal/20261127/"
+        },
+        {
+          "name": "Amnistía: cuadro por partidos (PDF)",
+          "url": "https://www.es.amnesty.org/fileadmin/user_upload/Manga_29N26_los_programas_frente_a_los_derechos_humanos.pdf"
         }
       ]
     },

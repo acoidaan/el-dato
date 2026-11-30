@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Los 56 retrocesos de Amnistía, uno a uno · El dato</title>
+  <meta name="description" content="Cada medida que Amnistía Internacional considera un retroceso en derechos humanos en los programas del 29N, con lo que propone de verdad y el contexto legal comprobable.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#medidas">Ir a las medidas</a>
+
+  <header class="site">
+    <a class="brand" href="./" aria-label="El dato, inicio">
+      <span class="brand-mark" aria-hidden="true">¿y el</span>
+      <span class="brand-word">dato?</span>
+    </a>
+    <nav aria-label="Secciones">
+      <a href="./#buscar">Buscar</a>
+      <a href="./#cronologia">Cronología</a>
+      <a href="amnistia.html" aria-current="page">Informe de Amnistía</a>
+      <a href="./#metodo">Cómo verificamos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero ai-hero" aria-labelledby="ai-title">
+      <h1 id="ai-title">56 retrocesos, uno a uno</h1>
+      <p class="hero-lede">Amnistía Internacional analizó 266 medidas de los programas del 29N y marcó 56 como retrocesos en derechos humanos. Aquí está cada una: qué propone de verdad el partido, por qué Amnistía la critica y qué dicen las leyes y los tribunales.</p>
+      <p class="ai-disclaimer">«Retroceso» es la valoración de Amnistía según sus criterios, no un veredicto nuestro. Que una medida esté aquí no la hace ilegal, y discrepar de Amnistía es legítimo: por eso enseñamos también el contexto que juega a favor de la medida cuando existe.</p>
+    </section>
+
+    <section class="ai-ledger" aria-labelledby="ledger-title">
+      <h2 id="ledger-title">Cómo reparte Amnistía sus valoraciones</h2>
+      <p class="sec-lede" id="ledger-lede"></p>
+      <div class="ledger" id="ledger"></div>
+      <div class="ledger-key" aria-hidden="true">
+        <span><i style="--c: var(--v-cierto)"></i>Positivas</span>
+        <span><i style="--c: var(--v-enganoso)"></i>Divergencias o dependen de su aplicación</span>
+        <span><i style="--c: var(--v-falso)"></i>Retrocesos</span>
+      </div>
+      <details class="more ai-notes">
+        <summary>Notas sobre las cifras</summary>
+        <ul id="ai-notes"></ul>
+      </details>
+    </section>
+
+    <section class="results" id="medidas" aria-labelledby="m-title">
+      <div class="results-head">
+        <h2 id="m-title">Las medidas</h2>
+        <p id="m-count" class="count" aria-live="polite"></p>
+      </div>
+      <fieldset class="filters">
+        <legend class="visually-hidden">Filtrar medidas</legend>
+        <div id="party-filters" class="chips"></div>
+        <label class="topic">
+          <span>Tema</span>
+          <select id="theme-filter"></select>
+        </label>
+      </fieldset>
+      <p class="majority" id="majority"></p>
+      <ol id="measures" class="measures"></ol>
+    </section>
+
+    <section class="method" aria-labelledby="sil-title">
+      <h2 id="sil-title">Lo que los programas no dicen</h2>
+      <p class="sec-lede">Amnistía también señala silencios. No cuentan como retrocesos, pero ayudan a entender cada programa.</p>
+      <dl id="silences" class="silences"></dl>
+      <h3 class="src-title">Fuentes del informe</h3>
+      <ul id="report-sources" class="report-sources"></ul>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <p>Actualizado el <time id="updated"></time>. Código y datos abiertos en <a href="https://github.com/acoidaan/el-dato">GitHub</a>. ¿Ves un error? <a href="https://github.com/acoidaan/el-dato/issues/new">Avísanos</a>.</p>
+  </footer>
+
+  <script src="assets/amnistia.js"></script>
+</body>
+</html>

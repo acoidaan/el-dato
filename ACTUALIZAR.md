@@ -39,3 +39,14 @@ node scripts/search-test.mjs
 Añadir a `scripts/search-test.mjs` al menos una frase coloquial por cada ficha nueva y comprobar que la encuentra. Actualizar `updated` en `data/claims.json`.
 
 El PR lleva en la descripción la lista de fichas nuevas o cambiadas, con su veredicto y su fuente principal, para que se pueda revisar en dos minutos.
+
+## Informe de Amnistía (`data/amnistia.json`)
+
+La vista `amnistia.html` recoge las medidas que Amnistía Internacional considera retrocesos. Amnistía no ha publicado la lista completa de las 56: solo se añade una medida cuando Amnistía la describe en un documento público, y se enlaza ese documento.
+
+- `proposal`: lo que propone el partido, en palabras propias.
+- `amnesty`: por qué Amnistía lo considera un retroceso y qué norma internacional cita.
+- `reality`: hechos comprobables sobre la medida, cada uno con su fuente. Hay que buscar también lo que juega a favor de la medida (sentencias que la avalan, precedentes en otros países), no solo lo que la critica.
+- `law`: qué ley habría que cambiar, si se sabe (clave de `laws`).
+
+Si un partido rectifica o una medida llega al Congreso, se añade a `reality` con su fecha.

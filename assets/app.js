@@ -79,6 +79,7 @@
           share
         ),
         why ? el('p', { class: 'why', text: why }) : null,
+        c.id === 'amnistia-57' ? el('p', { class: 'ai-cta' }, el('a', { href: 'amnistia.html', text: 'Ver las medidas una a una' })) : null,
         more
       )
     );
