@@ -50,3 +50,7 @@ La vista `amnistia.html` recoge las medidas que Amnistía Internacional consider
 - `law`: qué ley habría que cambiar, si se sabe (clave de `laws`).
 
 Si un partido rectifica o una medida llega al Congreso, se añade a `reality` con su fecha.
+
+## Cronología
+
+`cronologia.html` muestra automáticamente cada verificación de `data/claims.json` en su fecha (`date`), así que no hace falta duplicarlas. En `data/timeline.json` solo van los hitos (hechos que no son una verificación), enlazando las fichas relacionadas en `claims`.

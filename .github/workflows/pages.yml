@@ -36,7 +36,7 @@ jobs:
       - name: Preparar la web
         run: |
           mkdir -p _site
-          cp -r index.html amnistia.html assets data _site/
+          cp -r *.html assets data _site/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

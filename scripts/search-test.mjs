@@ -26,6 +26,8 @@ const CASES = [
   ['que pasa con la ley trans', 'pp-ley-trans', 1],
   ['indra cuenta los votos', 'ley-nietos-indra', 2],
   ['lo de los 56 derechos que quita vox', 'amnistia-57', 2],
+  ['la censura de la bola negra', 'bola-negra-cines', 2],
+  ['vox quita las ayudas al cine', 'bola-negra-ayudas', 2],
 ];
 
 let failed = 0;

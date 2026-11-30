@@ -1372,6 +1372,100 @@
           "url": "https://maldita.es/prebunking/20261130/datos-elecciones-29n/"
         }
       ]
+    },
+    {
+      "id": "bola-negra-cines",
+      "claim": "Castilla y León va a quitar 'La bola negra' de los cines a partir del 27 de octubre",
+      "verdict": "falso",
+      "summary": "La Consejería de Cultura dice que no ha dado ninguna orden para prohibirla ni retirarla. La distribuidora no recibió ninguna comunicación y los siete cines consultados por Maldita siguieron proyectándola más allá de esa fecha.",
+      "facts": [
+        "Algunos cines, como el Casablanca de Valladolid, preveían mantenerla hasta Navidad según la demanda.",
+        "El rumor nace de un cambio real pero distinto: las nuevas bases de las ayudas autonómicas al cine (ver la ficha siguiente). Esas bases regulan quién recibe dinero público, no qué se puede proyectar.",
+        "La Constitución prohíbe la censura previa (artículo 20.2)."
+      ],
+      "date": "2026-10-23",
+      "topics": [
+        "cultura"
+      ],
+      "about": [
+        "Vox",
+        "PP"
+      ],
+      "keywords": [
+        "bola negra",
+        "los javis",
+        "pelicula",
+        "cine",
+        "censura",
+        "censurar",
+        "prohibir",
+        "castilla y leon",
+        "cartelera",
+        "lorca"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261023/castilla-y-leon-va-a-quitar-de-la-cartelera-la-pelicula-la-bola-negra/"
+        },
+        {
+          "name": "León 24 Horas (con EFE Verifica)",
+          "url": "https://www.leon24horas.net/comunidad/junta-desmiente-que-vaya-prohibir-bola-negra-castilla-leon-pelicula-seguira-cines/20261023124657212274.html"
+        },
+        {
+          "name": "Valladolid Plural",
+          "url": "https://www.valladolidplural.com/cultura/cultura-desmiente-que-vaya-prohibir-proyeccion-pelicula-bola-negra-cines-castilla-leon/20261023181748073698.html"
+        }
+      ]
+    },
+    {
+      "id": "bola-negra-ayudas",
+      "claim": "Castilla y León deja sin ayudas al cine a las películas de 'adoctrinamiento ideológico'",
+      "verdict": "cierto",
+      "summary": "Las bases de las ayudas autonómicas al cine publicadas el 6 de octubre excluyen los proyectos que impliquen \"adoctrinamiento ideológico\", \"propaganda partidista\" o \"apoyo expreso a opciones políticas concretas\". Una comisión técnica puntuará las solicitudes.",
+      "facts": [
+        "Afecta a quién recibe subvenciones de la Junta, no a qué películas se pueden estrenar o ver.",
+        "El portavoz de la Junta respondió \"seguro que sí\" cuando le preguntaron si 'La bola negra' podría optar a esas ayudas.",
+        "El Ministerio de Cultura ha iniciado los trámites para impugnar las bases por posible vulneración de la libertad de creación.",
+        "La ministra de Igualdad acusó a Vox de censurar la libertad artística con este cambio. Qué cuenta como \"adoctrinamiento\" lo decidirá la comisión: eso no se puede verificar hasta que resuelva."
+      ],
+      "date": "2026-10-23",
+      "topics": [
+        "cultura"
+      ],
+      "about": [
+        "Vox",
+        "PP"
+      ],
+      "keywords": [
+        "ayudas al cine",
+        "subvenciones",
+        "adoctrinamiento",
+        "propaganda",
+        "bola negra",
+        "censura",
+        "castilla y leon",
+        "cultura",
+        "libertad de creacion"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261023/castilla-y-leon-va-a-quitar-de-la-cartelera-la-pelicula-la-bola-negra/"
+        },
+        {
+          "name": "Tu Nota (con EFE Verifica)",
+          "url": "https://www.tunota.com/entretenimiento/censuran-la-bola-negra-en-castilla-y-leon-es-verdad-que-la-prohibiran-2026-10-23"
+        },
+        {
+          "name": "ESdiario",
+          "url": "https://www.esdiario.com/nacional/261023/201113/bulo-la-bola-negra-los-javis-pp-vox-castilla-leon-ayudas-cine.html"
+        },
+        {
+          "name": "Infobae (Europa Press)",
+          "url": "https://www.infobae.com/america/agencias/2026/10/22/redondo-pide-explicaciones-a-vox-sobre-su-postura-ante-el-cine-lgtbi-y-feminista-pasaria-la-bola-negra-su-censura/"
+        }
+      ]
     }
   ]
 }

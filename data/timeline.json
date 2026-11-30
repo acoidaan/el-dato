@@ -1,18 +1,155 @@
 {
   "events": [
-    { "date": "2026-08-01", "title": "Se cierra el censo electoral", "text": "Quien obtenga la nacionalidad después de esta fecha no puede votar el 29N.", "claims": ["nacionalizados-votan"], "source": "https://maldita.es/desinfo/20261123/bulos-desinformaciones-elecciones-29-noviembre-2026/" },
-    { "date": "2026-10-05", "title": "Sánchez disuelve las Cortes y convoca elecciones", "text": "Elecciones generales anticipadas para el 29 de noviembre.", "claims": [], "source": "https://maldita.es/investigaciones/20261130/narrativa-pucherazo-elecciones-generales-noviembre2026/" },
-    { "date": "2026-10-05", "title": "Ayuso y Abascal piden no votar por correo", "text": "Alegan un posible fraude sin aportar pruebas. Arranca la narrativa del «pucherazo».", "claims": ["pucherazo-29n", "correos-rompen-papeletas"], "source": "https://www.verificat.cat/es/abascal-ayuso-voto-por-correo-fraude/" },
-    { "date": "2026-11-12", "title": "Vox presenta su programa", "text": "115 medidas. Desaparece la derogación de las leyes del aborto, la eutanasia y la de Memoria Democrática.", "claims": ["vox-aborto"], "source": "https://www.elespanol.com/espana/politica/20261112/vox-rebaja-exigencias-aborto-memoria-no-pide-derogar-leyes-vuelca-programa-inmigracion/1003744456278_0.html" },
-    { "date": "2026-11-13", "title": "Empieza la campaña electoral", "text": "15 días de campaña, hasta el 27 de noviembre.", "claims": ["tachar-puente"], "source": "https://www.elespanol.com/elecciones/generales/" },
-    { "date": "2026-11-18", "title": "Circula un falso resumen del programa del PP", "text": "Se le atribuyen una reforma constitucional y recortes de pensiones que no aparecen en el texto.", "claims": ["pp-programa-mordaza"], "source": "https://maldita.es/desinfo/20261118/el-programa-electoral-de-feijoo-propone-reformar-la-constitucion-para-recentralizar-el-estado-aplicar-una-nueva-ley-mordaza-y-recortar-pensiones-y-sueldos-publicos/" },
-    { "date": "2026-11-24", "title": "Amnistía Internacional publica su análisis de los programas", "text": "Cuenta 57 medidas que valora como retrocesos en derechos humanos, concentradas en PP y Vox.", "claims": ["amnistia-57"], "source": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/" },
-    { "date": "2026-11-24", "title": "Empieza la veda de encuestas", "text": "No se pueden publicar sondeos en España hasta el día de la votación. Aparecen encuestas falsas.", "claims": ["encuesta-le-monde", "encuesta-gad3-243"], "source": "https://www.elespanol.com/elecciones/generales/" },
-    { "date": "2026-11-26", "title": "Debate a cuatro", "text": "Sánchez, Feijóo, Abascal y Colau. Los verificadores encuentran datos falsos o sin contexto en los cuatro.", "claims": ["violaciones-triplicado", "economia-mas-crece", "amnistia-dinero-publico", "solo-si-es-si-1400"], "source": "https://www.newtral.es/verificacion-directo-debate-a-cuatro-elecciones-29n/20261126/" },
-    { "date": "2026-11-26", "title": "Termina el plazo ampliado del voto por correo", "text": "A las 14:00. La ampliación la pidió el PP y la aprobó la Junta Electoral Central.", "claims": ["plazo-correo-psoe"], "source": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/" },
-    { "date": "2026-11-28", "title": "Jornada de reflexión", "text": "Maldita publica una recopilación de 52 bulos y desinformaciones de la campaña.", "claims": ["papeletas-pp-huelva"], "source": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/" },
-    { "date": "2026-11-29", "title": "Día de votación", "text": "Participación del 70,40%. El PP gana con 132 escaños; PSOE 116 y Vox 52. PP y Vox suman mayoría absoluta.", "claims": ["mayoria-pp-vox", "moncloa-22-30", "recuento-psoe-delante"], "source": "https://maldita.es/prebunking/20261130/datos-elecciones-29n/" },
-    { "date": "2026-11-30", "title": "Balance de la desinformación", "text": "Según EFE, una cuarta parte de lo verificado en la campaña eran sospechas infundadas de fraude.", "claims": ["pucherazo-29n", "retroceso-derechos"], "source": "https://www.infobae.com/espana/agencias/2026/11/30/una-cuarta-parte-de-la-desinformacion-del-29n-difunde-sospechas-sobre-un-fraude-electoral/" },
-    { "date": "2026-12-04", "title": "Escrutinio general", "text": "Las juntas electorales provinciales hacen el recuento oficial. Hasta entonces, los resultados son provisionales.", "claims": ["actas-fotografiar"], "source": "https://www.newtral.es/webs-actas-elecciones-29n-recuento-ciudadano/20261129/", "upcoming": true }
+    {
+      "date": "2026-08-01",
+      "title": "Se cierra el censo electoral",
+      "text": "Quien obtenga la nacionalidad después de esta fecha no puede votar el 29N.",
+      "claims": [
+        "nacionalizados-votan"
+      ],
+      "source": "https://maldita.es/desinfo/20261123/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+    },
+    {
+      "date": "2026-10-05",
+      "title": "Sánchez disuelve las Cortes y convoca elecciones",
+      "text": "Elecciones generales anticipadas para el 29 de noviembre.",
+      "claims": [],
+      "source": "https://maldita.es/investigaciones/20261130/narrativa-pucherazo-elecciones-generales-noviembre2026/"
+    },
+    {
+      "date": "2026-10-05",
+      "title": "Ayuso y Abascal piden no votar por correo",
+      "text": "Alegan un posible fraude sin aportar pruebas. Arranca la narrativa del «pucherazo».",
+      "claims": [
+        "pucherazo-29n",
+        "correos-rompen-papeletas"
+      ],
+      "source": "https://www.verificat.cat/es/abascal-ayuso-voto-por-correo-fraude/"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "Castilla y León publica las nuevas bases de ayudas al cine",
+      "text": "Excluyen los proyectos de \"adoctrinamiento ideológico\" o \"propaganda partidista\". El Ministerio de Cultura anuncia que las impugnará.",
+      "claims": [
+        "bola-negra-ayudas"
+      ],
+      "source": "https://maldita.es/desinfo/20261023/castilla-y-leon-va-a-quitar-de-la-cartelera-la-pelicula-la-bola-negra/"
+    },
+    {
+      "date": "2026-10-23",
+      "title": "Se desmiente la «censura» de La bola negra",
+      "text": "La Junta, la distribuidora y los cines niegan que la película vaya a retirarse de la cartelera.",
+      "claims": [
+        "bola-negra-cines"
+      ],
+      "source": "https://maldita.es/desinfo/20261023/castilla-y-leon-va-a-quitar-de-la-cartelera-la-pelicula-la-bola-negra/"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "Vox presenta su programa",
+      "text": "115 medidas. Desaparece la derogación de las leyes del aborto, la eutanasia y la de Memoria Democrática.",
+      "claims": [
+        "vox-aborto"
+      ],
+      "source": "https://www.elespanol.com/espana/politica/20261112/vox-rebaja-exigencias-aborto-memoria-no-pide-derogar-leyes-vuelca-programa-inmigracion/1003744456278_0.html"
+    },
+    {
+      "date": "2026-11-13",
+      "title": "Empieza la campaña electoral",
+      "text": "15 días de campaña, hasta el 27 de noviembre.",
+      "claims": [
+        "tachar-puente"
+      ],
+      "source": "https://www.elespanol.com/elecciones/generales/"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "Circula un falso resumen del programa del PP",
+      "text": "Se le atribuyen una reforma constitucional y recortes de pensiones que no aparecen en el texto.",
+      "claims": [
+        "pp-programa-mordaza"
+      ],
+      "source": "https://maldita.es/desinfo/20261118/el-programa-electoral-de-feijoo-propone-reformar-la-constitucion-para-recentralizar-el-estado-aplicar-una-nueva-ley-mordaza-y-recortar-pensiones-y-sueldos-publicos/"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Amnistía Internacional publica su análisis de los programas",
+      "text": "Cuenta 57 medidas que valora como retrocesos en derechos humanos, concentradas en PP y Vox.",
+      "claims": [
+        "amnistia-57"
+      ],
+      "source": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Empieza la veda de encuestas",
+      "text": "No se pueden publicar sondeos en España hasta el día de la votación. Aparecen encuestas falsas.",
+      "claims": [
+        "encuesta-le-monde",
+        "encuesta-gad3-243"
+      ],
+      "source": "https://www.elespanol.com/elecciones/generales/"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Debate a cuatro",
+      "text": "Sánchez, Feijóo, Abascal y Colau. Los verificadores encuentran datos falsos o sin contexto en los cuatro.",
+      "claims": [
+        "violaciones-triplicado",
+        "economia-mas-crece",
+        "amnistia-dinero-publico",
+        "solo-si-es-si-1400"
+      ],
+      "source": "https://www.newtral.es/verificacion-directo-debate-a-cuatro-elecciones-29n/20261126/"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Termina el plazo ampliado del voto por correo",
+      "text": "A las 14:00. La ampliación la pidió el PP y la aprobó la Junta Electoral Central.",
+      "claims": [
+        "plazo-correo-psoe"
+      ],
+      "source": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Jornada de reflexión",
+      "text": "Maldita publica una recopilación de 52 bulos y desinformaciones de la campaña.",
+      "claims": [
+        "papeletas-pp-huelva"
+      ],
+      "source": "https://maldita.es/desinfo/20261128/bulos-desinformaciones-elecciones-29-noviembre-2026/"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Día de votación",
+      "text": "Participación del 70,40%. El PP gana con 132 escaños; PSOE 116 y Vox 52. PP y Vox suman mayoría absoluta.",
+      "claims": [
+        "mayoria-pp-vox",
+        "moncloa-22-30",
+        "recuento-psoe-delante"
+      ],
+      "source": "https://maldita.es/prebunking/20261130/datos-elecciones-29n/"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Balance de la desinformación",
+      "text": "Según EFE, una cuarta parte de lo verificado en la campaña eran sospechas infundadas de fraude.",
+      "claims": [
+        "pucherazo-29n",
+        "retroceso-derechos"
+      ],
+      "source": "https://www.infobae.com/espana/agencias/2026/11/30/una-cuarta-parte-de-la-desinformacion-del-29n-difunde-sospechas-sobre-un-fraude-electoral/"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Escrutinio general",
+      "text": "Las juntas electorales provinciales hacen el recuento oficial. Hasta entonces, los resultados son provisionales.",
+      "claims": [
+        "actas-fotografiar"
+      ],
+      "source": "https://www.newtral.es/webs-actas-elecciones-29n-recuento-ciudadano/20261129/",
+      "upcoming": true
+    }
   ]
 }

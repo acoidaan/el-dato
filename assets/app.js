@@ -26,6 +26,7 @@
     'economia': 'Economía',
     'sanidad': 'Sanidad',
     'ia': 'Montajes e IA',
+    'cultura': 'Cultura',
   };
 
   const $ = (sel) => document.querySelector(sel);
