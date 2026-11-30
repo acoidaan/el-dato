@@ -1466,6 +1466,101 @@
           "url": "https://www.infobae.com/america/agencias/2026/10/22/redondo-pide-explicaciones-a-vox-sobre-su-postura-ante-el-cine-lgtbi-y-feminista-pasaria-la-bola-negra-su-censura/"
         }
       ]
+    },
+    {
+      "id": "agresion-bambu-29n",
+      "claim": "Dos simpatizantes de Vox dieron una paliza a un chico homosexual frente a la sede de Vox en Madrid la noche del 29N",
+      "verdict": "abierto",
+      "summary": "Se viralizó en Instagram y en X la misma noche electoral, pero de momento nadie lo ha confirmado: Maldita lo tiene como caso abierto sin verificar, y no hemos encontrado ninguna denuncia, nota policial ni medio que lo recoja con datos propios.",
+      "facts": [
+        "Las publicaciones dicen que los agresores le gritaron \"ahora no tenéis quien os defienda\". Las que hemos visto no aportan una denuncia ni datos que permitan comprobarlo.",
+        "Vox celebró su noche electoral en su sede de la calle Bambú, en Madrid, desde las 20:00.",
+        "Una de las cuentas que lo difundió escribió después que, si era un bulo, no hacía ningún favor.",
+        "Que no esté confirmado no significa que sea falso: si hay denuncia o datos policiales, la ficha se actualizará. Hasta entonces, no lo compartas como un hecho."
+      ],
+      "date": "2026-11-30",
+      "topics": [
+        "seguridad",
+        "derechos"
+      ],
+      "about": [
+        "Vox",
+        "LGTBI"
+      ],
+      "keywords": [
+        "paliza",
+        "agresion",
+        "homofoba",
+        "homofobia",
+        "homosexual",
+        "gay",
+        "sede de vox",
+        "bambu",
+        "noche electoral",
+        "pegaron",
+        "simpatizantes de vox",
+        "no teneis quien os defienda"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: caso abierto en la Buloteca",
+          "url": "https://maldita.es/buloteca/claim/un-chico-homosexual-es-agredido-fisicamente-en-madrid-frente-la-sede-de-vox-por-dos-simpatizantes-mientras-le-gritaban-ahora-no-teneis-quien-os-defienda-el-29n"
+        },
+        {
+          "name": "Vox: convocatoria de la noche electoral en Bambú",
+          "url": "https://x.com/vox_es/status/2127117545417363725"
+        },
+        {
+          "name": "Publicación viral en X",
+          "url": "https://x.com/Goiizeedeer/status/2127180969278869699"
+        }
+      ]
+    },
+    {
+      "id": "agresion-pamplona",
+      "claim": "Dos jóvenes gais recibieron una paliza homófoba en Pamplona",
+      "verdict": "cierto",
+      "summary": "Ocurrió de madrugada el 6 de noviembre en el Casco Viejo. La Policía Municipal detuvo a dos hombres, investigados por lesiones y delito de odio. Las cámaras de seguridad grabaron casi toda la agresión.",
+      "facts": [
+        "Las víctimas tienen 19 años.",
+        "Según OKDiario, citando fuentes de la investigación, los detenidos son del entorno abertzale y la policía descarta vínculos con la extrema derecha. No hemos encontrado otra fuente que lo confirme.",
+        "Vox condenó la agresión y protestó en el Parlamento de Navarra porque no le dejaron enmendar la declaración institucional para incluir una condena más amplia de la violencia."
+      ],
+      "date": "2026-11-10",
+      "topics": [
+        "seguridad",
+        "derechos"
+      ],
+      "about": [
+        "Vox",
+        "LGTBI"
+      ],
+      "keywords": [
+        "paliza",
+        "agresion homofoba",
+        "pamplona",
+        "gais",
+        "gays",
+        "homosexuales",
+        "casco viejo",
+        "navarra",
+        "odio",
+        "abertzales"
+      ],
+      "sources": [
+        {
+          "name": "OKDiario Navarra: segundo detenido",
+          "url": "https://navarra.okdiario.com/articulo/sucesos/detenido-segundo-hombre-que-participo-paliza-dos/20261109170038667109.html"
+        },
+        {
+          "name": "OKDiario Navarra: perfil de los detenidos",
+          "url": "https://navarra.okdiario.com/articulo/sucesos/dos-detenidos-paliza-homofoba-pamplona-son-entorno-abertzale-policia-descarta-vinculos-extrema-derecha/20261110065028667121.html"
+        },
+        {
+          "name": "OKDiario Navarra: protesta de Vox en el Parlamento",
+          "url": "https://navarra.okdiario.com/articulo/politica/vox-presenta-protesta-parlamento-navarra-impedirles-enmienda-agresion-homofoba-pamplona/20261109125109667081.html"
+        }
+      ]
     }
   ]
 }

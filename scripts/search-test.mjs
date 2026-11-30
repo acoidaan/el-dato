@@ -28,6 +28,8 @@ const CASES = [
   ['lo de los 56 derechos que quita vox', 'amnistia-57', 2],
   ['la censura de la bola negra', 'bola-negra-cines', 2],
   ['vox quita las ayudas al cine', 'bola-negra-ayudas', 2],
+  ['le dieron una paliza a un gay en la sede de vox', 'agresion-bambu-29n', 1],
+  ['paliza homofoba en pamplona', 'agresion-pamplona', 1],
 ];
 
 let failed = 0;
