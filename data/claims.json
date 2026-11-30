@@ -2324,6 +2324,115 @@
           "url": "https://www.eldiario.es/politica/vox-inicia-cruzada-instituciones-producciones-culturalescontenido-lgtbi_1_10347243.html"
         }
       ]
+    },
+    {
+      "id": "nextgen-627-millones",
+      "claim": "España pierde 627 millones de fondos NextGen por no bajar la temporalidad en el empleo público",
+      "verdict": "cierto",
+      "summary": "La Comisión Europea confirmó el 30 de noviembre que España pierde definitivamente 627 millones del fondo de recuperación porque el Gobierno no adoptó las medidas necesarias para cumplir la reforma que debía reducir la temporalidad (los interinos) en el sector público.",
+      "facts": [
+        "Ese dinero ya se había pagado a España con la primera solicitud de pago. Bruselas lo congeló el 7 de julio de 2025, al revisar el quinto pago, porque consideró que el compromiso había dejado de cumplirse.",
+        "El mismo día, la Comisión aprobó solo en parte el séptimo y último pago, de 25.861 millones, y retiene una parte por siete compromisos pendientes.",
+        "El titular de El Español lo atribuye al «fracaso de Sánchez». Lo que dice la Comisión es que no se adoptaron las medidas necesarias para cumplir una reforma que el Gobierno se había comprometido a hacer en el Plan de Recuperación.",
+        "No hemos encontrado todavía la respuesta del Gobierno a la decisión."
+      ],
+      "realData": {
+        "value": "627 millones",
+        "detail": "Pérdida definitiva confirmada por la Comisión Europea. Además, queda en revisión parte del último pago de 25.861 millones por siete compromisos sin cumplir.",
+        "source": "https://capital.es/economia/bruselas-retiene-parte-del-ultimo-pago-de-fondos-europeos-a-espana-por-siete-incumplimientos/239528"
+      },
+      "date": "2026-11-30",
+      "topics": [
+        "economia"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "fondos europeos",
+        "next generation",
+        "nextgen",
+        "627 millones",
+        "bruselas",
+        "temporalidad",
+        "interinos",
+        "empleo publico",
+        "comision europea",
+        "pierde dinero"
+      ],
+      "sources": [
+        {
+          "name": "Capital (Europa Press)",
+          "url": "https://capital.es/economia/bruselas-retiene-parte-del-ultimo-pago-de-fondos-europeos-a-espana-por-siete-incumplimientos/239528"
+        },
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/espana/2026/11/30/bruselas-confirma-la-perdida-de-627-millones-de-fondos-europeos-a-espana-y-pone-en-revision-otros-miles-de-millones-del-ultimo-pago/"
+        },
+        {
+          "name": "Telecinco",
+          "url": "https://www.telecinco.es/noticias/economia/20261130/bruselas-retiene-ultimo-pago-europeos-espana-confirma-millones-fondos_18_020856521.html"
+        },
+        {
+          "name": "El Español (la noticia original)",
+          "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261130/espana-pierde-millones-fondos-nextgen-fracaso-sanchez-bajar-temporalidad-publica/1003744478389_0.html"
+        }
+      ]
+    },
+    {
+      "id": "ayuso-31-millones-plazas",
+      "claim": "Ayuso invierte 31,7 millones y creará 1.200 plazas de Infantil, Primaria, Secundaria y Bachillerato",
+      "verdict": "cierto",
+      "summary": "El Consejo de Gobierno de la Comunidad de Madrid autorizó el 25 de noviembre la contratación de obras por más de 31,7 millones para crear más de 1.200 plazas públicas en Tres Cantos, Valdemoro y El Molar. Es una autorización para contratar: las obras aún no han empezado y tardarán entre 12 y 18 meses.",
+      "facts": [
+        "Tres Cantos: nuevo colegio público (CEIPSO, de Infantil a 2.º de ESO) para unos 900 alumnos, 18,7 millones y 18 meses de obra.",
+        "Valdemoro: ampliación del colegio Nuestra Señora del Rosario con ocho aulas, más de 4,5 millones y 12 meses.",
+        "El Molar: nuevo edificio en el instituto Cortes de Cádiz, 8,4 millones y 15 meses.",
+        "El colegio de Tres Cantos ya se anunció en marzo de 2026 como un centro de Infantil y Primaria de 900 plazas y unos 12,8 millones. Ahora se contrata como CEIPSO y con más presupuesto.",
+        "«Sube la apuesta» es la valoración del periódico: la noticia no compara esta cifra con años anteriores."
+      ],
+      "realData": {
+        "value": "31,7 millones",
+        "detail": "Autorizados para contratar obras en tres centros, con más de 1.200 plazas. La mayor parte (18,7 millones y unas 900 plazas) es el nuevo colegio de Tres Cantos.",
+        "source": "https://www.elicebergdemadrid.com/sur/valdemoro/valdemoro-tres-cantos-el-molar-obras-colegios/"
+      },
+      "date": "2026-11-30",
+      "topics": [
+        "educacion"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "ayuso",
+        "colegios",
+        "plazas escolares",
+        "educacion publica",
+        "tres cantos",
+        "valdemoro",
+        "el molar",
+        "comunidad de madrid",
+        "31,7 millones",
+        "institutos"
+      ],
+      "sources": [
+        {
+          "name": "El Iceberg de Madrid",
+          "url": "https://www.elicebergdemadrid.com/sur/valdemoro/valdemoro-tres-cantos-el-molar-obras-colegios/"
+        },
+        {
+          "name": "Madrid Norte 24 Horas",
+          "url": "https://www.madridnorte24horas.com/tres-cantos/aprobada-contratacion-obras-decimo-colegio-tres-cantos/20261125161405133103.html"
+        },
+        {
+          "name": "Comunidad de Madrid: anuncio de marzo de 2026",
+          "url": "https://www.comunidad.madrid/node/110990"
+        },
+        {
+          "name": "El Español (la noticia original)",
+          "url": "https://www.elespanol.com/madrid/comunidad/20261130/ayuso-sube-apuesta-invierte-millones-creara-plazas-infantil-primaria-secundaria-bachillerato/1003744474537_0.html"
+        }
+      ]
     }
   ]
 }

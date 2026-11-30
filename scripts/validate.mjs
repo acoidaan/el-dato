@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs';
 
 const VERDICTS = ['falso', 'enganoso', 'sin-pruebas', 'contexto', 'cierto', 'prediccion', 'abierto'];
 const TOPICS = ['derechos', 'proceso', 'voto-correo', 'papeletas', 'censo', 'resultados', 'encuestas',
-  'debate', 'migracion', 'pensiones', 'seguridad', 'economia', 'sanidad', 'ia', 'cultura', 'vivienda'];
+  'debate', 'migracion', 'pensiones', 'seguridad', 'economia', 'sanidad', 'ia', 'cultura', 'vivienda', 'educacion'];
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
 
 const errors = [];

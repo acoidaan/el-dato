@@ -13,6 +13,8 @@ const index = new Index(read('data/claims.json').claims, read('data/synonyms.jso
 
 // [frase, id esperado, posición máxima aceptable]
 const CASES = [
+  ['españa pierde dinero de los fondos europeos', 'nextgen-627-millones', 1],
+  ['ayuso va a hacer colegios nuevos', 'ayuso-31-millones-plazas', 1],
   ['pasó algo con unas papeletas', 'papeletas-tono', 6],
   ['las papeltas de otro color no valen', 'papeletas-tono', 2],
   ['hubo pucherazo', 'pucherazo-29n', 2],

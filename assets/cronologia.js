@@ -9,7 +9,7 @@
     'derechos': 'Derechos y leyes', 'proceso': 'Proceso electoral', 'voto-correo': 'Voto por correo',
     'papeletas': 'Papeletas', 'censo': 'Censo y nacionalidad', 'resultados': 'Resultados', 'encuestas': 'Encuestas',
     'debate': 'Debate a cuatro', 'migracion': 'Inmigración', 'pensiones': 'Pensiones', 'seguridad': 'Seguridad',
-    'economia': 'Economía', 'sanidad': 'Sanidad', 'ia': 'Montajes e IA', 'cultura': 'Cultura', 'vivienda': 'Vivienda',
+    'economia': 'Economía', 'sanidad': 'Sanidad', 'ia': 'Montajes e IA', 'cultura': 'Cultura', 'vivienda': 'Vivienda', 'educacion': 'Educación',
   };
   const KEY_DATES = new Set(['2026-10-05', '2026-11-29']);
 

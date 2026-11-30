@@ -27,7 +27,7 @@
     'sanidad': 'Sanidad',
     'ia': 'Montajes e IA',
     'cultura': 'Cultura',
-    'vivienda': 'Vivienda',
+    'vivienda': 'Vivienda', 'educacion': 'Educación',
   };
 
   const $ = (sel) => document.querySelector(sel);
