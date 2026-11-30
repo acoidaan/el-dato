@@ -118,7 +118,7 @@
     $('#updated').setAttribute('datetime', updated);
   }
 
-  fetch('data/amnistia.json').then((r) => r.json()).then((data) => {
+  fetch('data/amnistia.json', { cache: 'no-cache' }).then((r) => r.json()).then((data) => {
     state.data = data;
     renderLedger();
     renderFilters();

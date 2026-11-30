@@ -213,9 +213,9 @@
 
   async function init() {
     const [claimsData, synonyms, timeline] = await Promise.all([
-      fetch('data/claims.json').then((r) => r.json()),
-      fetch('data/synonyms.json').then((r) => r.json()),
-      fetch('data/timeline.json').then((r) => r.json()),
+      fetch('data/claims.json', { cache: 'no-cache' }).then((r) => r.json()),
+      fetch('data/synonyms.json', { cache: 'no-cache' }).then((r) => r.json()),
+      fetch('data/timeline.json', { cache: 'no-cache' }).then((r) => r.json()),
     ]);
     state.claims = claimsData.claims;
     state.index = new window.ElDatoSearch.Index(state.claims, synonyms.groups);

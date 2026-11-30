@@ -37,6 +37,8 @@ jobs:
         run: |
           mkdir -p _site
           cp -r *.html assets data _site/
+          # Versiona CSS y JS con el commit para que el navegador no use copias viejas
+          sed -i -E "s#(assets/[a-z]+\.(js|css))\"#\1?v=${GITHUB_SHA::7}\"#g" _site/*.html
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
