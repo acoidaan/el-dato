@@ -37,6 +37,7 @@ const CASES = [
   ['los pisos estan un 76% mas caros', 'vivienda-76', 1],
   ['me han dicho que la inflación en españa es la más alta de europa', 'inflacion-mas-alta-europa', 2],
   ['van a privatizar la sanidad y lo publico', 'pp-vox-privatizar-publico', 2],
+  ['pp y vox censuraron una pelicula de ninos por personajes lgtbi de toy story', 'lightyear-bezana', 2],
 ];
 
 let failed = 0;
