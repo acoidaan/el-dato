@@ -36,7 +36,7 @@ jobs:
       - name: Preparar la web
         run: |
           mkdir -p _site
-          cp -r *.html assets data _site/
+          cp -r *.html favicon.svg favicon-32.png apple-touch-icon.png assets data _site/
           # Versiona CSS y JS con el commit para que el navegador no use copias viejas
           sed -i -E "s#(assets/[a-z]+\.(js|css))\"#\1?v=${GITHUB_SHA::7}\"#g" _site/*.html
       - uses: actions/upload-pages-artifact@v4
