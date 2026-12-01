@@ -20,6 +20,7 @@ const CASES = [
   ['sanchez se va con 824 millones perdidos de fondos europeos', 'fondos-europeos-824-millones', 1],
   ['a begoña le dio un ataque de ansiedad porque ya no esta aforada', 'begona-gomez-ataque-panico', 1],
   ['marruecos dejo pasar a gente para votar al psoe en melilla', 'melilla-marruecos-frontera', 1],
+  ['abascal dijo que si votas a vox estas de acuerdo con franco', 'abascal-votar-vox-franquismo', 1],
   ['españa pierde dinero de los fondos europeos', 'nextgen-627-millones', 1],
   ['ayuso va a hacer colegios nuevos', 'ayuso-31-millones-plazas', 1],
   ['pasó algo con unas papeletas', 'papeletas-tono', 6],

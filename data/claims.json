@@ -2781,6 +2781,55 @@
           "url": "https://elfarodemelilla.es/un-sabado-inedito-en-la-frontera-por-la-falta-de-colas-para-entrar-a-melilla/"
         }
       ]
+    },
+    {
+      "id": "abascal-votar-vox-franquismo",
+      "claim": "Abascal ha dicho que si apoyas a Vox es porque estás de acuerdo con el franquismo",
+      "verdict": "falso",
+      "summary": "No hay ninguna declaración de Abascal que diga eso. Cuando le preguntaron por el franquismo en La Revuelta (RTVE), el 9 de noviembre, respondió que Vox no tiene una posición al respecto y que no va a imponer a sus votantes una visión de la historia. La pancarta «Si quieres franquismo, vota Vox» que circula no la sostuvo Vox, según Newtral.",
+      "facts": [
+        "En La Revuelta, a la pregunta de David Broncano sobre la posición de Vox respecto al franquismo, Abascal dijo que «Vox no tiene una posición» y que no tenía por qué opinar sobre el franquismo ni sobre ningún gobernante de la historia. Broncano le contestó que fueron «40 años de dictadura».",
+        "La foto de la pancarta es de Vizcaya, en 2014. Newtral concluye que no era de Vox, y Esdiario dice que la sostenían personas que protestaban contra el partido. Un programa de RTVE la emitió como «apología del franquismo de Abascal».",
+        "Que la frase sea falsa no significa que Abascal haya condenado el franquismo: lo que ha dicho es que su partido no tiene posición sobre él."
+      ],
+      "date": "2026-12-01",
+      "topics": [
+        "debate"
+      ],
+      "about": [
+        "Vox"
+      ],
+      "keywords": [
+        "abascal",
+        "franquismo",
+        "franco",
+        "votantes de vox",
+        "apoyar a vox",
+        "de acuerdo con el franquismo",
+        "la revuelta",
+        "broncano",
+        "pancarta",
+        "si quieres franquismo vota vox",
+        "dictadura"
+      ],
+      "sources": [
+        {
+          "name": "La Nación: la entrevista de Abascal en La Revuelta",
+          "url": "https://www.lanacion.com.ar/el-mundo/el-lider-de-vox-dio-una-entrevista-en-la-tv-espanola-llevo-a-su-publico-y-desato-revuelo-politico-nid10112026/"
+        },
+        {
+          "name": "La Revuelta en X (fragmento de la entrevista)",
+          "url": "https://x.com/LaRevuelta_TVE/status/2119922754505809991"
+        },
+        {
+          "name": "Newtral: la pancarta no era de Vox",
+          "url": "https://www.newtral.es/vox-franquismo-abascal/20261110/"
+        },
+        {
+          "name": "Esdiario: la pancarta de 2014",
+          "url": "https://www.esdiario.com/chismografo/medios/261108/202427/ultimo-bulo-rtve-acusan-vox-lema-franquista-pancarta-acosadores.html"
+        }
+      ]
     }
   ]
 }
