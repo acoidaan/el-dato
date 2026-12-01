@@ -2597,6 +2597,65 @@
           "url": "https://www.eldiario.es/politica/plazos-hay-investidura-feijoo-negociaciones-son-fechas-clave_1_13704539.html"
         }
       ]
+    },
+    {
+      "id": "fondos-europeos-824-millones",
+      "claim": "España ya ha perdido 824 millones de fondos europeos y tiene siete incumplimientos más en el último pago",
+      "verdict": "contexto",
+      "summary": "Los 824 millones son la suma de dos recortes definitivos: 627 millones por la reforma de la temporalidad en el empleo público y 197 millones por no subir el impuesto al diésel. Los siete incumplimientos del último pago no son dinero perdido todavía: la Comisión los ha dejado en suspenso y España tiene dos meses para justificarlos.",
+      "facts": [
+        "El recorte de 627 millones lo confirmó la Comisión el 30 de noviembre (ver la ficha sobre los 627 millones).",
+        "Los 197 millones se descontaron en agosto porque no se aprobó la reforma fiscal que igualaba la fiscalidad del diésel con la de la gasolina. Este dato lo recogen Mundiario y La Gaceta de Canarias; no hemos encontrado el documento de la Comisión.",
+        "En julio de 2025, según Euronews, Bruselas había congelado 460 millones por el retraso en la subida del diésel.",
+        "El séptimo y último pago es de 25.861 millones (21.463 en subvenciones y 4.398 en préstamos). De los 148 compromisos ligados a él, la Comisión valida 141 y deja siete sin certificar, entre ellos la ley de lobbies, que el Congreso rechazó en abril.",
+        "La Comisión no ha dicho cuánto dinero se recortaría por esos siete compromisos. Si mantiene su valoración, el descuento será proporcional.",
+        "El Ministerio de Economía destaca que la mayoría de los compromisos validados son inversiones ya hechas, como rehabilitación de viviendas, regadíos o ayudas por la dana."
+      ],
+      "realData": {
+        "value": "824 millones (627 + 197)",
+        "detail": "Pérdidas definitivas: 627 millones por la temporalidad en el empleo público y 197 millones por el diésel. Aparte, siete compromisos del último pago, de 25.861 millones, siguen pendientes y sin cifra.",
+        "source": "https://www.mundiario.com/economia/fondos-europeos-bruselas-confirma-que-espana-pierde-824-millones-detecta-siete-nuevos-incumplimientos/20261130215148455851.html"
+      },
+      "date": "2026-11-30",
+      "topics": [
+        "economia"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "fondos europeos",
+        "824 millones",
+        "197 millones",
+        "diesel",
+        "impuesto al diesel",
+        "next generation",
+        "nextgen",
+        "bruselas",
+        "siete incumplimientos",
+        "ultimo pago",
+        "ley de lobbies",
+        "factura",
+        "perdido"
+      ],
+      "sources": [
+        {
+          "name": "Mundiario",
+          "url": "https://www.mundiario.com/economia/fondos-europeos-bruselas-confirma-que-espana-pierde-824-millones-detecta-siete-nuevos-incumplimientos/20261130215148455851.html"
+        },
+        {
+          "name": "La Gaceta de Canarias",
+          "url": "https://lagacetadecanarias.com/el-gobierno-de-sanchez-suspende-el-ultimo-examen-de-bruselas-y-se-despide-con-824-millones-perdidos-y-parte-del-ultimo-pago-en-el-aire/"
+        },
+        {
+          "name": "Euronews: congelación de julio de 2025",
+          "url": "https://es.euronews.com/2025/07/07/bruselas-recorta-a-espana-1100-millones-de-los-fondos-europeos-por-incumplir-reformas-clav"
+        },
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/espana/2026/11/30/bruselas-confirma-la-perdida-de-627-millones-de-fondos-europeos-a-espana-y-pone-en-revision-otros-miles-de-millones-del-ultimo-pago/"
+        }
+      ]
     }
   ]
 }
