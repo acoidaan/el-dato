@@ -2717,15 +2717,17 @@
       "id": "melilla-marruecos-frontera",
       "claim": "Marruecos facilitó el cruce de votantes a Melilla, donde el PSOE logró un histórico 50%",
       "verdict": "contexto",
-      "summary": "El PSOE sacó el 50,01% en Melilla y recuperó el escaño por primera vez desde 1993. Que Marruecos facilitara el paso lo dice el presidente de Melilla, Juan José Imbroda (PP), y lo recogen medios citando a fuentes policiales sin nombre: el sábado 28 apenas hubo colas en la frontera. No hay datos oficiales de cruces ni ninguna denuncia, y cruzar la frontera para votar es legal para quien está inscrito en el censo de Melilla.",
+      "summary": "El PSOE sacó el 50,01% en Melilla y recuperó el escaño por primera vez desde 1993. Que Marruecos facilitara el paso lo dice el presidente de Melilla, Juan José Imbroda (PP), autor de la frase «entraron, votaron y se fueron», y lo recogen medios citando fuentes sin nombre: más policía marroquí ordenando el tráfico y casi sin colas en la frontera. No hay datos oficiales de cruces ni ninguna denuncia, y cruzar la frontera para votar es legal para quien está inscrito en el censo de Melilla.",
       "facts": [
-        "Resultado del 29N en Melilla: PSOE 19.990 votos (50,01%), PP 15.308 (38,29%) y Vox 3.681 (9,20%). En 2023, el PSOE sacó 6.892 votos.",
+        "Resultado del 29N en Melilla: PSOE 19.990 votos (50,01%), PP 15.308 (38,29%) y Vox 3.681 (9,20%). En 2023, el PSOE se quedó en torno al 25%.",
         "Coalición por Melilla, que en 2023 se presentó por separado, no se presentó esta vez y pidió el voto para el PSOE.",
         "La participación subió al 70,61%.",
-        "Imbroda dijo que el sábado, cuando suele haber horas de cola, el lado marroquí lo puso muy fácil, y lo calificó de «dudoso». También dijo que podía ser «una casualidad». No dio cifras.",
-        "El Faro de Melilla y El Folio, citando fuentes de seguridad y policiales sin nombre, cuentan que había más agentes marroquíes ordenando el tráfico y casi sin colas. No hay un recuento oficial de cuántas personas cruzaron.",
+        "«Entraron, votaron y se fueron» es una frase de Imbroda en una entrevista con El Español. Imbroda también dice que el 20% de los votos entró en las urnas entre las 18:00 y las 20:00, pero no aporta datos que lo respalden.",
+        "Los medios no coinciden en el día: EFE y El Faro de Melilla hablan de la frontera sin colas el sábado 28; El Español, de la tarde del domingo 29. Todos citan fuentes sin nombre y ninguno da un recuento oficial de cuántas personas cruzaron.",
+        "El Español afirma, con fuentes anónimas, que parte de esos votantes cobran pensiones marroquíes y el ingreso mínimo vital. No aporta documentos y no lo hemos podido comprobar.",
         "Votar en persona en Melilla exige estar en el censo de residentes de la ciudad, cerrado el 1 de agosto. Quienes están inscritos como residentes en el extranjero (CERA) tienen que votar por correo.",
         "Según El Folio y The Objective, la policía y los servicios de inteligencia investigan, pero no hay ninguna conclusión oficial ni consta denuncia, querella o queja ante la Junta Electoral sobre Marruecos.",
+        "El caso judicial de compra de votos en Melilla que cita El Español es otro: afecta a Coalición por Melilla y a las elecciones de 2023, y sigue en instrucción.",
         "No hemos encontrado un dato que confirme que el 50% sea el mejor resultado histórico del PSOE en Melilla. Lo que sí está documentado es que recupera el escaño después de 33 años."
       ],
       "realData": {
@@ -2758,6 +2760,10 @@
         "paguita"
       ],
       "sources": [
+        {
+          "name": "El Español (el reportaje original)",
+          "url": "https://www.elespanol.com/reportajes/20261201/marruecos-facilito-cruce-votantes-melilla-sanchez-logro-historico-entraron-votaron/1003744478610_0.html"
+        },
         {
           "name": "The Objective",
           "url": "https://theobjective.com/espana/2026-12-01/marruecos-frontera-melilla-votacion-29-n/"
