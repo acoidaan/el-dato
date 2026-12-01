@@ -22,6 +22,7 @@ const CASES = [
   ['marruecos dejo pasar a gente para votar al psoe en melilla', 'melilla-marruecos-frontera', 1],
   ['abascal dijo que si votas a vox estas de acuerdo con franco', 'abascal-votar-vox-franquismo', 1],
   ['sanchez deja la seguridad social con un agujero de 20000 millones', 'seguridad-social-agujero-20000', 1],
+  ['vox dice que hablar canario es adoctrinamiento', 'vox-canarismos-adoctrinamiento', 1],
   ['españa pierde dinero de los fondos europeos', 'nextgen-627-millones', 1],
   ['ayuso va a hacer colegios nuevos', 'ayuso-31-millones-plazas', 1],
   ['pasó algo con unas papeletas', 'papeletas-tono', 6],

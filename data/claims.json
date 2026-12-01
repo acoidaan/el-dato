@@ -2888,6 +2888,54 @@
           "url": "https://documentos.fedea.net/pubs/ap/2026/ap2026-03.pdf"
         }
       ]
+    },
+    {
+      "id": "vox-canarismos-adoctrinamiento",
+      "claim": "Vox rechaza los canarismos porque los considera «adoctrinamiento»",
+      "verdict": "contexto",
+      "summary": "Vox votó en contra, pero la noticia es de octubre de 2025 y lo que se votó no eran los canarismos en sí. Era una proposición no de ley del PP en el Parlamento de Canarias para hacer un plan de promoción de las expresiones canarias. El diputado de Vox dijo compartir el objetivo, pero rechazó gastar dinero en «adoctrinamiento». La noticia volvió a circular la víspera del 29N porque la compartió el cantante Quevedo.",
+      "facts": [
+        "El 29 de octubre de 2025, el Parlamento de Canarias aprobó una proposición no de ley (no obliga a nada) del PP que pide al Gobierno canario un plan para promover y difundir las expresiones lingüísticas canarias y apoyar a quienes investigan y recuperan esos términos.",
+        "Javier Nieto (Vox) dijo que su partido comparte la iniciativa, pero que no se debe dedicar dinero al «adoctrinamiento» ni a «decir cómo y qué deben pensar los ciudadanos». También dijo que no le preocupa que esas palabras desaparezcan si los jóvenes las valoran.",
+        "En el mismo debate, Nieto acusó a NC-bc de alimentar el «odio» hacia los peninsulares.",
+        "Vox votó en contra. Los demás grupos que intervinieron (PSOE, NC-bc, CC, ASG y AHI) apoyaron la iniciativa.",
+        "La noticia original no dice que Vox llame «adoctrinamiento» a los canarismos: lo dice de gastar dinero público en un plan para promoverlos.",
+        "El cantante Quevedo compartió el titular en Instagram la noche del 28 de noviembre de 2026 con el mensaje «recuérdenlo mañana», y lo borró poco después."
+      ],
+      "date": "2026-11-29",
+      "topics": [
+        "cultura"
+      ],
+      "about": [
+        "Vox"
+      ],
+      "keywords": [
+        "canarismos",
+        "canario",
+        "habla canaria",
+        "expresiones canarias",
+        "vox canarias",
+        "adoctrinamiento",
+        "quevedo",
+        "parlamento de canarias",
+        "javier nieto",
+        "pnl",
+        "dialecto canario"
+      ],
+      "sources": [
+        {
+          "name": "Diario de Avisos (la noticia original, octubre de 2025)",
+          "url": "https://diariodeavisos.elespanol.com/2025/10/vox-rechaza-canarismos/"
+        },
+        {
+          "name": "elDiario.es / Canarias Ahora",
+          "url": "https://www.eldiario.es/canariasahora/politica/canarias-quiere-proteger-difundir-expresiones-linguisticas-rechazo-vox_1_12723779.html"
+        },
+        {
+          "name": "Diario de Avisos: Quevedo comparte la noticia",
+          "url": "https://diariodeavisos.elespanol.com/2026/11/quevedo-noticia-diario-de-avisos-contra-vox/"
+        }
+      ]
     }
   ]
 }
