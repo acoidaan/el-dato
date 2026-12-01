@@ -2830,6 +2830,64 @@
           "url": "https://www.esdiario.com/chismografo/medios/261108/202427/ultimo-bulo-rtve-acusan-vox-lema-franquista-pancarta-acosadores.html"
         }
       ]
+    },
+    {
+      "id": "seguridad-social-agujero-20000",
+      "claim": "Sánchez deja un agujero en la Seguridad Social de casi 20.000 millones tras las elecciones",
+      "verdict": "enganoso",
+      "summary": "Los casi 20.000 millones son un cálculo de Vozpópuli: lo que la Seguridad Social gastó en prestaciones contributivas de enero a octubre de 2026 por encima de lo que ingresó por cotizaciones. Es un desfase de todos los años, que se cubre con transferencias del Estado. No es nuevo ni posterior a las elecciones, y con esas transferencias las cuentas oficiales cierran octubre con superávit.",
+      "facts": [
+        "Según el Ministerio de Seguridad Social, de enero a octubre ingresó 158.023 millones por cotizaciones (un 7,4% más que en 2025) y gastó 173.299 en pensiones y prestaciones contributivas. La diferencia es de unos 15.300 millones. Vozpópuli cuenta 177.677 millones de gasto contributivo, unos 4.400 más que esa línea del ministerio, y llega a 19.654; el artículo no detalla qué partidas añade.",
+        "El propio artículo dice que el desfase es «prácticamente igual» al del año pasado por estas fechas y que no equivale al déficit total del sistema.",
+        "«Tras las elecciones» se refiere a cuándo se publicaron los datos, el 30 de noviembre. Los datos cubren los diez meses anteriores a la votación.",
+        "El Estado transfirió 45.616 millones a la Seguridad Social hasta octubre, un 10,7% más, sobre todo para complementos de mínimos, pensiones no contributivas e ingreso mínimo vital. Con esas transferencias, el sistema tiene un superávit de 7.208 millones hasta octubre. Faltan noviembre, con la paga extra, y diciembre, así que no es el saldo del año.",
+        "En 2025, la Seguridad Social cerró con un déficit de 7.387 millones, el 0,4% del PIB, el más bajo desde 2011 según el Gobierno.",
+        "Sin las transferencias corrientes del Estado, el agujero es mucho mayor: Fedea calcula un déficit básico de unos 69.800 millones en 2025, con un perímetro algo más amplio que incluye las Clases Pasivas. Ese desfase estructural existe desde hace años y lo cubren los Presupuestos del Estado."
+      ],
+      "realData": {
+        "value": "Unos 15.300 millones de desfase contributivo y 7.208 de superávit total (enero-octubre de 2026)",
+        "detail": "Cotizaciones: 158.023 millones. Pensiones y prestaciones contributivas: 173.299. Transferencias del Estado: 45.616. Saldo total del sistema: +7.208 millones. Vozpópuli cuenta 177.677 millones de gasto contributivo y llega a 19.654.",
+        "source": "https://revista.seg-social.es/-/ejecucion-presupuestaria-octubre-2026"
+      },
+      "date": "2026-12-01",
+      "topics": [
+        "pensiones",
+        "economia"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "seguridad social",
+        "agujero",
+        "deficit",
+        "20.000 millones",
+        "pensiones",
+        "cotizaciones",
+        "quiebra",
+        "no hay dinero para pensiones",
+        "transferencias del estado",
+        "superavit",
+        "hucha de las pensiones"
+      ],
+      "sources": [
+        {
+          "name": "Seguridad Social: ejecución presupuestaria a octubre de 2026",
+          "url": "https://revista.seg-social.es/-/ejecucion-presupuestaria-octubre-2026"
+        },
+        {
+          "name": "Vozpópuli (la noticia original)",
+          "url": "https://www.vozpopuli.com/economia/macroeconomia/sanchez-deja-un-agujero-en-la-seguridad-social-de-casi-20000-millones-tras-las-elecciones.html"
+        },
+        {
+          "name": "La Moncloa: déficit de la Seguridad Social en 2025",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/paginas/2026/310326-seguridad-social-deficit-pib.aspx"
+        },
+        {
+          "name": "Fedea: cuentas de la Seguridad Social ampliada 2005-2025",
+          "url": "https://documentos.fedea.net/pubs/ap/2026/ap2026-03.pdf"
+        }
+      ]
     }
   ]
 }
