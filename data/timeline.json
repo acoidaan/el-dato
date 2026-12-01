@@ -142,13 +142,31 @@
       "source": "https://www.infobae.com/espana/agencias/2026/11/30/una-cuarta-parte-de-la-desinformacion-del-29n-difunde-sospechas-sobre-un-fraude-electoral/"
     },
     {
+      "date": "2026-11-30",
+      "title": "Sánchez deja la secretaría general del PSOE",
+      "text": "Una gestora dirigirá el partido durante un máximo de 90 días. El PSOE descarta facilitar la investidura de Feijóo; PP y Vox aún no han empezado a negociar.",
+      "claims": [
+        "moncloa-cajas"
+      ],
+      "source": "https://www.infobae.com/espana/2026/12/01/ni-pp-ni-vox-tienen-prisa-por-sentarse-a-negociar-mientras-el-psoe-descarta-facilitar-la-investidura-de-feijoo-es-un-debate-que-no-existe/"
+    },
+    {
       "date": "2026-12-04",
       "title": "Escrutinio general",
-      "text": "Las juntas electorales provinciales hacen el recuento oficial. Hasta entonces, los resultados son provisionales.",
+      "text": "Las juntas electorales provinciales hacen el recuento oficial, con el voto de los residentes en el extranjero (CERA), del 4 al 7 de diciembre. Hasta entonces, los resultados son provisionales.",
       "claims": [
-        "actas-fotografiar"
+        "actas-fotografiar",
+        "mayoria-pp-vox"
       ],
       "source": "https://www.newtral.es/webs-actas-elecciones-29n-recuento-ciudadano/20261129/",
+      "upcoming": true
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Se constituyen las Cortes",
+      "text": "Congreso y Senado eligen a sus presidentes y Mesas. Después vendrán las consultas del Rey; la investidura necesita 176 votos en la primera votación o más síes que noes en la segunda, 48 horas después.",
+      "claims": [],
+      "source": "https://www.eldiario.es/politica/plazos-hay-investidura-feijoo-negociaciones-son-fechas-clave_1_13704539.html",
       "upcoming": true
     }
   ]
