@@ -2597,6 +2597,121 @@
           "url": "https://www.eldiario.es/politica/plazos-hay-investidura-feijoo-negociaciones-son-fechas-clave_1_13704539.html"
         }
       ]
+    },
+    {
+      "id": "fondos-europeos-824-millones",
+      "claim": "España ya ha perdido 824 millones de fondos europeos y tiene siete incumplimientos más en el último pago",
+      "verdict": "contexto",
+      "summary": "Los 824 millones son la suma de dos recortes definitivos: 627 millones por la reforma de la temporalidad en el empleo público y 197 millones por no subir el impuesto al diésel. Los siete incumplimientos del último pago no son dinero perdido todavía: la Comisión los ha dejado en suspenso y España tiene dos meses para justificarlos.",
+      "facts": [
+        "El recorte de 627 millones lo confirmó la Comisión el 30 de noviembre (ver la ficha sobre los 627 millones).",
+        "Los 197 millones se descontaron en agosto porque no se aprobó la reforma fiscal que igualaba la fiscalidad del diésel con la de la gasolina. Este dato lo recogen Mundiario y La Gaceta de Canarias; no hemos encontrado el documento de la Comisión.",
+        "En julio de 2025, según Euronews, Bruselas había congelado 460 millones por el retraso en la subida del diésel.",
+        "El séptimo y último pago es de 25.861 millones (21.463 en subvenciones y 4.398 en préstamos). De los 148 compromisos ligados a él, la Comisión valida 141 y deja siete sin certificar, entre ellos la ley de lobbies, que el Congreso rechazó en abril.",
+        "La Comisión no ha dicho cuánto dinero se recortaría por esos siete compromisos. Si mantiene su valoración, el descuento será proporcional.",
+        "El Ministerio de Economía destaca que la mayoría de los compromisos validados son inversiones ya hechas, como rehabilitación de viviendas, regadíos o ayudas por la dana."
+      ],
+      "realData": {
+        "value": "824 millones (627 + 197)",
+        "detail": "Pérdidas definitivas: 627 millones por la temporalidad en el empleo público y 197 millones por el diésel. Aparte, siete compromisos del último pago, de 25.861 millones, siguen pendientes y sin cifra.",
+        "source": "https://www.mundiario.com/economia/fondos-europeos-bruselas-confirma-que-espana-pierde-824-millones-detecta-siete-nuevos-incumplimientos/20261130215148455851.html"
+      },
+      "date": "2026-11-30",
+      "topics": [
+        "economia"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "fondos europeos",
+        "824 millones",
+        "197 millones",
+        "diesel",
+        "impuesto al diesel",
+        "next generation",
+        "nextgen",
+        "bruselas",
+        "siete incumplimientos",
+        "ultimo pago",
+        "ley de lobbies",
+        "factura",
+        "perdido"
+      ],
+      "sources": [
+        {
+          "name": "Mundiario",
+          "url": "https://www.mundiario.com/economia/fondos-europeos-bruselas-confirma-que-espana-pierde-824-millones-detecta-siete-nuevos-incumplimientos/20261130215148455851.html"
+        },
+        {
+          "name": "La Gaceta de Canarias",
+          "url": "https://lagacetadecanarias.com/el-gobierno-de-sanchez-suspende-el-ultimo-examen-de-bruselas-y-se-despide-con-824-millones-perdidos-y-parte-del-ultimo-pago-en-el-aire/"
+        },
+        {
+          "name": "Euronews: congelación de julio de 2025",
+          "url": "https://es.euronews.com/2025/07/07/bruselas-recorta-a-espana-1100-millones-de-los-fondos-europeos-por-incumplir-reformas-clav"
+        },
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/espana/2026/11/30/bruselas-confirma-la-perdida-de-627-millones-de-fondos-europeos-a-espana-y-pone-en-revision-otros-miles-de-millones-del-ultimo-pago/"
+        }
+      ]
+    },
+    {
+      "id": "begona-gomez-ataque-panico",
+      "claim": "Begoña Gómez tuvo que ser atendida por un ataque de ansiedad porque ya no tiene la protección de su marido como presidente aforado",
+      "verdict": "sin-pruebas",
+      "summary": "Ninguna fuente confirma que Begoña Gómez recibiera atención médica: no hay parte, ni comunicado, ni medio que lo recoja con datos propios. La idea parte de una publicación de Javier Cárdenas que atribuye a un «ataque de pánico» que no fuera a votar el 29N. Gómez votó por correo, como dijo el propio Sánchez. Además, ella nunca ha estado aforada: su causa siempre ha estado en juzgados ordinarios.",
+      "facts": [
+        "Sánchez votó el 29N solo en el colegio de Madrid donde la pareja votó junta en 2023, y explicó que su mujer había votado por correo.",
+        "No hemos encontrado ninguna fuente médica ni oficial que respalde lo del «ataque de pánico».",
+        "La causa contra Gómez la instruyó el juez Peinado en un juzgado de Madrid y va a juicio con jurado en la Audiencia Provincial de Madrid, por presunta malversación y tráfico de influencias. La Fiscalía y la defensa piden la absolución.",
+        "Lo que sí ha cambiado tras las elecciones es que la pareja ya no vive en la Moncloa y que Gómez ha perdido la seguridad que tenía como mujer del presidente en ejercicio.",
+        "Tras el 29N, la acusación popular (Hazte Oír) pidió retirarle el pasaporte alegando riesgo de fuga, porque no apareció junto a Sánchez."
+      ],
+      "date": "2026-11-30",
+      "topics": [
+        "voto-correo",
+        "seguridad"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "begona gomez",
+        "begoña",
+        "mujer de sanchez",
+        "esposa de sanchez",
+        "ataque de ansiedad",
+        "ataque de panico",
+        "ataque de nervios",
+        "atendida",
+        "hospital",
+        "aforada",
+        "aforamiento",
+        "no fue a votar",
+        "javier cardenas",
+        "voto por correo",
+        "pasaporte"
+      ],
+      "sources": [
+        {
+          "name": "Demócrata: Gómez vota por correo",
+          "url": "https://www.democrata.es/en/general-elections-spain/begona-gomez-votes-by-mail-for-the-29n-and-sanchez-explains-her-absence/"
+        },
+        {
+          "name": "Diario en Positivo: petición de retirar el pasaporte",
+          "url": "https://www.diarioenpositivo.com/espana/acusacion-popular-pide-retirar-pasaporte-begona-gomez-porque-aparecio-publico-junto-sanchez-29n/20261130150254099207.html"
+        },
+        {
+          "name": "Libertad Digital (opinión): «¿Dónde está hoy Begoña Gómez?»",
+          "url": "https://www.libertaddigital.com/espana/2026-11-29/luis-fernando-quintero-pero-donde-esta-hoy-begona-gomez-7499087/"
+        },
+        {
+          "name": "Publicación de Javier Cárdenas en X",
+          "url": "https://x.com/_javiercardenas/status/2127438663114219734"
+        }
+      ]
     }
   ]
 }
