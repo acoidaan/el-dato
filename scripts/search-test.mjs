@@ -13,6 +13,10 @@ const index = new Index(read('data/claims.json').claims, read('data/synonyms.jso
 
 // [frase, id esperado, posición máxima aceptable]
 const CASES = [
+  ['rufian voto mal con los sobres cambiados', 'rufian-sobres-cambiados', 1],
+  ['la web del ine no funciona', 'web-ine-caida', 1],
+  ['el chaval de un saludo para pablo sobrado lleva las redes del pp', 'sobrado-redes-pp', 1],
+  ['sanchez ya esta haciendo la mudanza de la moncloa', 'moncloa-cajas', 1],
   ['españa pierde dinero de los fondos europeos', 'nextgen-627-millones', 1],
   ['ayuso va a hacer colegios nuevos', 'ayuso-31-millones-plazas', 1],
   ['pasó algo con unas papeletas', 'papeletas-tono', 6],

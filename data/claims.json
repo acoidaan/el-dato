@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -1395,7 +1395,7 @@
         "El PSOE quedó segundo con 116 escaños y el 28,87%.",
         "El PP saca cinco escaños menos que en 2023; Vox, 19 más.",
         "Participación: 70,40%.",
-        "Los datos oficiales definitivos llegan con el escrutinio general del 4 de diciembre."
+        "Son datos provisionales. El escrutinio general empieza el 4 de diciembre en las juntas provinciales, que tienen hasta el 7 para terminarlo, e incluye el voto de los residentes en el extranjero (CERA), que puede mover algún escaño ajustado."
       ],
       "date": "2026-11-30",
       "topics": [
@@ -1422,6 +1422,10 @@
         {
           "name": "Público: resultados",
           "url": "https://www.publico.es/resultados-elecciones"
+        },
+        {
+          "name": "elDiario.es: plazos del escrutinio y la investidura",
+          "url": "https://www.eldiario.es/politica/plazos-hay-investidura-feijoo-negociaciones-son-fechas-clave_1_13704539.html"
         }
       ],
       "realData": {
@@ -2431,6 +2435,166 @@
         {
           "name": "El Español (la noticia original)",
           "url": "https://www.elespanol.com/madrid/comunidad/20261130/ayuso-sube-apuesta-invierte-millones-creara-plazas-infantil-primaria-secundaria-bachillerato/1003744474537_0.html"
+        }
+      ]
+    },
+    {
+      "id": "rufian-sobres-cambiados",
+      "claim": "Vídeo de Gabriel Rufián votando con los sobres del Congreso y del Senado cambiados: sus votos son nulos",
+      "verdict": "falso",
+      "summary": "El vídeo lo publicó una cuenta que se presenta como de parodia. Las imágenes de la votación de Rufián en Badalona, incluida una grabación de Europa Press, muestran que metió cada sobre en su urna.",
+      "facts": [
+        "La cuenta que difundió el vídeo, «Ganar y Más», se define como paródica en X y TikTok.",
+        "El propio Rufián respondió con una foto: el sobre blanco del Congreso en la urna de borde blanco y el sobre sepia del Senado en la de borde naranja."
+      ],
+      "date": "2026-11-30",
+      "topics": [
+        "papeletas",
+        "ia"
+      ],
+      "about": [
+        "ERC"
+      ],
+      "keywords": [
+        "rufian",
+        "erc",
+        "sobres cambiados",
+        "voto nulo",
+        "votos nulos",
+        "senado",
+        "congreso",
+        "urna",
+        "badalona",
+        "parodia",
+        "se equivoco de sobre"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261130/un-video-muestra-a-gabriel-rufian-diputado-de-erc-votar-con-los-sobres-del-senado-y-del-congreso-intercambiados-y-emitir-votos-nulos/"
+        },
+        {
+          "name": "Europa Press: grabación de la votación",
+          "url": "https://www.youtube.com/shorts/589aCgVeNVI"
+        },
+        {
+          "name": "Respuesta de Rufián en X",
+          "url": "https://x.com/gabrielrufian/status/2127076259490623922"
+        }
+      ]
+    },
+    {
+      "id": "web-ine-caida",
+      "claim": "La web del INE se ha caído para que no puedas comprobar tu voto por correo ni tu colegio",
+      "verdict": "contexto",
+      "summary": "La web del INE tuvo caídas breves el 29N por el aumento de visitas, según su gabinete de prensa, pero se recuperaba enseguida. Muchas capturas de error venían de un enlace incompleto que circulaba en redes. No hay indicios de que fuera intencionado.",
+      "facts": [
+        "Maldita comprobó hacia las 16:00 del 29N que la consulta del voto por correo y la del colegio electoral funcionaban.",
+        "El enlace que circulaba sin la barra final da error; el enlace completo de la sede del INE funciona.",
+        "La ley exige identificarse con el DNI en cada paso del voto por correo, también al pedirlo y al recogerlo.",
+        "En las elecciones de julio de 2023 la web del INE también se saturó la mañana de la votación."
+      ],
+      "date": "2026-11-29",
+      "topics": [
+        "voto-correo",
+        "proceso"
+      ],
+      "about": [
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "ine",
+        "web caida",
+        "pagina del ine",
+        "no funciona",
+        "consultar voto por correo",
+        "colegio electoral",
+        "donde voto",
+        "caida",
+        "fraude",
+        "suplantacion"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261129/pagina-web-ine-caida-elecciones/"
+        },
+        {
+          "name": "INE: consulta del voto por correo (enlace completo)",
+          "url": "https://sede.ine.gob.es/tramite/consulta_voto_correo/"
+        }
+      ]
+    },
+    {
+      "id": "sobrado-redes-pp",
+      "claim": "Pablo Sobrado (el de «un saludo para Pablo Sobrado») ha llevado las redes del PP y ha sido clave en la victoria de Feijóo",
+      "verdict": "sin-pruebas",
+      "summary": "Ni el PP ni Sobrado han dicho que él gestionara las redes del partido o trabajara en la campaña. En octubre, Sobrado dijo a El Mundo que no llevaba las redes del PP. Que fuera «clave» en la victoria es una valoración, no un dato.",
+      "facts": [
+        "El vídeo que circula de Sobrado votando es de las elecciones gallegas de 2024 y lleva una acreditación de Democracia Ourensana.",
+        "El vídeo que publicó el PP el 28 de noviembre con Feijóo y su equipo no incluye a Sobrado.",
+        "Maldita preguntó al PP y a Sobrado y no había recibido respuesta el 30 de noviembre."
+      ],
+      "date": "2026-11-30",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "pablo sobrado",
+        "un saludo para pablo sobrado",
+        "redes del pp",
+        "community manager",
+        "campaña del pp",
+        "feijoo",
+        "meme",
+        "tiktok"
+      ],
+      "sources": [
+        {
+          "name": "Maldita",
+          "url": "https://maldita.es/desinfo/20261130/el-mitico-un-saludo-para-pablo-sobrado-ha-llevado-las-redes-del-pp-y-ha-sido-una-de-las-claves-en-la-victoria-de-feijoo/"
+        },
+        {
+          "name": "El Mundo (18 de octubre)",
+          "url": "https://www.elmundo.es/cronica/2026/10/18/6ad36e39fc6c8317068b4572.html"
+        }
+      ]
+    },
+    {
+      "id": "moncloa-cajas",
+      "claim": "El Gobierno del PSOE ya está sacando cajas de la Moncloa",
+      "verdict": "abierto",
+      "summary": "Circula en un reel de Instagram con el texto «el Gobierno de España comienza la mudanza». Maldita lo tiene como caso abierto, todavía sin investigar. Sánchez sigue en funciones hasta que haya un nuevo presidente investido.",
+      "facts": [
+        "Según el calendario oficial, las Cortes se constituyen el 23 de diciembre y la investidura no llegaría antes de la segunda mitad de enero."
+      ],
+      "date": "2026-11-30",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "moncloa",
+        "cajas",
+        "mudanza",
+        "sanchez se va",
+        "sacan cajas",
+        "gobierno en funciones",
+        "se van de moncloa"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: caso abierto en la Buloteca",
+          "url": "https://maldita.es/buloteca/claim/el-gobierno-del-psoe-empieza-a-sacar-cajas-del-palacio-de-la-moncloa"
+        },
+        {
+          "name": "elDiario.es: plazos de la investidura",
+          "url": "https://www.eldiario.es/politica/plazos-hay-investidura-feijoo-negociaciones-son-fechas-clave_1_13704539.html"
         }
       ]
     }
