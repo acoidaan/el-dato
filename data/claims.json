@@ -2656,6 +2656,62 @@
           "url": "https://www.infobae.com/espana/2026/11/30/bruselas-confirma-la-perdida-de-627-millones-de-fondos-europeos-a-espana-y-pone-en-revision-otros-miles-de-millones-del-ultimo-pago/"
         }
       ]
+    },
+    {
+      "id": "begona-gomez-ataque-panico",
+      "claim": "Begoña Gómez tuvo que ser atendida por un ataque de ansiedad porque ya no tiene la protección de su marido como presidente aforado",
+      "verdict": "sin-pruebas",
+      "summary": "Ninguna fuente confirma que Begoña Gómez recibiera atención médica: no hay parte, ni comunicado, ni medio que lo recoja con datos propios. La idea parte de una publicación de Javier Cárdenas que atribuye a un «ataque de pánico» que no fuera a votar el 29N. Gómez votó por correo, como dijo el propio Sánchez. Además, ella nunca ha estado aforada: su causa siempre ha estado en juzgados ordinarios.",
+      "facts": [
+        "Sánchez votó el 29N solo en el colegio de Madrid donde la pareja votó junta en 2023, y explicó que su mujer había votado por correo.",
+        "No hemos encontrado ninguna fuente médica ni oficial que respalde lo del «ataque de pánico».",
+        "La causa contra Gómez la instruyó el juez Peinado en un juzgado de Madrid y va a juicio con jurado en la Audiencia Provincial de Madrid, por presunta malversación y tráfico de influencias. La Fiscalía y la defensa piden la absolución.",
+        "Lo que sí ha cambiado tras las elecciones es que la pareja ya no vive en la Moncloa y que Gómez ha perdido la seguridad que tenía como mujer del presidente en ejercicio.",
+        "Tras el 29N, la acusación popular (Hazte Oír) pidió retirarle el pasaporte alegando riesgo de fuga, porque no apareció junto a Sánchez."
+      ],
+      "date": "2026-11-30",
+      "topics": [
+        "voto-correo",
+        "seguridad"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "begona gomez",
+        "begoña",
+        "mujer de sanchez",
+        "esposa de sanchez",
+        "ataque de ansiedad",
+        "ataque de panico",
+        "ataque de nervios",
+        "atendida",
+        "hospital",
+        "aforada",
+        "aforamiento",
+        "no fue a votar",
+        "javier cardenas",
+        "voto por correo",
+        "pasaporte"
+      ],
+      "sources": [
+        {
+          "name": "Demócrata: Gómez vota por correo",
+          "url": "https://www.democrata.es/en/general-elections-spain/begona-gomez-votes-by-mail-for-the-29n-and-sanchez-explains-her-absence/"
+        },
+        {
+          "name": "Diario en Positivo: petición de retirar el pasaporte",
+          "url": "https://www.diarioenpositivo.com/espana/acusacion-popular-pide-retirar-pasaporte-begona-gomez-porque-aparecio-publico-junto-sanchez-29n/20261130150254099207.html"
+        },
+        {
+          "name": "Libertad Digital (opinión): «¿Dónde está hoy Begoña Gómez?»",
+          "url": "https://www.libertaddigital.com/espana/2026-11-29/luis-fernando-quintero-pero-donde-esta-hoy-begona-gomez-7499087/"
+        },
+        {
+          "name": "Publicación de Javier Cárdenas en X",
+          "url": "https://x.com/_javiercardenas/status/2127438663114219734"
+        }
+      ]
     }
   ]
 }
