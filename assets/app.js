@@ -55,7 +55,7 @@
 
   function realBox(r) {
     if (!r) return null;
-    return el('div', { class: 'real' },
+    return el('div', { class: r.value.length > 28 ? 'real real--long' : 'real' },
       el('span', { class: 'real-label', text: 'El dato real' }),
       el('strong', { class: 'real-value', text: r.value }),
       el('p', { class: 'real-detail' }, r.detail + ' ', el('a', { href: r.source, rel: 'noopener', text: 'Fuente' })));

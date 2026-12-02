@@ -455,12 +455,15 @@ details.more li { margin: 0.3rem 0; }
 
 /* El dato real */
 .real {
-  display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.1rem 1rem; align-items: baseline;
+  display: grid; grid-template-columns: fit-content(45%) minmax(0, 1fr); gap: 0.1rem 1rem; align-items: baseline;
   margin: 0.9rem 0 0.2rem; padding: 0.8rem 1rem;
   background: var(--white); border: 2px solid var(--ink); border-left: 10px solid var(--sepia);
   max-width: 62ch;
 }
 .real-label { grid-column: 1 / -1; font-size: var(--step--1); font-weight: 700; color: var(--sepia-ink); }
-.real-value { font-family: var(--display); font-weight: 900; font-variation-settings: "wdth" 85; font-size: 1.9rem; line-height: 1.05; white-space: nowrap; }
+.real-value { font-family: var(--display); font-weight: 900; font-variation-settings: "wdth" 85; font-size: 1.9rem; line-height: 1.05; overflow-wrap: break-word; text-wrap: balance; }
+/* Si la cifra es larga, en vez de una columna estrecha va encima del detalle. */
+.real--long { grid-template-columns: 1fr; }
+.real--long .real-value { font-size: 1.5rem; }
 .real-detail { margin: 0 !important; font-size: var(--step--1); }
-@media (max-width: 640px) { .real { grid-template-columns: 1fr; } .real-value { white-space: normal; } }
+@media (max-width: 640px) { .real { grid-template-columns: 1fr; } }

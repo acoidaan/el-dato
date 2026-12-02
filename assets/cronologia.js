@@ -40,7 +40,7 @@
           el('span', { class: 'day-claim-q', text: c.claim })),
         el('div', { class: 'day-claim-body' },
           el('p', { text: c.summary }),
-          c.realData ? el('div', { class: 'real' },
+          c.realData ? el('div', { class: c.realData.value.length > 28 ? 'real real--long' : 'real' },
             el('span', { class: 'real-label', text: 'El dato real' }),
             el('strong', { class: 'real-value', text: c.realData.value }),
             el('p', { class: 'real-detail', text: c.realData.detail })) : null,
