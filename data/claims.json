@@ -3122,6 +3122,105 @@
           "url": "https://maldita.es/desinfo/20261201/alberto-nunez-feijoo-nego-en-declaraciones-a-politico-que-haya-prometido-construir-un-millon-de-viviendas-cuando-en-el-programa-electoral-del-pp-incluye-esta-medida/"
         }
       ]
+    },
+    {
+      "id": "andalucia-recortes-sanidad",
+      "claim": "En Andalucía la derecha ha recortado el presupuesto de la sanidad pública, y por eso tardan un mes en darte cita con el médico",
+      "verdict": "enganoso",
+      "summary": "El presupuesto sanitario andaluz no ha bajado: ha subido cada año desde 2023 y el proyecto para 2027 llega a 17.037,5 millones. Lo que sí está documentado es que las esperas en Andalucía están entre las más largas de España: la mayor demora para operarse (176 días), la segunda para ver al especialista y la más larga para el médico de familia. Pero más presupuesto no garantiza menos espera, y no hay datos que atribuyan esa demora a un recorte.",
+      "facts": [
+        "Presupuesto de la Consejería de Salud, según las cifras que da Redacción Médica: 13.837 millones en 2023, 14.276 en 2024 y 16.265 en 2026 (1.016 millones más que en 2025).",
+        "El proyecto de presupuesto para 2027 dedica 17.037,5 millones a sanidad, 1.034 millones más (+6,4%) que en 2026. El gasto por habitante pasa de 1.887 a 1.949 euros.",
+        "El presupuesto de 2027 aún no está aprobado: el Consejo de Gobierno aprobó el proyecto el 30 de octubre, el Parlamento rechazó las enmiendas a la totalidad el 11 de noviembre y la aprobación definitiva se espera a finales de diciembre.",
+        "Una captura que circula como respuesta da 13.674 millones para 2023 y 14.077 para 2024, citando a Datosmacro. No coinciden con las cifras de la Consejería que recoge Redacción Médica, aunque la tendencia es la misma. Esa captura también llama «aprobado» al presupuesto de 2027, que todavía es un proyecto.",
+        "Son presupuestos aprobados en papel y en euros corrientes: no dicen cuánto se gastó al final ni descuentan la inflación.",
+        "Barómetro Sanitario 2025 (Ministerio de Sanidad): quienes no consiguen cita para el mismo día o el siguiente esperan de media 11,16 días al médico de familia en Andalucía, frente a 9,15 días en el conjunto de España. Es la espera más larga de todas las comunidades, y Andalucía es también la que peor valora el sistema sanitario (38,8% de opiniones positivas frente al 51,6% nacional).",
+        "Lista de espera para operarse, a 30 de junio de 2026 (Ministerio de Sanidad): 196.601 pacientes en Andalucía, 22,99 por cada mil habitantes, con una demora media de 176 días, la más larga de España. La media nacional es de 124 días y la comunidad con menos espera, Madrid, está en 49.",
+        "En Andalucía, el 30,7% de quienes esperan una operación lleva más de seis meses, frente al 20,9% en el conjunto de España.",
+        "Primera consulta con el especialista, en la misma fecha: 904.922 solicitudes pendientes en Andalucía y una demora media de 130,1 días, la segunda más larga tras Aragón (165,2). La media nacional es de 97 días.",
+        "La demora quirúrgica andaluza ha ido a más: 173 días en el segundo semestre de 2025, 13 más que en el semestre anterior, y 176 a mitad de 2026.",
+        "Las listas de espera han crecido en toda España en el último año: 897.259 pacientes esperan operación, un 7,7% más que un año antes. El Ministerio relaciona parte de la subida con las huelgas médicas contra el Estatuto Marco, sin cuantificar cuánto.",
+        "El tuit viral que dio origen a la discusión («los recortes económicos de la derecha los sufrimos pacientes y médicos») no menciona Andalucía ni ningún lugar concreto: la referencia a Andalucía la añaden las respuestas."
+      ],
+      "realData": {
+        "value": "17.037,5 millones (2027)",
+        "detail": "Sanidad en el proyecto de presupuesto andaluz de 2027: 1.034 millones más (+6,4%) que en 2026. En 2026 fueron 16.265 millones; en 2024, 14.276, y en 2023, 13.837. No ha habido ningún año de bajada desde 2023.",
+        "source": "https://www.juntadeandalucia.es/organismos/economiahaciendayfondoseuropeos/servicios/actualidad/noticias/detalle/690883.html"
+      },
+      "date": "2026-12-02",
+      "topics": [
+        "sanidad"
+      ],
+      "about": [
+        "PP",
+        "Sumar/izquierda"
+      ],
+      "keywords": [
+        "andalucia",
+        "recortes",
+        "recorte",
+        "sanidad",
+        "sas",
+        "presupuesto sanitario",
+        "medico de cabecera",
+        "medico de familia",
+        "cita",
+        "lista de espera",
+        "un mes",
+        "espera",
+        "atencion primaria",
+        "juanma moreno",
+        "sanidad publica",
+        "privatizar",
+        "lista de espera quirurgica",
+        "operacion",
+        "operarse",
+        "especialista",
+        "demora",
+        "176 dias"
+      ],
+      "sources": [
+        {
+          "name": "Junta de Andalucía: proyecto de presupuesto 2027",
+          "url": "https://www.juntadeandalucia.es/organismos/economiahaciendayfondoseuropeos/servicios/actualidad/noticias/detalle/690883.html"
+        },
+        {
+          "name": "Redacción Médica: presupuesto sanitario 2026",
+          "url": "https://www.redaccionmedica.com/autonomias/andalucia/andalucia-destinara-a-sanidad-16-265-millones-en-2026-y-foco-en-prevencion-6673"
+        },
+        {
+          "name": "Redacción Médica: presupuesto sanitario 2024",
+          "url": "https://www.redaccionmedica.com/autonomias/andalucia/20231105/cada-andaluz-tendra-un-gasto-sanitario-de-euros-mas-desde/214858_0.html"
+        },
+        {
+          "name": "Redacción Médica: presupuesto sanitario 2023",
+          "url": "https://www.redaccionmedica.com/politica/20230223/el-gasto-sanitario-por-habitante-es-de-euros-mas-que-en/195924_0.amp.html"
+        },
+        {
+          "name": "Demócrata: gasto sanitario por habitante en 2027",
+          "url": "https://www.democrata.es/andalucia/el-presupuesto-de-2027-eleva-el-gasto-sanitario-por-habitante-a-1-949-euros-un-3-2-mas-que-en-2026/"
+        },
+        {
+          "name": "Canal Sur: el Parlamento rechaza las enmiendas a la totalidad",
+          "url": "https://www.canalsur.es/noticias/andalucia/parlamento-andaluz-valida-primeros-presupuestos_1_1451851.html"
+        },
+        {
+          "name": "Ministerio de Sanidad: Barómetro Sanitario 2025 por comunidades",
+          "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6873"
+        },
+        {
+          "name": "Gaceta Médica: listas de espera a 30 de junio de 2026",
+          "url": "https://gacetamedica.com/politica/listas-espera-estatuto-marco-sanidad-cuantifica-huelgas-medicas-900-000-pacientes/"
+        },
+        {
+          "name": "Infobae: listas de espera y huelgas médicas",
+          "url": "https://www.infobae.com/espana/2026/12/02/el-gobierno-se-marcha-con-unas-listas-de-espera-que-rozan-los-900000-pacientes-aupadas-por-las-huelgas-medicas/"
+        },
+        {
+          "name": "Andalucía Informa: lista quirúrgica del segundo semestre de 2025",
+          "url": "https://andaluciainforma.es/actualidad/andalucia-roza-los-200-000-pacientes-en-lista-de-espera-para-operarse-en-el-sas/"
+        }
+      ]
     }
   ]
 }
