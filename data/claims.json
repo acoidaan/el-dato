@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -1565,14 +1565,19 @@
     },
     {
       "id": "agresion-bambu-29n",
-      "claim": "Dos simpatizantes de Vox dieron una paliza a un chico homosexual frente a la sede de Vox en Madrid la noche del 29N",
-      "verdict": "abierto",
-      "summary": "Se viralizó en Instagram y en X la misma noche electoral, pero de momento nadie lo ha confirmado: Maldita lo tiene como caso abierto sin verificar, y no hemos encontrado ninguna denuncia, nota policial ni medio que lo recoja con datos propios.",
+      "claim": "Dos simpatizantes de Vox dieron una paliza a un chico homosexual frente a la sede de Vox en Madrid la noche de las elecciones",
+      "verdict": "sin-pruebas",
+      "summary": "Se viralizó en Instagram y en X la misma noche electoral, pero nadie ha aportado pruebas. La Policía Nacional dice a Maldita que no tiene constancia de una agresión así, y el SAMUR, que tenía un dispositivo en la sede de Vox, no atendió a nadie allí. Ningún medio ni fuente oficial lo recoge.",
       "facts": [
-        "Las publicaciones dicen que los agresores le gritaron \"ahora no tenéis quien os defienda\". Las que hemos visto no aportan una denuncia ni datos que permitan comprobarlo.",
+        "Las publicaciones dicen que los agresores le gritaron \"ahora no tenéis quien os defienda\". El contenido original salió de la cuenta de Instagram «Altavoznecesario».",
         "Vox celebró su noche electoral en su sede de la calle Bambú, en Madrid, desde las 20:00.",
+        "Policía Nacional: no tiene constancia de una agresión como la que se describe.",
+        "SAMUR: tenía un dispositivo especial en cada sede de partido durante la noche electoral y en la de Vox no atendió a nadie.",
+        "Policía Municipal y SUMMA no respondieron a Maldita.",
+        "Varios medios cubrían esa noche la sede de Vox en la calle Bambú y ninguno ha informado de la agresión.",
         "Una de las cuentas que lo difundió escribió después que, si era un bulo, no hacía ningún favor.",
-        "Que no esté confirmado no significa que sea falso: si hay denuncia o datos policiales, la ficha se actualizará. Hasta entonces, no lo compartas como un hecho."
+        "La cuenta que lo publicó aseguró en los comentarios que la víctima grabaría un vídeo y que tenía un parte de lesiones, pero a la mañana del 1 de diciembre no había publicado ni lo uno ni lo otro.",
+        "Que no haya pruebas no demuestra que no ocurriera: si aparece una denuncia o un parte, la ficha se actualizará. Hasta entonces, no lo compartas como un hecho."
       ],
       "date": "2026-11-30",
       "topics": [
@@ -1599,8 +1604,8 @@
       ],
       "sources": [
         {
-          "name": "Maldita: caso abierto en la Buloteca",
-          "url": "https://maldita.es/buloteca/claim/un-chico-homosexual-es-agredido-fisicamente-en-madrid-frente-la-sede-de-vox-por-dos-simpatizantes-mientras-le-gritaban-ahora-no-teneis-quien-os-defienda-el-29n"
+          "name": "Maldita: «Cuidado con el contenido» sobre la supuesta agresión",
+          "url": "https://maldita.es/desinfo/20261201/un-chico-homosexual-es-agredido-fisicamente-en-madrid-frente-la-sede-de-vox-por-dos-simpatizantes-mientras-le-gritaban-ahora-no-teneis-quien-os-defienda-el-29n/"
         },
         {
           "name": "Vox: convocatoria de la noche electoral en Bambú",
@@ -2531,6 +2536,8 @@
       "verdict": "sin-pruebas",
       "summary": "Ni el PP ni Sobrado han dicho que él gestionara las redes del partido o trabajara en la campaña. En octubre, Sobrado dijo a El Mundo que no llevaba las redes del PP. Que fuera «clave» en la victoria es una valoración, no un dato.",
       "facts": [
+        "En una entrevista con El Mundo publicada el 1 de diciembre, Sobrado dijo: «No soy el community manager del PP, aunque si lo fuese no lo diría». En octubre ya había dicho a ese diario que no llevaba las redes del PP.",
+        "Ni el PP ni Sobrado han afirmado que él gestionara las redes del partido o colaborara en su campaña del 29N. Sobrado sí ha trabajado en las redes de la alcaldía de Ourense, con Gonzalo Pérez Jácome.",
         "El vídeo que circula de Sobrado votando es de las elecciones gallegas de 2024 y lleva una acreditación de Democracia Ourensana.",
         "El vídeo que publicó el PP el 28 de noviembre con Feijóo y su equipo no incluye a Sobrado.",
         "Maldita preguntó al PP y a Sobrado y no había recibido respuesta el 30 de noviembre."
@@ -2555,7 +2562,7 @@
       "sources": [
         {
           "name": "Maldita",
-          "url": "https://maldita.es/desinfo/20261130/el-mitico-un-saludo-para-pablo-sobrado-ha-llevado-las-redes-del-pp-y-ha-sido-una-de-las-claves-en-la-victoria-de-feijoo/"
+          "url": "https://maldita.es/desinfo/20261201/el-mitico-un-saludo-para-pablo-sobrado-ha-llevado-las-redes-del-pp-y-ha-sido-una-de-las-claves-en-la-victoria-de-feijoo/"
         },
         {
           "name": "El Mundo (18 de octubre)",
@@ -2934,6 +2941,284 @@
         {
           "name": "Diario de Avisos: Quevedo comparte la noticia",
           "url": "https://diariodeavisos.elespanol.com/2026/11/quevedo-noticia-diario-de-avisos-contra-vox/"
+        }
+      ]
+    },
+    {
+      "id": "verificadores-500-resultados",
+      "claim": "El Gobierno revisará los resultados electorales con 500 verificadores que pueden cambiar los datos antes de publicarlos",
+      "verdict": "sin-pruebas",
+      "summary": "Lo publicó The Objective el 29N citando a funcionarios sin nombre, y lo enlazó con un contrato de emergencia. Ese contrato existe, pero es para supervisar técnicamente la plataforma de difusión de resultados, no para revisar datos. Interior niega que haya un contrato para verificar resultados y Maldita no ha encontrado rastro de esos 500 verificadores.",
+      "facts": [
+        "Según la información original, unas 500 personas trabajarían en IFEMA (Madrid) revisando los datos de las mesas y podrían modificarlos sin avisar al representante de la Administración.",
+        "El contrato de emergencia lo aprobó el Consejo de Ministros el 10 de noviembre: 30.250 euros con IVA, adjudicado a Nologin Consulting. Cubre preparar los dispositivos, detectar alertas, dar soporte técnico y registrar la actividad de la plataforma. No menciona verificar datos de las mesas.",
+        "Interior dice que el contrato es de ciberseguridad del proceso y que las actas de papel, escritas a mano y firmadas por la mesa, van directamente a las juntas electorales y su contenido no se toca.",
+        "El aviso «Actas en revisión» que aparece en las tabletas se refiere a comprobar que la foto del acta se ve bien, no a su contenido, según Interior.",
+        "El pliego del contrato de Indra (de 2023, para transmitir y difundir los resultados provisionales) solo permite corregir un dato erróneo tras contrastarlo con el representante de la Administración, y cada corrección queda registrada: quién, qué y cuándo.",
+        "El resultado que vale es el del escrutinio general que hacen las juntas electorales con las actas de papel, a partir del 4 de diciembre.",
+        "Maldita lo clasifica como «contexto». Lo dejamos en «sin pruebas» porque nadie ha aportado prueba de los 500 verificadores ni de que se cambiaran datos."
+      ],
+      "realData": {
+        "value": "30.250 euros",
+        "detail": "Importe del único contrato de emergencia citado: servicios informáticos para supervisar la plataforma de difusión de resultados provisionales, adjudicado a Nologin Consulting. No incluye revisar datos de las mesas.",
+        "source": "https://maldita.es/desinfo/20261201/verificadores-recuento-elecciones29n/"
+      },
+      "date": "2026-12-01",
+      "topics": [
+        "proceso",
+        "resultados"
+      ],
+      "about": [
+        "Sistema electoral",
+        "PSOE"
+      ],
+      "keywords": [
+        "verificadores",
+        "500 verificadores",
+        "ifema",
+        "revisar resultados",
+        "cambiar resultados",
+        "contrato de emergencia",
+        "interior",
+        "indra",
+        "actas en revision",
+        "tabletas",
+        "manipular el recuento",
+        "the objective",
+        "nologin"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: los «500 verificadores» y el contrato de emergencia",
+          "url": "https://maldita.es/desinfo/20261201/verificadores-recuento-elecciones29n/"
+        }
+      ]
+    },
+    {
+      "id": "saludos-nazis-celebracion-29n",
+      "claim": "Vídeo de neonazis y falangistas haciendo el saludo nazi para celebrar la victoria de PP y Vox en las elecciones",
+      "verdict": "falso",
+      "summary": "Las imágenes no tienen nada que ver con las elecciones. Son de dos concentraciones de Falange Española de las JONS en Sevilla y Madrid el 20 de noviembre, aniversario de la muerte de Franco y de José Antonio Primo de Rivera, nueve días antes de votar.",
+      "facts": [
+        "La primera parte del vídeo es de Sevilla: se ve un rótulo de Diario de Sevilla en la calle Rioja, junto al convento del Santo Ángel, donde Falange de Sevilla se concentró el 20 de noviembre.",
+        "Falange Sevilla publicó imágenes coincidentes en Instagram ese mismo día, y Falange en Murcia subió el mismo vídeo a Facebook el 22 de noviembre, una semana antes de las elecciones.",
+        "La segunda parte es la concentración de Falange en Madrid, también del 20 de noviembre, publicada en el Facebook de esa organización."
+      ],
+      "realData": {
+        "value": "20 de noviembre de 2026",
+        "detail": "Fecha real de las dos concentraciones de Falange (Sevilla y Madrid) que aparecen en el vídeo: nueve días antes de las elecciones del 29 de noviembre.",
+        "source": "https://maldita.es/desinfo/20261201/una-marcha-de-extrema-derecha-en-madrid-el-20-de-noviembre-muestra-a-neonazis-y-miembros-de-grupos-falangistas-haciendo-el-saludo-nazi/"
+      },
+      "date": "2026-12-01",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "saludo nazi",
+        "saludo fascista",
+        "brazo en alto",
+        "nazis",
+        "neonazis",
+        "falange",
+        "falangistas",
+        "cara al sol",
+        "celebran",
+        "celebracion",
+        "victoria",
+        "franco",
+        "20n",
+        "fachas"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: los saludos nazis son de concentraciones de Falange del 20N",
+          "url": "https://maldita.es/desinfo/20261201/una-marcha-de-extrema-derecha-en-madrid-el-20-de-noviembre-muestra-a-neonazis-y-miembros-de-grupos-falangistas-haciendo-el-saludo-nazi/"
+        }
+      ]
+    },
+    {
+      "id": "gabilondo-texto-sanchez",
+      "claim": "Iñaki Gabilondo ha escrito un texto sobre las elecciones: «las derechas han conseguido desgastar, acorralar y acabar con Pedro Sánchez»",
+      "verdict": "falso",
+      "summary": "El texto no es de Iñaki Gabilondo. Lo escribió un creador de contenido, Antonio González Rodríguez, que confirmó a Maldita que es suyo y que lo publicó en Instagram y Facebook sin atribuírselo al periodista.",
+      "facts": [
+        "Maldita no ha encontrado ningún rastro de que el texto sea de Gabilondo.",
+        "No es la primera vez: a Gabilondo se le han atribuido otros textos que no escribió, como una cadena de WhatsApp tras el accidente de tren de Urda o una supuesta carta a Miguel Tellado. En 2025 él mismo dijo que no tenía nada que ver con esa carta."
+      ],
+      "date": "2026-12-01",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "PSOE",
+        "PP"
+      ],
+      "keywords": [
+        "gabilondo",
+        "iñaki gabilondo",
+        "inaki gabilondo",
+        "texto",
+        "carta",
+        "escrito",
+        "derechas",
+        "acorralar",
+        "acabar con sanchez",
+        "desgastar",
+        "medios",
+        "periodista"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: el texto no es de Gabilondo",
+          "url": "https://maldita.es/desinfo/20261201/un-texto-de-inaki-gabilondo-sobre-las-elecciones-del-29n-creo-que-las-derechas-politicas-mediaticas-y-economicas-han-conseguido-lo-que-llevaban-anos-persiguiendo-desgastar-acorralar-y-acabar-con-pedro-sanchez/"
+        }
+      ]
+    },
+    {
+      "id": "feijoo-millon-viviendas",
+      "claim": "Recién ganadas las elecciones, Feijóo ya niega haber prometido construir un millón de viviendas",
+      "verdict": "contexto",
+      "summary": "El vídeo es real pero no es de después del 29N: laSexta lo emitió el 16 de noviembre, 13 días antes de votar, a partir de una entrevista en Politico. Además, Politico corrigió la cita: Feijóo negó haber prometido un millón de viviendas públicas, no un millón de viviendas. El programa del PP sí incluye construir un millón de viviendas.",
+      "facts": [
+        "La primera versión de Politico recogía: «Yo no he dicho que vaya a hacer un millón de viviendas, he dicho que España necesita un millón de viviendas».",
+        "Politico rectificó después la frase, que quedó como «Yo no he dicho que vaya a hacer un millón de viviendas públicas», y lo indica en una nota en el propio artículo.",
+        "El punto 144 del programa electoral del PP para el 29N incluye la construcción de un millón de viviendas.",
+        "Maldita ha contado 16 ocasiones en las que Feijóo prometió ese millón de viviendas."
+      ],
+      "realData": {
+        "value": "1 millón de viviendas",
+        "detail": "Compromiso del punto 144 del programa del PP. Lo que Feijóo negó en Politico, según la cita corregida, es que fueran un millón de viviendas públicas.",
+        "source": "https://maldita.es/desinfo/20261201/alberto-nunez-feijoo-nego-en-declaraciones-a-politico-que-haya-prometido-construir-un-millon-de-viviendas-cuando-en-el-programa-electoral-del-pp-incluye-esta-medida/"
+      },
+      "date": "2026-12-01",
+      "topics": [
+        "vivienda"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "millon de viviendas",
+        "un millon",
+        "viviendas",
+        "pisos",
+        "casas",
+        "feijoo",
+        "promesa",
+        "niega",
+        "politico",
+        "vivienda publica",
+        "viviendas publicas",
+        "programa del pp",
+        "mintio"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: el vídeo de Feijóo y el millón de viviendas",
+          "url": "https://maldita.es/desinfo/20261201/alberto-nunez-feijoo-nego-en-declaraciones-a-politico-que-haya-prometido-construir-un-millon-de-viviendas-cuando-en-el-programa-electoral-del-pp-incluye-esta-medida/"
+        }
+      ]
+    },
+    {
+      "id": "andalucia-recortes-sanidad",
+      "claim": "En Andalucía la derecha ha recortado el presupuesto de la sanidad pública, y por eso tardan un mes en darte cita con el médico",
+      "verdict": "enganoso",
+      "summary": "El presupuesto sanitario andaluz no ha bajado: ha subido cada año desde 2023 y el proyecto para 2027 llega a 17.037,5 millones. Lo que sí está documentado es que las esperas en Andalucía están entre las más largas de España: la mayor demora para operarse (176 días), la segunda para ver al especialista y la más larga para el médico de familia. Pero más presupuesto no garantiza menos espera, y no hay datos que atribuyan esa demora a un recorte.",
+      "facts": [
+        "Presupuesto de la Consejería de Salud, según las cifras que da Redacción Médica: 13.837 millones en 2023, 14.276 en 2024 y 16.265 en 2026 (1.016 millones más que en 2025).",
+        "El proyecto de presupuesto para 2027 dedica 17.037,5 millones a sanidad, 1.034 millones más (+6,4%) que en 2026. El gasto por habitante pasa de 1.887 a 1.949 euros.",
+        "El presupuesto de 2027 aún no está aprobado: el Consejo de Gobierno aprobó el proyecto el 30 de octubre, el Parlamento rechazó las enmiendas a la totalidad el 11 de noviembre y la aprobación definitiva se espera a finales de diciembre.",
+        "Una captura que circula como respuesta da 13.674 millones para 2023 y 14.077 para 2024, citando a Datosmacro. No coinciden con las cifras de la Consejería que recoge Redacción Médica, aunque la tendencia es la misma. Esa captura también llama «aprobado» al presupuesto de 2027, que todavía es un proyecto.",
+        "Son presupuestos aprobados en papel y en euros corrientes: no dicen cuánto se gastó al final ni descuentan la inflación.",
+        "Barómetro Sanitario 2025 (Ministerio de Sanidad): quienes no consiguen cita para el mismo día o el siguiente esperan de media 11,16 días al médico de familia en Andalucía, frente a 9,15 días en el conjunto de España. Es la espera más larga de todas las comunidades, y Andalucía es también la que peor valora el sistema sanitario (38,8% de opiniones positivas frente al 51,6% nacional).",
+        "Lista de espera para operarse, a 30 de junio de 2026 (Ministerio de Sanidad): 196.601 pacientes en Andalucía, 22,99 por cada mil habitantes, con una demora media de 176 días, la más larga de España. La media nacional es de 124 días y la comunidad con menos espera, Madrid, está en 49.",
+        "En Andalucía, el 30,7% de quienes esperan una operación lleva más de seis meses, frente al 20,9% en el conjunto de España.",
+        "Primera consulta con el especialista, en la misma fecha: 904.922 solicitudes pendientes en Andalucía y una demora media de 130,1 días, la segunda más larga tras Aragón (165,2). La media nacional es de 97 días.",
+        "La demora quirúrgica andaluza ha ido a más: 173 días en el segundo semestre de 2025, 13 más que en el semestre anterior, y 176 a mitad de 2026.",
+        "Las listas de espera han crecido en toda España en el último año: 897.259 pacientes esperan operación, un 7,7% más que un año antes. El Ministerio relaciona parte de la subida con las huelgas médicas contra el Estatuto Marco, sin cuantificar cuánto.",
+        "El tuit viral que dio origen a la discusión («los recortes económicos de la derecha los sufrimos pacientes y médicos») no menciona Andalucía ni ningún lugar concreto: la referencia a Andalucía la añaden las respuestas."
+      ],
+      "realData": {
+        "value": "17.037,5 millones (2027)",
+        "detail": "Sanidad en el proyecto de presupuesto andaluz de 2027: 1.034 millones más (+6,4%) que en 2026. En 2026 fueron 16.265 millones; en 2024, 14.276, y en 2023, 13.837. No ha habido ningún año de bajada desde 2023.",
+        "source": "https://www.juntadeandalucia.es/organismos/economiahaciendayfondoseuropeos/servicios/actualidad/noticias/detalle/690883.html"
+      },
+      "date": "2026-12-02",
+      "topics": [
+        "sanidad"
+      ],
+      "about": [
+        "PP",
+        "Sumar/izquierda"
+      ],
+      "keywords": [
+        "andalucia",
+        "recortes",
+        "recorte",
+        "sanidad",
+        "sas",
+        "presupuesto sanitario",
+        "medico de cabecera",
+        "medico de familia",
+        "cita",
+        "lista de espera",
+        "un mes",
+        "espera",
+        "atencion primaria",
+        "juanma moreno",
+        "sanidad publica",
+        "privatizar",
+        "lista de espera quirurgica",
+        "operacion",
+        "operarse",
+        "especialista",
+        "demora",
+        "176 dias"
+      ],
+      "sources": [
+        {
+          "name": "Junta de Andalucía: proyecto de presupuesto 2027",
+          "url": "https://www.juntadeandalucia.es/organismos/economiahaciendayfondoseuropeos/servicios/actualidad/noticias/detalle/690883.html"
+        },
+        {
+          "name": "Redacción Médica: presupuesto sanitario 2026",
+          "url": "https://www.redaccionmedica.com/autonomias/andalucia/andalucia-destinara-a-sanidad-16-265-millones-en-2026-y-foco-en-prevencion-6673"
+        },
+        {
+          "name": "Redacción Médica: presupuesto sanitario 2024",
+          "url": "https://www.redaccionmedica.com/autonomias/andalucia/20231105/cada-andaluz-tendra-un-gasto-sanitario-de-euros-mas-desde/214858_0.html"
+        },
+        {
+          "name": "Redacción Médica: presupuesto sanitario 2023",
+          "url": "https://www.redaccionmedica.com/politica/20230223/el-gasto-sanitario-por-habitante-es-de-euros-mas-que-en/195924_0.amp.html"
+        },
+        {
+          "name": "Demócrata: gasto sanitario por habitante en 2027",
+          "url": "https://www.democrata.es/andalucia/el-presupuesto-de-2027-eleva-el-gasto-sanitario-por-habitante-a-1-949-euros-un-3-2-mas-que-en-2026/"
+        },
+        {
+          "name": "Canal Sur: el Parlamento rechaza las enmiendas a la totalidad",
+          "url": "https://www.canalsur.es/noticias/andalucia/parlamento-andaluz-valida-primeros-presupuestos_1_1451851.html"
+        },
+        {
+          "name": "Ministerio de Sanidad: Barómetro Sanitario 2025 por comunidades",
+          "url": "https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6873"
+        },
+        {
+          "name": "Gaceta Médica: listas de espera a 30 de junio de 2026",
+          "url": "https://gacetamedica.com/politica/listas-espera-estatuto-marco-sanidad-cuantifica-huelgas-medicas-900-000-pacientes/"
+        },
+        {
+          "name": "Infobae: listas de espera y huelgas médicas",
+          "url": "https://www.infobae.com/espana/2026/12/02/el-gobierno-se-marcha-con-unas-listas-de-espera-que-rozan-los-900000-pacientes-aupadas-por-las-huelgas-medicas/"
+        },
+        {
+          "name": "Andalucía Informa: lista quirúrgica del segundo semestre de 2025",
+          "url": "https://andaluciainforma.es/actualidad/andalucia-roza-los-200-000-pacientes-en-lista-de-espera-para-operarse-en-el-sas/"
         }
       ]
     }

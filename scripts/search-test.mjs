@@ -13,6 +13,12 @@ const index = new Index(read('data/claims.json').claims, read('data/synonyms.jso
 
 // [frase, id esperado, posición máxima aceptable]
 const CASES = [
+  ['el gobierno ha puesto 500 verificadores para cambiar los resultados', 'verificadores-500-resultados', 1],
+  ['los fachas haciendo el saludo nazi celebrando que gano el pp', 'saludos-nazis-celebracion-29n', 1],
+  ['la carta de gabilondo sobre que han acabado con sanchez', 'gabilondo-texto-sanchez', 1],
+  ['feijoo ya dice que no va a hacer el millon de pisos', 'feijoo-millon-viviendas', 1],
+  ['los recortes en sanidad en andalucia por eso no hay cita con el medico', 'andalucia-recortes-sanidad', 1],
+  ['en andalucia tardan medio año en operarte', 'andalucia-recortes-sanidad', 2],
   ['rufian voto mal con los sobres cambiados', 'rufian-sobres-cambiados', 1],
   ['la web del ine no funciona', 'web-ine-caida', 1],
   ['el chaval de un saludo para pablo sobrado lleva las redes del pp', 'sobrado-redes-pp', 1],
