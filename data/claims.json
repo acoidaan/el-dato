@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -1394,7 +1394,8 @@
       "facts": [
         "El PSOE quedó segundo con 116 escaños y el 28,87%.",
         "El PP saca cinco escaños menos que en 2023; Vox, 19 más.",
-        "Participación: 70,40%.",
+        "Participación: 79,52% (28.593.848 votantes de los 35.957.796 inscritos residentes en España), 9,1 puntos más que en 2023 si se compara sin el voto exterior. Es un dato provisional sin el voto de los residentes en el extranjero (CERA), que se suma en el escrutinio general.",
+        "Los 132 escaños del PP no incluyen los 2 de UPN-PP, la coalición con la que se presenta en Navarra.",
         "Son datos provisionales. El escrutinio general empieza el 4 de diciembre en las juntas provinciales, que tienen hasta el 7 para terminarlo, e incluye el voto de los residentes en el extranjero (CERA), que puede mover algún escaño ajustado."
       ],
       "date": "2026-11-30",
@@ -1412,7 +1413,12 @@
         "quien ha ganado",
         "gana el pp",
         "176",
-        "184"
+        "184",
+        "participacion",
+        "cuanta gente",
+        "fue a votar",
+        "votantes",
+        "79%"
       ],
       "sources": [
         {
@@ -1426,6 +1432,14 @@
         {
           "name": "elDiario.es: plazos del escrutinio y la investidura",
           "url": "https://www.eldiario.es/politica/plazos-hay-investidura-feijoo-negociaciones-son-fechas-clave_1_13704539.html"
+        },
+        {
+          "name": "DatosClaros: votos, escaños y participación",
+          "url": "https://www.datosclaros.es/resultados-29n-congreso-escanos-participacion/"
+        },
+        {
+          "name": "Mapa Electoral: participación final del 29N",
+          "url": "https://mapaelectoral.es/actualidad/participacion-final-elecciones-generales-29n/"
         }
       ],
       "realData": {
@@ -2724,23 +2738,25 @@
       "id": "melilla-marruecos-frontera",
       "claim": "Marruecos facilitó el cruce de votantes a Melilla, donde el PSOE logró un histórico 50%",
       "verdict": "contexto",
-      "summary": "El PSOE sacó el 50,01% en Melilla y recuperó el escaño por primera vez desde 1993. Que Marruecos facilitara el paso lo dice el presidente de Melilla, Juan José Imbroda (PP), autor de la frase «entraron, votaron y se fueron», y lo recogen medios citando fuentes sin nombre: más policía marroquí ordenando el tráfico y casi sin colas en la frontera. No hay datos oficiales de cruces ni ninguna denuncia, y cruzar la frontera para votar es legal para quien está inscrito en el censo de Melilla.",
+      "summary": "El PSOE sacó el 50,01% en Melilla y recuperó el escaño por primera vez desde 1993. Que Marruecos facilitara el paso lo dice el presidente de Melilla, Juan José Imbroda (PP), autor de la frase «entraron, votaron y se fueron», y lo recogen medios citando fuentes sin nombre: más policía marroquí ordenando el tráfico y casi sin colas en la frontera. No hay datos oficiales de cruces ni ninguna denuncia, Interior niega que la policía tenga abierta una investigación, y cruzar la frontera para votar es legal para quien está inscrito en el censo de Melilla.",
       "facts": [
-        "Resultado del 29N en Melilla: PSOE 19.990 votos (50,01%), PP 15.308 (38,29%) y Vox 3.681 (9,20%). En 2023, el PSOE se quedó en torno al 25%.",
+        "Resultado del 29N en Melilla: PSOE 19.990 votos (50,01%), PP 15.308 (38,29%) y Vox 3.681 (9,20%). En 2023 el PSOE sacó 6.943 votos (alrededor del 25%) y el PP 13.446 (49,16%).",
         "Coalición por Melilla, que en 2023 se presentó por separado, no se presentó esta vez y pidió el voto para el PSOE.",
-        "La participación subió al 70,61%.",
+        "La participación subió al 70,61%, 25,38 puntos más que en 2023 (45,23%). En el conjunto de España subió 12,93 puntos.",
         "«Entraron, votaron y se fueron» es una frase de Imbroda en una entrevista con El Español. Imbroda también dice que el 20% de los votos entró en las urnas entre las 18:00 y las 20:00, pero no aporta datos que lo respalden.",
         "Los medios no coinciden en el día: EFE y El Faro de Melilla hablan de la frontera sin colas el sábado 28; El Español, de la tarde del domingo 29. Todos citan fuentes sin nombre y ninguno da un recuento oficial de cuántas personas cruzaron.",
         "El Español afirma, con fuentes anónimas, que parte de esos votantes cobran pensiones marroquíes y el ingreso mínimo vital. No aporta documentos y no lo hemos podido comprobar.",
         "Votar en persona en Melilla exige estar en el censo de residentes de la ciudad, cerrado el 1 de agosto. Quienes están inscritos como residentes en el extranjero (CERA) tienen que votar por correo.",
-        "Según El Folio y The Objective, la policía y los servicios de inteligencia investigan, pero no hay ninguna conclusión oficial ni consta denuncia, querella o queja ante la Junta Electoral sobre Marruecos.",
+        "Colpisa, El Folio y The Objective publicaron, con fuentes sin nombre, que el CNI y la policía investigan una posible injerencia de Marruecos (no un fraude en el recuento). El Ministerio del Interior dijo a Maldita que es falso que la Policía Nacional o la Guardia Civil tengan abierta una investigación; la Guardia Civil dice no tener información y la Delegación del Gobierno en Melilla también lo niega. No consta denuncia, querella ni queja ante la Junta Electoral sobre Marruecos.",
+        "Las cinco encuestas preelectorales que revisó Maldita (GAD3, CIS, Sigma Dos, SocioMétrica y SW Demoscopia) daban el escaño de Melilla al PP.",
+        "Melilla tiene antecedentes de irregularidades probadas en otras elecciones: la repetición de las generales de 1989, la condena por compra de votos por correo en las autonómicas de 2007 (a favor del PP) y la de 2008 (a dirigentes de CpM y del PSOE). Eso no prueba que haya pasado algo parecido en 2026.",
         "El caso judicial de compra de votos en Melilla que cita El Español es otro: afecta a Coalición por Melilla y a las elecciones de 2023, y sigue en instrucción.",
-        "No hemos encontrado un dato que confirme que el 50% sea el mejor resultado histórico del PSOE en Melilla. Lo que sí está documentado es que recupera el escaño después de 33 años."
+        "La última vez que el PSOE ganó en Melilla, en 1993, sacó el 48,79%, así que el 50,01% supera ese resultado. No hemos encontrado una serie completa que confirme que sea el mejor de su historia allí; lo documentado es que recupera el escaño después de 33 años."
       ],
       "realData": {
         "value": "50,01%",
-        "detail": "19.990 votos del PSOE en Melilla el 29N, con una participación del 70,61%. Escaño para el PSOE por primera vez desde 1993.",
-        "source": "https://theobjective.com/espana/2026-12-01/marruecos-frontera-melilla-votacion-29-n/"
+        "detail": "19.990 votos del PSOE en Melilla el 29N (6.943 en 2023), con una participación del 70,61%. Escaño para el PSOE por primera vez desde 1993.",
+        "source": "https://maldita.es/desinfo/20261202/voto-melilla-29n-preguntas-respuestas/"
       },
       "date": "2026-12-01",
       "topics": [
@@ -2767,6 +2783,10 @@
         "paguita"
       ],
       "sources": [
+        {
+          "name": "Maldita: el voto de Melilla, preguntas y respuestas",
+          "url": "https://maldita.es/desinfo/20261202/voto-melilla-29n-preguntas-respuestas/"
+        },
         {
           "name": "El Español (el reportaje original)",
           "url": "https://www.elespanol.com/reportajes/20261201/marruecos-facilito-cruce-votantes-melilla-sanchez-logro-historico-entraron-votaron/1003744478610_0.html"
@@ -3219,6 +3239,146 @@
         {
           "name": "Andalucía Informa: lista quirúrgica del segundo semestre de 2025",
           "url": "https://andaluciainforma.es/actualidad/andalucia-roza-los-200-000-pacientes-en-lista-de-espera-para-operarse-en-el-sas/"
+        }
+      ]
+    },
+    {
+      "id": "ceuta-deportacion-29n",
+      "claim": "Vídeo: tras ganar las elecciones, Feijóo ordena deportar a más de 300 inmigrantes de Ceuta a Marruecos en menos de 5 horas",
+      "verdict": "falso",
+      "summary": "El vídeo es del 18 de septiembre de 2026 y muestra el traslado dentro del puerto de Ceuta de migrantes que habían entrado en la ciudad a finales de julio. No tiene que ver con las elecciones. Además, Feijóo no es presidente: no ha habido investidura y el Gobierno de Sánchez sigue en funciones.",
+      "facts": [
+        "Lo que circula en X e Instagram habla de «deportaciones masivas», de más de 300 personas devueltas a Marruecos en menos de 5 horas y de unos 400 agentes en el centro de Los Rosales.",
+        "Maldita encontró el mismo momento grabado por la Cadena SER y por RTVE el 18 de septiembre: migrantes llevados desde las playas del Trampolín y Benítez a campamentos montados en el puerto, con unas 1.700 plazas. Habían entrado en Ceuta el 30 y 31 de julio.",
+        "Sí hubo una operación policial en el campamento de Los Rosales el 1 de diciembre, pero no es lo que sale en el vídeo. Según la Policía Nacional, llevó a esas personas al Centro de Atención Temporal de Extranjeros para revisar sus solicitudes de asilo; a quienes la tenían denegada se les aplicó la ley y el resto volvió al centro."
+      ],
+      "realData": {
+        "value": "18 de septiembre de 2026",
+        "detail": "Fecha real del vídeo: un traslado de migrantes dentro del puerto de Ceuta, no una deportación tras el 29N. A 2 de diciembre Feijóo no es presidente: el Gobierno de Sánchez sigue en funciones hasta la investidura.",
+        "source": "https://maldita.es/desinfo/20261202/este-video-muestra-a-migrantes-siendo-desalojados-de-los-centros-temporales-de-acogida-tras-las-elecciones-generales-del-29n/"
+      },
+      "date": "2026-12-02",
+      "topics": [
+        "migracion",
+        "resultados"
+      ],
+      "about": [
+        "PP",
+        "Migrantes"
+      ],
+      "keywords": [
+        "ceuta",
+        "deportacion",
+        "deportaciones",
+        "deportar",
+        "expulsion",
+        "expulsar",
+        "migrantes",
+        "inmigrantes",
+        "marruecos",
+        "feijoo",
+        "primera orden",
+        "300",
+        "los rosales",
+        "devoluciones",
+        "echar a los inmigrantes"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: el vídeo es de septiembre",
+          "url": "https://maldita.es/desinfo/20261202/este-video-muestra-a-migrantes-siendo-desalojados-de-los-centros-temporales-de-acogida-tras-las-elecciones-generales-del-29n/"
+        }
+      ]
+    },
+    {
+      "id": "manos-limpias-begona-noticias-falsas",
+      "claim": "Un día después de que Sánchez pierda las elecciones, Manos Limpias admite que su denuncia contra Begoña Gómez puede basarse en noticias falsas",
+      "verdict": "enganoso",
+      "summary": "El titular que circula es de la Cadena SER del 25 de abril de 2024, no de después del 29N. Y lo que dijo entonces Manos Limpias no fue que su denuncia se basara en noticias falsas: explicó que se apoyaba en informaciones de prensa y que le correspondía al juez comprobar si eran ciertas.",
+      "facts": [
+        "Circula desde al menos el 1 de diciembre de 2026 con una foto de Begoña Gómez y Pedro Sánchez juntos.",
+        "El origen es un comunicado del secretario de Manos Limpias, Miguel Bernad, del 24 de abril de 2024. RTVE, El País y El Mundo también lo publicaron en abril de 2024.",
+        "La versión archivada de la noticia de la SER lleva una foto solo de Begoña Gómez. La imagen con Sánchez es de febrero de 2024 y la SER la usó en otra noticia."
+      ],
+      "realData": {
+        "value": "25 de abril de 2024",
+        "detail": "Fecha del titular de la Cadena SER que se comparte ahora como si fuera de después del 29N.",
+        "source": "https://maldita.es/desinfo/20261202/manos-limpias-admite-la-posibilidad-de-que-su-denuncia-contra-begona-gomez-se-base-en-noticias-falsas-un-dia-despues-de-que-sanchez-pierda-las-elecciones/"
+      },
+      "date": "2026-12-02",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "manos limpias",
+        "begona gomez",
+        "begoña",
+        "denuncia",
+        "querella",
+        "noticias falsas",
+        "bulos",
+        "admite",
+        "mujer de sanchez",
+        "esposa de sanchez",
+        "bernad"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: el titular es de 2024",
+          "url": "https://maldita.es/desinfo/20261202/manos-limpias-admite-la-posibilidad-de-que-su-denuncia-contra-begona-gomez-se-base-en-noticias-falsas-un-dia-despues-de-que-sanchez-pierda-las-elecciones/"
+        }
+      ]
+    },
+    {
+      "id": "cis-peor-estimacion",
+      "claim": "El CIS ha hecho la encuesta preelectoral que más se ha equivocado",
+      "verdict": "cierto",
+      "summary": "Con los datos desde el año 2000, es el barómetro preelectoral del CIS que más ha sobreestimado al PSOE y el que más ha infraestimado al PP: se pasó en 5,5 puntos con el PSOE y se quedó 7,8 puntos corto con el PP.",
+      "facts": [
+        "Resultado provisional del 29N: PP 32,53% y PSOE 28,87%.",
+        "La segunda mayor sobreestimación del PSOE desde 2000 fue la del barómetro del 10N de 2019 (+4,2 puntos). La segunda mayor infraestimación del PP, la de junio de 2016 (−3,8 puntos).",
+        "Según el análisis de El País que cita Maldita, el CIS fue el estudio de la campaña que más sobreestimó al bloque de izquierdas; las encuestas privadas acertaron más en el equilibrio entre bloques.",
+        "La comparación se hace con el escrutinio provisional. El resultado definitivo puede mover alguna décima tras el escrutinio general."
+      ],
+      "realData": {
+        "value": "PSOE +5,5 puntos; PP −7,8 puntos",
+        "detail": "Desviación del último barómetro preelectoral del CIS respecto al resultado provisional del 29N. Son las mayores para ambos partidos desde el año 2000.",
+        "source": "https://maldita.es/control-del-poder/20261201/resultados-elecciones-29n-desviacion-cis-resultados-elecciones-generales-espana/"
+      },
+      "date": "2026-12-01",
+      "topics": [
+        "encuestas",
+        "resultados"
+      ],
+      "about": [
+        "PSOE",
+        "PP"
+      ],
+      "keywords": [
+        "cis",
+        "tezanos",
+        "encuesta",
+        "encuestas",
+        "barometro",
+        "sondeo",
+        "se equivoco",
+        "fallo",
+        "acerto",
+        "peor cis",
+        "estimacion",
+        "cocina"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: la desviación del CIS",
+          "url": "https://maldita.es/control-del-poder/20261201/resultados-elecciones-29n-desviacion-cis-resultados-elecciones-generales-espana/"
+        },
+        {
+          "name": "DatosClaros: resultados provisionales",
+          "url": "https://www.datosclaros.es/resultados-29n-congreso-escanos-participacion/"
         }
       ]
     }
