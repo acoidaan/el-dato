@@ -56,6 +56,10 @@ const CASES = [
   ['me han dicho que la inflación en españa es la más alta de europa', 'inflacion-mas-alta-europa', 2],
   ['van a privatizar la sanidad y lo publico', 'pp-vox-privatizar-publico', 2],
   ['pp y vox censuraron una pelicula de ninos por personajes lgtbi de toy story', 'lightyear-bezana', 2],
+  ['feijoo ya esta deportando inmigrantes en ceuta', 'ceuta-deportacion-29n', 1],
+  ['manos limpias reconoce que lo de begoña eran bulos', 'manos-limpias-begona-noticias-falsas', 1],
+  ['el cis de tezanos fallo un monton', 'cis-peor-estimacion', 1],
+  ['cuanta gente fue a votar', 'mayoria-pp-vox', 3],
 ];
 
 let failed = 0;
