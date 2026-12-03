@@ -60,6 +60,7 @@ const CASES = [
   ['manos limpias reconoce que lo de begoña eran bulos', 'manos-limpias-begona-noticias-falsas', 1],
   ['el cis de tezanos fallo un monton', 'cis-peor-estimacion', 1],
   ['cuanta gente fue a votar', 'mayoria-pp-vox', 3],
+  ['oscar puente sigue okupando el piso del ministerio', 'puente-atico-oficial-239', 1],
 ];
 
 let failed = 0;

@@ -3381,6 +3381,77 @@
           "url": "https://www.datosclaros.es/resultados-29n-congreso-escanos-participacion/"
         }
       ]
+    },
+    {
+      "id": "puente-atico-oficial-239",
+      "claim": "Puente tuiteaba contra Ayuso por el ático y él okupa un aticazo de 239 m2 pagado con dinero público",
+      "verdict": "contexto",
+      "summary": "Lo documentado: Óscar Puente seguía a 1 de diciembre en la vivienda oficial del ministro de Transportes, un piso del Estado de 239 m² reformado con dinero público, casi un mes después de dimitir. Pero solo lo cuenta OKDiario, sin respuesta de Puente ni del Gobierno, y ninguna ley fija un plazo para que un exministro deje la vivienda: lo de «okupa» es una interpretación del medio. Además, no es el mismo caso que el de Ayuso: allí la Comunidad de Madrid compró un inmueble por 6,3 millones; aquí es una vivienda del Estado asignada al ministro.",
+      "facts": [
+        "Puente anunció su dimisión el 3 de noviembre de 2026, tras el accidente ferroviario de Urda (al menos 69 muertos) y el de Adamuz en enero (46). También renunció a ir en las listas del 29N. Carlos Cuerpo asumió la cartera el 4 de noviembre.",
+        "La vivienda está en la quinta planta de un edificio del Patrimonio del Estado en la calle de los Madrazo, en Madrid. El ático, de 575 m², se dividió en dos viviendas de 270 y 239 m²; la otra la usa la ministra de Igualdad, Ana Redondo.",
+        "La Dirección General del Patrimonio del Estado (Hacienda) adjudicó la reforma por 1.067.082,59 euros con impuestos. Las obras empezaron hacia junio de 2024 y duraron unos doce meses.",
+        "Que Puente seguía viviendo allí lo publicó OKDiario el 1 de diciembre, con imágenes de su mujer entrando en el portal. Otros medios, como Telemadrid, lo repiten citando a OKDiario. Ninguno recoge una respuesta de Puente, de Transportes ni de Hacienda, ni dice si ya tiene fecha para irse.",
+        "No hay una norma que dé un plazo a los exministros para dejar la vivienda oficial. La Ley de Patrimonio (Ley 33/2003) considera estas viviendas bienes de dominio público y prohíbe ocuparlas sin un título que lo autorice. Que Puente perdiera el derecho el 4 de noviembre es la lectura que hace OKDiario de esas normas; en la práctica, según el mismo medio, se da un margen de unos días para la mudanza.",
+        "Las críticas de Puente a Ayuso son reales. Entre julio y octubre de 2026 publicó varios mensajes sobre el ático, y en agosto dijo que no sabía a qué esperaba Ayuso para dimitir.",
+        "El caso de Ayuso: la Comunidad de Madrid compró, a través de la empresa pública Planifica Madrid, un ático de unos 485 m² en Chamberí por 6,3 millones de euros. El Gobierno regional lo presentó como oficinas temporales mientras se hacían obras en la Real Casa de Correos, y después lo vendió. Puente lo describió como una vivienda oficial comprada «a escondidas»."
+      ],
+      "realData": {
+        "value": "239 m²",
+        "detail": "Es una de las dos viviendas oficiales en que se dividió un ático del Estado de 575 m² en la calle de los Madrazo. Su reforma, junto con la de la otra vivienda, se adjudicó por 1.067.082,59 euros públicos. No es una compra: el edificio ya era del Estado.",
+        "source": "https://www.diariodevalladolid.es/valladolid/251121/277154/la-reforma-de-dos-aticos-en-madrid-para-puente-y-ana-redondo-se-lleva-un-millon-de-las-arcas-publicas.html"
+      },
+      "date": "2026-12-02",
+      "topics": [
+        "vivienda"
+      ],
+      "about": [
+        "PSOE",
+        "PP"
+      ],
+      "keywords": [
+        "oscar puente",
+        "puente",
+        "atico",
+        "aticazo",
+        "okupa",
+        "vivienda oficial",
+        "piso oficial",
+        "239",
+        "madrazo",
+        "ayuso",
+        "exministro",
+        "dimision",
+        "dinero publico",
+        "no se va",
+        "sigue viviendo"
+      ],
+      "sources": [
+        {
+          "name": "OKDiario (la publicación original)",
+          "url": "https://okdiario.com/espana/puente-tuiteaba-contra-ayuso-atico-okupa-aticazo-239-m2-pagado-dinero-publico-21322024"
+        },
+        {
+          "name": "OKDiario: la ley y la vivienda oficial",
+          "url": "https://okdiario.com/investigacion/ley-senala-que-oscar-puente-perdio-derecho-disfrutar-vivienda-oficial-del-ministro-transportes-4-noviembre-21313025"
+        },
+        {
+          "name": "Diario de Valladolid: la reforma de los dos áticos",
+          "url": "https://www.diariodevalladolid.es/valladolid/251121/277154/la-reforma-de-dos-aticos-en-madrid-para-puente-y-ana-redondo-se-lleva-un-millon-de-las-arcas-publicas.html"
+        },
+        {
+          "name": "Telemadrid",
+          "url": "https://www.telemadrid.es/noticias/nacional/oscar-puente-reside-vivienda-ministro-transportes_1_2851691.html"
+        },
+        {
+          "name": "EFE (vía Infobae): dimisión de Puente",
+          "url": "https://www.infobae.com/espana/agencias/2026/11/03/puente-anuncia-su-dimision-como-ministro-de-transportes-y-renuncia-a-estar-en-lista-el-29n/"
+        },
+        {
+          "name": "The Objective: Puente sobre el ático de Ayuso",
+          "url": "https://theobjective.com/espana/politica/2026-08-18/puente-ayuso-atico-escondidas-dinero-publico/"
+        }
+      ]
     }
   ]
 }
