@@ -63,6 +63,8 @@ const CASES = [
   ['se han ido 150 marroquies de ceuta despues de las elecciones', 'ceuta-150-marroquies', 2],
   ['a sanchez le han dado un cargo en la onu', 'sanchez-onu-ods', 1],
   ['el del pp que dijo lo de las cunetas', 'cunetas-exconcejal-pp-fuerteventura', 1],
+  ['en melilla pagaban 75 euros por votar al psoe', 'melilla-compra-votos-75-euros', 1],
+  ['si hubieran votado los nietos ganaba sanchez', 'nietos-163000-ganado-psoe', 1],
 ];
 
 let failed = 0;

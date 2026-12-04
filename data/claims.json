@@ -2751,7 +2751,8 @@
         "Las cinco encuestas preelectorales que revisó Maldita (GAD3, CIS, Sigma Dos, SocioMétrica y SW Demoscopia) daban el escaño de Melilla al PP.",
         "Melilla tiene antecedentes de irregularidades probadas en otras elecciones: la repetición de las generales de 1989, la condena por compra de votos por correo en las autonómicas de 2007 (a favor del PP) y la de 2008 (a dirigentes de CpM y del PSOE). Eso no prueba que haya pasado algo parecido en 2026.",
         "El caso judicial de compra de votos en Melilla que cita El Español es otro: afecta a Coalición por Melilla y a las elecciones de 2023, y sigue en instrucción.",
-        "La última vez que el PSOE ganó en Melilla, en 1993, sacó el 48,79%, así que el 50,01% supera ese resultado. No hemos encontrado una serie completa que confirme que sea el mejor de su historia allí; lo documentado es que recupera el escaño después de 33 años."
+        "La última vez que el PSOE ganó en Melilla, en 1993, sacó el 48,79%, así que el 50,01% supera ese resultado. No hemos encontrado una serie completa que confirme que sea el mejor de su historia allí; lo documentado es que recupera el escaño después de 33 años.",
+        "El 3 y el 4 de diciembre, El Español publicó con fuentes anónimas que se pagaron votos a 75 euros y se repartieron papeletas; lo verificamos en una ficha aparte. El PP anuncia un escrito a la Junta Electoral y el Gobierno de Melilla quiere pedir que se repitan las elecciones."
       ],
       "realData": {
         "value": "50,01%",
@@ -3539,6 +3540,155 @@
         {
           "name": "RTVC: el PP abre expediente de expulsión",
           "url": "https://rtvc.es/el-pp-abre-un-expediente-de-expulsion-al-exconcejal-de-antigua-por-aludir-a-las-cunetas-ante-un-cartel-del-25n/"
+        }
+      ]
+    },
+    {
+      "id": "melilla-compra-votos-75-euros",
+      "claim": "En Melilla hubo reparto de papeletas en las puertas de los colegios, votos pagados a 75 euros y vehículos nodriza para llevar votantes desde la frontera, con investigados de Coalición por Melilla trabajando para el PSOE",
+      "verdict": "sin-pruebas",
+      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. No consta ninguna denuncia por el 29N e Interior niega que la Policía o la Guardia Civil tengan abierta una investigación. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
+      "facts": [
+        "La causa de 2023 existe: la Operación Santiago-Rusadir investiga a 51 personas por compra de votos por correo en las municipales de 2023, con informes de la UDEF en un juzgado de Melilla. Sigue en instrucción, sin juicio. Coalición por Melilla (CpM) está en una de sus seis piezas.",
+        "El Español identifica por sus iniciales a uno de esos investigados, que aparece en una imagen del PSOE de Melilla agradeciendo su ayuda en la campaña. Que fueran «hasta tres», y que la policía los vigilara el día de la votación, solo lo dicen fuentes anónimas.",
+        "El PSOE de Melilla dice que nadie de su dirección ni ningún afiliado está investigado. No respondió a si sabía que ese colaborador lo estaba.",
+        "CpM no se presentó, pidió el voto para el PSOE y le cedió militantes como interventores y apoderados. Eso no es ilegal.",
+        "El único dato documental del reportaje es que la línea de autobús C1 tuvo 1.283 viajeros el 29N, más del triple que la media de los tres domingos anteriores. Muestra que cruzó más gente, pero no prueba pagos ni traslados organizados. Votar viniendo de Nador es legal si se está inscrito en el censo de Melilla.",
+        "La delegada del Gobierno, Sabrina Moh, que también es la secretaria general del PSOE de Melilla, niega cualquier incidencia. El PP registró dos reclamaciones en mesas concretas, anuncia un escrito a la Junta Electoral y no descarta denunciar. El Gobierno de Melilla (PP) quiere pedir que se repitan las elecciones.",
+        "Para anular el escaño, el Tribunal Supremo tendría que ver probadas, mesa por mesa, irregularidades que afecten a más votos que la ventaja del PSOE. Una condena penal por compra de votos no cambia el escaño por sí sola: hace falta un recurso contencioso-electoral. En 1989 se repitió la votación en Melilla por irregularidades en varias mesas.",
+        "Si aparece una denuncia, una investigación confirmada o una resolución de la Junta Electoral, la ficha se actualizará."
+      ],
+      "realData": {
+        "value": "4.682 votos",
+        "detail": "Ventaja del PSOE sobre el PP en Melilla según el escrutinio provisional (19.990 frente a 15.308). Es lo que habría que demostrar que está afectado por irregularidades para que el Supremo pudiera ordenar repetir la votación. Sobre los 75 euros no hay ningún dato comprobable.",
+        "source": "https://www.estrelladigital.es/espana/melilla-repetir-elecciones-29n-imbroda-junta-electoral-ley-anular-escano-4682-votos/20261204120000454609.html"
+      },
+      "date": "2026-12-03",
+      "topics": [
+        "resultados",
+        "proceso"
+      ],
+      "about": [
+        "PSOE",
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "melilla",
+        "compra de votos",
+        "75 euros",
+        "comprar votos",
+        "pagar votos",
+        "nodriza",
+        "coches",
+        "papeletas",
+        "colegios",
+        "coalicion por melilla",
+        "cpm",
+        "aberchan",
+        "imputados",
+        "investigados",
+        "51",
+        "fraude",
+        "pucherazo",
+        "psoe melilla",
+        "el espanol",
+        "repetir elecciones",
+        "impugnar"
+      ],
+      "sources": [
+        {
+          "name": "El Español: las Fuerzas de Seguridad investigan la posible compra de votos",
+          "url": "https://www.elespanol.com/reportajes/20261203/fuerzas-seguridad-investigan-posible-compra-votos-melilla-reparto-sobres-papeletas-psoe/1003744481400_0.html"
+        },
+        {
+          "name": "El Español: un imputado de 2023 en la campaña del PSOE",
+          "url": "https://www.elespanol.com/reportajes/20261202/psoe-melilla-conto-campana-imputado-comprar-votos-partido-promarroqui/1003744479661_0.html"
+        },
+        {
+          "name": "Estrella Digital: qué exige la ley para anular el escaño",
+          "url": "https://www.estrelladigital.es/espana/melilla-repetir-elecciones-29n-imbroda-junta-electoral-ley-anular-escano-4682-votos/20261204120000454609.html"
+        },
+        {
+          "name": "Maldita: Interior niega que haya una investigación policial",
+          "url": "https://maldita.es/desinfo/20261202/voto-melilla-29n-preguntas-respuestas/"
+        },
+        {
+          "name": "EFE vía Infobae: el PP irá a la Junta Electoral",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/04/el-pp-se-quejara-a-la-junta-electoral-por-anomalias-en-melilla-y-no-descarta-denunciar/"
+        }
+      ]
+    },
+    {
+      "id": "nietos-163000-ganado-psoe",
+      "claim": "Si los 163.000 nacionalizados ilegalmente por la 'ley de nietos' hubieran votado, el PSOE tendría 14 escaños más y PP y Vox se quedarían en 173",
+      "verdict": "falso",
+      "summary": "Las cuentas no salen: el PP sacó al PSOE más de un millón de votos, así que 99.380 votos más no le darían la victoria. Las nacionalidades no son «ilegales»: el Supremo solo suspendió de forma cautelar su voto, sin juzgar todavía el fondo. Y los afectados no son 163.000 electores, sino unos 113.000 según el INE.",
+      "facts": [
+        "El Supremo suspendió de forma cautelar el voto de los nacionalizados por la ley de nietos (Ley de Memoria Democrática), a petición de Iustitia Europa y Vox. El 26 de noviembre rechazó el último recurso de la Abogacía del Estado. Es una medida cautelar, no una sentencia, y no declara ilegales esas nacionalidades. Solo pudieron votar 901 personas que acreditaron la documentación consular.",
+        "La providencia nombra a 163.355 personas, pero tras un informe del INE los electores afectados se quedan en 113.326, al descontar menores, duplicados y quienes ya estaban en el censo de residentes en el extranjero (CERA).",
+        "Los que votaron en los consulados lo hicieron aparte: sus sobres se guardan en cajas separadas y la Junta Electoral Central acordó tratarlos como «votos no escrutables» hasta que se resuelvan los recursos. Esas cajas aplican el auto del Supremo; no son «ilegales».",
+        "El voto exterior se reparte por la provincia de cada elector, no a nivel nacional, así que no se puede pasar directamente de votos a escaños. Una simulación de Vozpópuli con el comportamiento del CERA de 2023 concluyó que esos nuevos electores podían cambiar, como mucho, un escaño en Madrid, y solo con una participación y un apoyo al PSOE muy altos.",
+        "En 2023 votó en torno al 9% del CERA. Que votaran los 163.000 y el 61% lo hiciera por el PSOE es un supuesto sin base.",
+        "El Supremo no suspendió el voto de los hijos de los nacionalizados: el 18 de noviembre rechazó el recurso de Vox porque llegaba tarde. No hay ninguna resolución que hable de fraude con esos votos.",
+        "Que el CIS diseñara sus encuestas contando con esos votos no lo respalda ningún dato: es una suposición del autor del mensaje."
+      ],
+      "realData": {
+        "value": "1.034.610 votos",
+        "detail": "Ventaja del PP sobre el PSOE en el Congreso: 9.203.551 votos (32,53%) frente a 8.168.941 (28,87%), con el 99,99% escrutado. Es más de diez veces los 99.380 votos que el mensaje supone para el PSOE.",
+        "source": "https://www.ultimahora.es/elecciones/2026/29n.html"
+      },
+      "date": "2026-12-04",
+      "topics": [
+        "censo",
+        "resultados"
+      ],
+      "about": [
+        "PSOE",
+        "Sistema electoral",
+        "Vox"
+      ],
+      "keywords": [
+        "ley de nietos",
+        "nietos",
+        "163.000",
+        "163000",
+        "nacionalizados",
+        "nacionalidad",
+        "cera",
+        "voto exterior",
+        "consulados",
+        "urnas de carton",
+        "supremo",
+        "pucherazo",
+        "14 escanos",
+        "173",
+        "memoria democratica",
+        "hijos de los nietos"
+      ],
+      "sources": [
+        {
+          "name": "Público: el Supremo mantiene la suspensión del voto (cifras del INE)",
+          "url": "https://www.publico.es/politica/tribunal-supremo-impide-voto-163-000-nacionalizados-ley-nietos-pese-vivan-espana.html"
+        },
+        {
+          "name": "elDiario.es: el Supremo confirma que no podrán votar",
+          "url": "https://www.eldiario.es/politica/supremo-confirma-tres-dias-elecciones-163-000-nacionalizados-ley-nietos-no-podran-votar_1_13696267.html"
+        },
+        {
+          "name": "Última Hora: resultados del Congreso",
+          "url": "https://www.ultimahora.es/elecciones/2026/29n.html"
+        },
+        {
+          "name": "Maldita: las cajas aparte en los consulados",
+          "url": "https://maldita.es/desinfo/20261127/se-estan-instalando-urnas-de-carton-y-de-plastico-en-los-consulados-para-que-voten-los-afectados-por-la-ley-de-nietos"
+        },
+        {
+          "name": "Vozpópuli: simulación con el voto CERA de 2023",
+          "url": "https://www.vozpopuli.com/espana/los-163000-nuevos-votantes-que-quiere-colar-sanchez-no-podrian-dar-un-vuelco-electoral-atendiendo-al-comportamiento-del-voto-cera-de-2023.html"
+        },
+        {
+          "name": "El Plural: el Supremo rechaza el recurso de Vox sobre los hijos",
+          "url": "https://www.elplural.com/sociedad/tribunales/supremo-cierra-puerta-recurso-vox-contra-permitir-voto-hijos-ley-nietos_804607102"
         }
       ]
     }
