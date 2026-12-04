@@ -60,6 +60,9 @@ const CASES = [
   ['manos limpias reconoce que lo de begoña eran bulos', 'manos-limpias-begona-noticias-falsas', 1],
   ['el cis de tezanos fallo un monton', 'cis-peor-estimacion', 1],
   ['cuanta gente fue a votar', 'mayoria-pp-vox', 3],
+  ['se han ido 150 marroquies de ceuta despues de las elecciones', 'ceuta-150-marroquies', 2],
+  ['a sanchez le han dado un cargo en la onu', 'sanchez-onu-ods', 1],
+  ['el del pp que dijo lo de las cunetas', 'cunetas-exconcejal-pp-fuerteventura', 1],
 ];
 
 let failed = 0;

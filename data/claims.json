@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -3250,7 +3250,8 @@
       "facts": [
         "Lo que circula en X e Instagram habla de «deportaciones masivas», de más de 300 personas devueltas a Marruecos en menos de 5 horas y de unos 400 agentes en el centro de Los Rosales.",
         "Maldita encontró el mismo momento grabado por la Cadena SER y por RTVE el 18 de septiembre: migrantes llevados desde las playas del Trampolín y Benítez a campamentos montados en el puerto, con unas 1.700 plazas. Habían entrado en Ceuta el 30 y 31 de julio.",
-        "Sí hubo una operación policial en el campamento de Los Rosales el 1 de diciembre, pero no es lo que sale en el vídeo. Según la Policía Nacional, llevó a esas personas al Centro de Atención Temporal de Extranjeros para revisar sus solicitudes de asilo; a quienes la tenían denegada se les aplicó la ley y el resto volvió al centro."
+        "Sí hubo una operación policial en el campamento de Los Rosales el 1 de diciembre, pero no es lo que sale en el vídeo. Según la Policía Nacional, llevó a esas personas al Centro de Atención Temporal de Extranjeros para revisar sus solicitudes de asilo; a quienes la tenían denegada se les aplicó la ley y el resto volvió al centro.",
+        "No es el único: Maldita ha revisado al menos ocho vídeos de Ceuta que circulan como si fueran «deportaciones» tras el 29N («63 argelinos deportados», tanquetas en la playa, el desmantelamiento de un asentamiento, una excavadora retirando tiendas…). Todos se grabaron entre septiembre y octubre de 2026, durante los traslados y desalojos que siguieron a la entrada de finales de julio."
       ],
       "realData": {
         "value": "18 de septiembre de 2026",
@@ -3281,12 +3282,20 @@
         "300",
         "los rosales",
         "devoluciones",
-        "echar a los inmigrantes"
+        "echar a los inmigrantes",
+        "tanquetas",
+        "desalojo",
+        "asentamiento",
+        "63 argelinos"
       ],
       "sources": [
         {
           "name": "Maldita: el vídeo es de septiembre",
           "url": "https://maldita.es/desinfo/20261202/este-video-muestra-a-migrantes-siendo-desalojados-de-los-centros-temporales-de-acogida-tras-las-elecciones-generales-del-29n/"
+        },
+        {
+          "name": "Maldita: los vídeos de Ceuta que se presentan como actuales",
+          "url": "https://maldita.es/desinfo/20261203/videos-ceuta-pp-vox-migrantes/"
         }
       ]
     },
@@ -3379,6 +3388,157 @@
         {
           "name": "DatosClaros: resultados provisionales",
           "url": "https://www.datosclaros.es/resultados-29n-congreso-escanos-participacion/"
+        }
+      ]
+    },
+    {
+      "id": "ceuta-150-marroquies",
+      "claim": "Vídeo: más de 150 marroquíes vuelven de Ceuta a Marruecos en un solo día tras las elecciones",
+      "verdict": "enganoso",
+      "summary": "El vídeo no es de después del 29N: son imágenes publicadas por El Mundo el 18 de septiembre de 2026, de un traslado policial de migrantes desde las playas de Ceuta a los campamentos del puerto. La cifra de «más de 150» sale de una información de EFE que cita a fuentes policiales sin nombre; la Delegación del Gobierno no ha dado un número para ese día.",
+      "facts": [
+        "Circula en un reel de Instagram con el texto «Más de 150 marroquíes retornan a su país en un solo día tras las elecciones».",
+        "Las imágenes coinciden con las que grabaron ese mismo 18 de septiembre la Cadena SER y RTVE: el traslado desde las playas del Trampolín y Benítez a unos campamentos en el puerto con unas 1.700 plazas.",
+        "EFE informó el 1 de diciembre, citando «fuentes policiales», de unos 150 retornos voluntarios a Marruecos desde Ceuta, por denegaciones de asilo y para evitar expedientes de expulsión. La Delegación del Gobierno en Ceuta no confirmó la cifra y remitió a los informes del Consejo de Ministros.",
+        "Son retornos voluntarios, no deportaciones ordenadas por un nuevo Gobierno: a 3 de diciembre Feijóo no ha sido investido y el Gobierno de Sánchez sigue en funciones."
+      ],
+      "realData": {
+        "value": "16.167 retornos voluntarios",
+        "detail": "Personas que han vuelto voluntariamente de Ceuta a Marruecos desde el 10 de agosto hasta el 1 de diciembre de 2026, según el Consejo de Ministros: 188 más que a 24 de noviembre (15.979). No hay cifra oficial del día 1 por separado.",
+        "source": "https://maldita.es/desinfo/20261203/video-de-la-deportacion-de-mas-de-150-marroquies-de-ceuta-a-marruecos-tras-las-elecciones/"
+      },
+      "date": "2026-12-03",
+      "topics": [
+        "migracion",
+        "resultados"
+      ],
+      "about": [
+        "PP",
+        "Migrantes"
+      ],
+      "keywords": [
+        "ceuta",
+        "marruecos",
+        "marroquies",
+        "150",
+        "vuelven",
+        "retornan",
+        "retorno",
+        "deportacion",
+        "deportados",
+        "inmigrantes",
+        "migrantes",
+        "se van",
+        "tras las elecciones"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: el vídeo de los «150 marroquíes» es de septiembre",
+          "url": "https://maldita.es/desinfo/20261203/video-de-la-deportacion-de-mas-de-150-marroquies-de-ceuta-a-marruecos-tras-las-elecciones/"
+        },
+        {
+          "name": "RTVE: traslado de migrantes al puerto de Ceuta (18/09/2026)",
+          "url": "https://www.rtve.es/noticias/20260918/crisis-ceuta-policia-traslada-migrantes-campamento-puerto/17229932.shtml"
+        },
+        {
+          "name": "Consejo de Ministros: referencia del 1 de diciembre",
+          "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261201-referencia-rueda-de-prensa-ministros.aspx"
+        }
+      ]
+    },
+    {
+      "id": "sanchez-onu-ods",
+      "claim": "La ONU ha elegido a Pedro Sánchez como copresidente de los Defensores de los Objetivos de Desarrollo Sostenible",
+      "verdict": "contexto",
+      "summary": "Es cierto, pero no es nuevo ni tiene que ver con las elecciones: el secretario general de la ONU, António Guterres, lo nombró el 15 de julio de 2026, en sustitución de Justin Trudeau. Ahora vuelve a circular tras el 29N y la salida de Sánchez de la secretaría general del PSOE como si fuera reciente.",
+      "facts": [
+        "El grupo de Defensores de los ODS se creó en 2016 y lo forman 17 personas que apoyan al secretario general de la ONU en la difusión de la Agenda 2030. Depende de la Oficina de Alianzas de Naciones Unidas.",
+        "Hay dos copresidentes a la vez: Sánchez comparte el cargo con Mia Mottley, primera ministra de Barbados, que lo ocupa desde 2022.",
+        "Hasta ahora, entrar o salir de la copresidencia no ha dependido de tener un cargo en el propio país: Trudeau la mantuvo después de dejar de ser primer ministro en 2025.",
+        "No se sabe si el cargo está remunerado ni cuánto dura: Maldita lo preguntó a la ONU y a la Misión Permanente de España y no había recibido respuesta al publicar."
+      ],
+      "realData": {
+        "value": "15 de julio de 2026",
+        "detail": "Fecha del nombramiento por el secretario general de la ONU, cuatro meses y medio antes del 29N.",
+        "source": "https://maldita.es/desinfo/20261203/la-onu-ha-elegido-a-pedro-sanchez-como-copresidente-de-los-defensores-de-los-objetivos-de-desarrollo-sostenible/"
+      },
+      "date": "2026-12-03",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "onu",
+        "naciones unidas",
+        "sanchez",
+        "ods",
+        "agenda 2030",
+        "copresidente",
+        "defensores",
+        "cargo",
+        "nuevo cargo",
+        "enchufe",
+        "trudeau",
+        "guterres",
+        "se va a la onu",
+        "premio"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: qué sabemos del cargo de Sánchez en la ONU",
+          "url": "https://maldita.es/desinfo/20261203/la-onu-ha-elegido-a-pedro-sanchez-como-copresidente-de-los-defensores-de-los-objetivos-de-desarrollo-sostenible/"
+        },
+        {
+          "name": "Público: la ONU elige a Sánchez (15/07/2026)",
+          "url": "https://www.publico.es/internacional/onu-elige-pedro-sanchez-nuevo-copresidente-defensores-ods.html"
+        }
+      ]
+    },
+    {
+      "id": "cunetas-exconcejal-pp-fuerteventura",
+      "claim": "Un exconcejal del PP grabó un vídeo diciendo «vamos eligiendo las cunetas» frente a un cartel contra la violencia de género en la Delegación del Gobierno de Fuerteventura",
+      "verdict": "cierto",
+      "summary": "El vídeo es real. Lo protagoniza Hugo Flavio Estévez, concejal del PP en Antigua (Fuerteventura) entre 2016 y 2019, ante el cartel del 25N colgado en la sede del Gobierno en Puerto del Rosario. El PP de Fuerteventura condenó sus palabras y le ha abierto un expediente de expulsión.",
+      "facts": [
+        "En la grabación dice que el cartel sigue sin quitarse y añade: «Vamos eligiendo las cunetas».",
+        "El PP de Fuerteventura publicó un comunicado el 30 de noviembre en el que condena las declaraciones y anuncia el expediente de expulsión. Según Maldita, a 3 de diciembre Estévez seguía militando mientras se tramita.",
+        "Estévez dijo a La Provincia que grabó el vídeo para un chat privado y que otra persona lo sacó de allí. Según RTVC, pidió disculpas y sostiene que el vídeo está cortado y sacado de contexto.",
+        "La Red Feminista de Fuerteventura condenó el vídeo y pidió que se investigue si puede ser un delito de odio. No consta una denuncia formal."
+      ],
+      "date": "2026-12-03",
+      "topics": [
+        "derechos",
+        "seguridad"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "cunetas",
+        "eligiendo las cunetas",
+        "concejal",
+        "exconcejal",
+        "pp",
+        "fuerteventura",
+        "antigua",
+        "puerto del rosario",
+        "violencia de genero",
+        "25n",
+        "cartel",
+        "delegacion del gobierno",
+        "hugo flavio",
+        "expulsion"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: el vídeo es real",
+          "url": "https://maldita.es/desinfo/20261203/un-video-muestra-a-un-hombre-diciendo-vamos-eligiendo-las-cunetas-frente-a-un-cartel-contra-la-violencia-de-genero-en-una-delegacion-de-gobierno/"
+        },
+        {
+          "name": "RTVC: el PP abre expediente de expulsión",
+          "url": "https://rtvc.es/el-pp-abre-un-expediente-de-expulsion-al-exconcejal-de-antigua-por-aludir-a-las-cunetas-ante-un-cartel-del-25n/"
         }
       ]
     }
