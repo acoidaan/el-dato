@@ -63,6 +63,7 @@ const CASES = [
   ['se han ido 150 marroquies de ceuta despues de las elecciones', 'ceuta-150-marroquies', 2],
   ['a sanchez le han dado un cargo en la onu', 'sanchez-onu-ods', 1],
   ['el del pp que dijo lo de las cunetas', 'cunetas-exconcejal-pp-fuerteventura', 1],
+  ['oscar puente sigue okupando el piso del ministerio', 'puente-atico-oficial-239', 1],
 ];
 
 let failed = 0;
