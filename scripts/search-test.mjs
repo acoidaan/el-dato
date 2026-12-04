@@ -64,6 +64,8 @@ const CASES = [
   ['a sanchez le han dado un cargo en la onu', 'sanchez-onu-ods', 1],
   ['el del pp que dijo lo de las cunetas', 'cunetas-exconcejal-pp-fuerteventura', 1],
   ['oscar puente sigue okupando el piso del ministerio', 'puente-atico-oficial-239', 1],
+  ['en melilla pagaban 75 euros por votar al psoe', 'melilla-compra-votos-75-euros', 1],
+  ['si hubieran votado los nietos ganaba sanchez', 'nietos-163000-ganado-psoe', 1],
 ];
 
 let failed = 0;
