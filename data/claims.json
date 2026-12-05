@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -1297,9 +1297,9 @@
         }
       ],
       "realData": {
-        "value": "PP 132, PSOE 116",
-        "detail": "Ganó el PP, con el 32,53% de los votos frente al 28,87% del PSOE.",
-        "source": "https://maldita.es/prebunking/20261130/datos-elecciones-29n/"
+        "value": "PP 132, PSOE 117",
+        "detail": "Ganó el PP, con el 32,53% de los votos frente al 28,87% del PSOE. El PSOE tenía 116 escaños la noche electoral y suma uno más (A Coruña) con el voto exterior; datos aún provisionales.",
+        "source": "https://www.democrata.es/elecciones-generales-espana/nuevo-resultado-elecciones-29n-voto-cera/"
       }
     },
     {
@@ -1390,13 +1390,15 @@
       "id": "mayoria-pp-vox",
       "claim": "PP y Vox tienen mayoría absoluta",
       "verdict": "cierto",
-      "summary": "Según el escrutinio provisional, el PP ganó con 132 escaños y el 32,53% de los votos, y Vox obtuvo 52. Juntos suman 184, por encima de los 176 de la mayoría absoluta.",
+      "summary": "Según el escrutinio provisional, el PP ganó con 132 escaños y el 32,53% de los votos, y Vox obtuvo 52. Juntos suman 184, por encima de los 176 de la mayoría absoluta. El voto exterior (CERA), que se cuenta en el escrutinio general, ha cambiado un escaño entre PSOE y BNG, pero no la mayoría.",
       "facts": [
-        "El PSOE quedó segundo con 116 escaños y el 28,87%.",
+        "El PSOE quedó segundo con el 28,87%. La noche electoral tenía 116 escaños; con el voto exterior suma 117, porque en A Coruña gana el último escaño, que era del BNG (que baja de 3 a 2).",
         "El PP saca cinco escaños menos que en 2023; Vox, 19 más.",
         "Participación: 79,52% (28.593.848 votantes de los 35.957.796 inscritos residentes en España), 9,1 puntos más que en 2023 si se compara sin el voto exterior. Es un dato provisional sin el voto de los residentes en el extranjero (CERA), que se suma en el escrutinio general.",
         "Los 132 escaños del PP no incluyen los 2 de UPN-PP, la coalición con la que se presenta en Navarra.",
-        "Son datos provisionales. El escrutinio general empieza el 4 de diciembre en las juntas provinciales, que tienen hasta el 7 para terminarlo, e incluye el voto de los residentes en el extranjero (CERA), que puede mover algún escaño ajustado."
+        "Siguen siendo datos provisionales hasta que las juntas provinciales cierren el escrutinio general (plazo hasta el 7 de diciembre) y se proclame a los electos.",
+        "A Coruña: en el voto exterior el PSOE sacó 4.635 votos y el BNG 1.580. Esa diferencia de 3.055 votos supera los 1.619 con los que el BNG había ganado el escaño el 29N.",
+        "A 5 de diciembre seguía pendiente Asturias, donde el séptimo escaño es del PSOE y Frente Amplio se queda a 122 votos, con 15.033 votos del extranjero por contar y reclamaciones por posibles errores en las actas. Las juntas provinciales tienen hasta el 7 de diciembre; después hay un día para reclamaciones y luego la proclamación de electos."
       ],
       "date": "2026-11-30",
       "topics": [
@@ -1418,7 +1420,14 @@
         "cuanta gente",
         "fue a votar",
         "votantes",
-        "79%"
+        "79%",
+        "voto cera",
+        "voto exterior",
+        "escrutinio general",
+        "coruna",
+        "bng",
+        "117",
+        "asturias"
       ],
       "sources": [
         {
@@ -1440,11 +1449,23 @@
         {
           "name": "Mapa Electoral: participación final del 29N",
           "url": "https://mapaelectoral.es/actualidad/participacion-final-elecciones-generales-29n/"
+        },
+        {
+          "name": "Demócrata: el voto CERA da al PSOE un escaño del BNG en A Coruña",
+          "url": "https://www.democrata.es/elecciones-generales-espana/resultados-voto-cera-coruna-2026-psoe-arrebata-escano-bng/"
+        },
+        {
+          "name": "Demócrata: el reparto tras el voto CERA (132, 117 y 52)",
+          "url": "https://www.democrata.es/elecciones-generales-espana/nuevo-resultado-elecciones-29n-voto-cera/"
+        },
+        {
+          "name": "Las Voces del Pueblo: escrutinio del voto CERA y Asturias a 122 votos",
+          "url": "https://www.lasvocesdelpueblo.com/el-escrutinio-del-voto-cera-del-29n-confirma-el-vuelco-del-psoe-al-bng-en-la-coruna-y-deja-asturias-en-vilo-por-122-votos/"
         }
       ],
       "realData": {
         "value": "184 de 350",
-        "detail": "PP 132 + Vox 52. La mayoría absoluta está en 176.",
+        "detail": "PP 132 + Vox 52. La mayoría absoluta está en 176. El voto exterior no cambia esta suma: el único escaño movido hasta el 5 de diciembre pasa del BNG al PSOE en A Coruña.",
         "source": "https://maldita.es/prebunking/20261130/datos-elecciones-29n/"
       }
     },
@@ -3068,7 +3089,8 @@
       "summary": "El texto no es de Iñaki Gabilondo. Lo escribió un creador de contenido, Antonio González Rodríguez, que confirmó a Maldita que es suyo y que lo publicó en Instagram y Facebook sin atribuírselo al periodista.",
       "facts": [
         "Maldita no ha encontrado ningún rastro de que el texto sea de Gabilondo.",
-        "No es la primera vez: a Gabilondo se le han atribuido otros textos que no escribió, como una cadena de WhatsApp tras el accidente de tren de Urda o una supuesta carta a Miguel Tellado. En 2025 él mismo dijo que no tenía nada que ver con esa carta."
+        "No es la primera vez: a Gabilondo se le han atribuido otros textos que no escribió, como una cadena de WhatsApp tras el accidente de tren de Urda o una supuesta carta a Miguel Tellado. En 2025 él mismo dijo que no tenía nada que ver con esa carta.",
+        "El 4 de diciembre circuló un segundo texto atribuido a Gabilondo, el que empieza «Hay noches en las que cuesta reconciliarse con el mundo». Tampoco es suyo: lo publicó el mismo creador de contenido en Facebook la noche del 29N, y Gabilondo negó a Newtral haberlo escrito."
       ],
       "date": "2026-12-01",
       "topics": [
@@ -3090,12 +3112,18 @@
         "acabar con sanchez",
         "desgastar",
         "medios",
-        "periodista"
+        "periodista",
+        "hay noches",
+        "reconciliarse con el mundo"
       ],
       "sources": [
         {
           "name": "Maldita: el texto no es de Gabilondo",
           "url": "https://maldita.es/desinfo/20261201/un-texto-de-inaki-gabilondo-sobre-las-elecciones-del-29n-creo-que-las-derechas-politicas-mediaticas-y-economicas-han-conseguido-lo-que-llevaban-anos-persiguiendo-desgastar-acorralar-y-acabar-con-pedro-sanchez/"
+        },
+        {
+          "name": "Maldita: el texto de «hay noches…» tampoco es de Gabilondo",
+          "url": "https://maldita.es/desinfo/20261204/un-texto-de-inaki-gabilondo-sobre-las-elecciones-del-29n-creo-que-las-derechas-politicas-mediaticas-y-economicas-han-conseguido-lo-que-llevaban-anos-persiguiendo-desgastar-acorralar-y-acabar-con-pedro-sanchez-2/"
         }
       ]
     },
@@ -3252,7 +3280,8 @@
         "Lo que circula en X e Instagram habla de «deportaciones masivas», de más de 300 personas devueltas a Marruecos en menos de 5 horas y de unos 400 agentes en el centro de Los Rosales.",
         "Maldita encontró el mismo momento grabado por la Cadena SER y por RTVE el 18 de septiembre: migrantes llevados desde las playas del Trampolín y Benítez a campamentos montados en el puerto, con unas 1.700 plazas. Habían entrado en Ceuta el 30 y 31 de julio.",
         "Sí hubo una operación policial en el campamento de Los Rosales el 1 de diciembre, pero no es lo que sale en el vídeo. Según la Policía Nacional, llevó a esas personas al Centro de Atención Temporal de Extranjeros para revisar sus solicitudes de asilo; a quienes la tenían denegada se les aplicó la ley y el resto volvió al centro.",
-        "No es el único: Maldita ha revisado al menos ocho vídeos de Ceuta que circulan como si fueran «deportaciones» tras el 29N («63 argelinos deportados», tanquetas en la playa, el desmantelamiento de un asentamiento, una excavadora retirando tiendas…). Todos se grabaron entre septiembre y octubre de 2026, durante los traslados y desalojos que siguieron a la entrada de finales de julio."
+        "No es el único: Maldita ha revisado al menos ocho vídeos de Ceuta que circulan como si fueran «deportaciones» tras el 29N («63 argelinos deportados», tanquetas en la playa, el desmantelamiento de un asentamiento, una excavadora retirando tiendas…). Todos se grabaron entre septiembre y octubre de 2026, durante los traslados y desalojos que siguieron a la entrada de finales de julio.",
+        "Maldita contó el 3 de diciembre 31 publicaciones en X con estos vídeos fuera de contexto, en al menos ocho idiomas y con más de 10 millones de visualizaciones. Las operaciones policiales de los días 1 y 2 de diciembre en Los Rosales y Loma Colmenar las hizo el Gobierno en funciones de Sánchez."
       ],
       "realData": {
         "value": "18 de septiembre de 2026",
@@ -3297,6 +3326,10 @@
         {
           "name": "Maldita: los vídeos de Ceuta que se presentan como actuales",
           "url": "https://maldita.es/desinfo/20261203/videos-ceuta-pp-vox-migrantes/"
+        },
+        {
+          "name": "Maldita: así circulan los vídeos sacados de contexto",
+          "url": "https://maldita.es/investigaciones/20261204/videos-descontextualizados-inmigrantes-elecciones/"
         }
       ]
     },
@@ -3760,6 +3793,206 @@
         {
           "name": "El Plural: el Supremo rechaza el recurso de Vox sobre los hijos",
           "url": "https://www.elplural.com/sociedad/tribunales/supremo-cierra-puerta-recurso-vox-contra-permitir-voto-hijos-ley-nietos_804607102"
+        }
+      ]
+    },
+    {
+      "id": "mapa-verdaderos-resultados-psoe",
+      "claim": "Este mapa muestra los verdaderos resultados del 29N: ganó el PSOE y hay que repetir las elecciones",
+      "verdict": "falso",
+      "summary": "El mapa no es del 29N: es de las elecciones europeas de 2019, y salió en un artículo de La Vanguardia de mayo de ese año con los resultados por municipios. Las generales del 29N las ganó el PP.",
+      "facts": [
+        "Circula en X después de las elecciones con el mensaje de que es el resultado «verdadero» y que habría que repetir los comicios.",
+        "Una búsqueda inversa de la imagen lleva a la portada de un artículo de La Vanguardia de mayo de 2019 sobre los resultados municipio a municipio de las europeas.",
+        "Los mapas por municipios del 29N publicados por varios medios tienen colores distintos en muchas zonas a los del mapa viral."
+      ],
+      "realData": {
+        "value": "PP 132, PSOE 117",
+        "detail": "Resultado del 29N en escaños, con el voto exterior contado en el escrutinio general (aún provisional). El PP sacó el 32,53% de los votos y el PSOE el 28,87%.",
+        "source": "https://www.democrata.es/elecciones-generales-espana/nuevo-resultado-elecciones-29n-voto-cera/"
+      },
+      "date": "2026-12-04",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "PP",
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "mapa",
+        "verdaderos resultados",
+        "resultados reales",
+        "gano el psoe",
+        "repetir elecciones",
+        "pucherazo",
+        "europeas 2019",
+        "municipios",
+        "la vanguardia"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: el mapa es de las europeas de 2019",
+          "url": "https://maldita.es/desinfo/20261204/no-este-mapa-no-muestra-los-verdaderos-resultados-de-las-elecciones-del-29n-con-el-psoe-como-ganador-este-las-europeas-de-2019/"
+        }
+      ]
+    },
+    {
+      "id": "solo-vox-crece-votos",
+      "claim": "Vox es el único partido que ha crecido en votos el 29N",
+      "verdict": "falso",
+      "summary": "Vox es el que más sube, pero no el único. Con una participación mucho más alta que en 2023, PP y PSOE también sacaron más votos que entonces, igual que ERC, EH Bildu, Junts y BNG. Lo que bajó en el PP y el PSOE fueron los escaños y el porcentaje.",
+      "facts": [
+        "Newtral ha publicado que, pese a lo que dice Vox, no fue el único partido que creció en votos.",
+        "Vox pasó de 3.057.000 votos en 2023 a 4.555.225: unos 1,5 millones más, la mayor subida.",
+        "El PP pasó de 8.160.837 a 9.203.551 votos (unos 1,04 millones más) aunque bajó del 33,05% al 32,53% y de 137 a 132 escaños.",
+        "El PSOE pasó de 7.821.718 a 8.168.941 votos (unos 347.000 más) aunque bajó del 31,68% al 28,87% y perdió escaños.",
+        "También suben en votos ERC (de 466.020 a 849.520), EH Bildu (de 335.129 a 514.281), BNG (de 153.995 a 287.072) y Junts (de 395.429 a 428.895). El PNV baja (de 277.289 a 257.067).",
+        "La clave es la participación: 79,52%, 9,1 puntos más que en 2023 y la más alta desde 1982. Con más votantes, un partido puede ganar votos y aun así perder porcentaje.",
+        "Algunas comparaciones publicadas tras las elecciones usaban datos con en torno al 88% escrutado, y por eso daban bajadas de votos al PP y al PSOE que con el recuento completo no existen.",
+        "Las cifras de 2026 son las provisionales del 99,99% escrutado, sin el voto exterior, que se suma en el escrutinio general; las de 2023 son las del recuento completo."
+      ],
+      "realData": {
+        "value": "PP +1.042.714; PSOE +347.223",
+        "detail": "Votos que ganan PP (9.203.551) y PSOE (8.168.941) respecto a 2023 (8.160.837 y 7.821.718). Vox gana 1.498.225.",
+        "source": "https://www.datosclaros.es/resultados-29n-congreso-escanos-participacion/"
+      },
+      "date": "2026-12-04",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "Vox",
+        "PP",
+        "PSOE"
+      ],
+      "keywords": [
+        "unico partido",
+        "crece",
+        "crecido",
+        "sube en votos",
+        "mas votos",
+        "votos 2023",
+        "vox crece",
+        "pp pierde votos",
+        "psoe pierde votos",
+        "participacion",
+        "comparacion"
+      ],
+      "sources": [
+        {
+          "name": "Newtral: no solo Vox creció en votos el 29N",
+          "url": "https://www.newtral.es/votos-vox-29n-factcheck/20261204/"
+        },
+        {
+          "name": "DatosClaros: votos del 29N (99,99% escrutado)",
+          "url": "https://www.datosclaros.es/resultados-29n-congreso-escanos-participacion/"
+        },
+        {
+          "name": "Público: resultados de las generales de 2023",
+          "url": "https://www.publico.es/resultados-elecciones/generales/2023/"
+        },
+        {
+          "name": "Mapa Electoral: la participación más alta desde 1982",
+          "url": "https://mapaelectoral.es/actualidad/participacion-final-elecciones-generales-29n/"
+        },
+        {
+          "name": "El Cronista: comparación con datos parciales",
+          "url": "https://www.cronista.com/espana/politica-es/cinco-millones-mas-en-las-urnas-quien-se-quedo-con-la-marea-del-29-n-y-por-que-la-izquierda-se-quedo-sin-red/"
+        }
+      ]
+    },
+    {
+      "id": "rtve-decreto-cese-presidente",
+      "claim": "El PP cesará al presidente de RTVE con un decreto-ley exprés",
+      "verdict": "prediccion",
+      "summary": "Es una noticia sobre lo que haría un Gobierno que todavía no existe, basada en fuentes sin nombre, así que hoy no se puede dar por cierta ni por falsa. Lo comprobable: la ley solo permite cesar al presidente de RTVE si dimite o con dos tercios del Congreso, y un decreto-ley que lo cambiara tendría que justificar su urgencia.",
+      "facts": [
+        "Lo publicó El Español el 2 de diciembre citando a fuentes «cercanas a Génova» sin identificar: el PP prepararía un decreto-ley para que bastara la mayoría simple para cesar al presidente, alegando los problemas financieros de RTVE. Maldita no obtuvo respuesta del PP.",
+        "El presidente, José Pablo López, fue designado en 2024 para seis años: su mandato llega a 2030. La Ley 17/2006 solo prevé su cese, entre otras causas, por renuncia o por decisión de dos tercios del Congreso (266 diputados). PP y Vox suman 184.",
+        "La Constitución permite decretos-leyes en casos de «extraordinaria y urgente necesidad», y el Congreso los convalida por mayoría simple.",
+        "El Reglamento Europeo sobre la Libertad de los Medios, aplicable desde agosto de 2025, exige que el cese antes de tiempo de quien dirige un medio público esté justificado y sea excepcional.",
+        "Hay precedentes de decretos-leyes sobre RTVE del Gobierno de Sánchez: en 2018 (el Constitucional anuló una parte por no justificar la urgencia) y en 2024, cuando amplió el Consejo de 10 a 15 miembros.",
+        "El programa del PP promete reformar RTVE en los primeros cien días «para recuperar su independencia» y el de Vox habla de «limpiar RTVE de comisarios políticos». Ninguno dice expresamente que vaya a cesar al presidente.",
+        "Sobre una posible dimisión de López hay versiones contrarias, ambas con fuentes sin nombre (Vozpópuli dice que se la plantea; El Español, que no). RTVE no hace comentarios."
+      ],
+      "date": "2026-12-04",
+      "topics": [
+        "derechos"
+      ],
+      "about": [
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "rtve",
+        "tve",
+        "television publica",
+        "presidente de rtve",
+        "jose pablo lopez",
+        "decreto",
+        "decreto ley",
+        "cesar",
+        "cese",
+        "destituir",
+        "echar",
+        "consejo de administracion"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: el futuro del presidente de RTVE, preguntas y respuestas",
+          "url": "https://maldita.es/desinfo/20261204/el-pp-cesara-al-presidente-de-rtve-con-un-decreto-ley-expres-por-su-situacion-financiera-y-reducira-consejeros/"
+        }
+      ]
+    },
+    {
+      "id": "videos-patriotas-sol-palma",
+      "claim": "Vídeos: tras ganar la derecha, desmantelan el campamento de migrantes de Sol y limpian Palma de manteros: «los patriotas están recuperando el país»",
+      "verdict": "falso",
+      "summary": "Ninguno es una medida de un Gobierno nuevo, que no existe: Feijóo no ha sido investido. El de Sol está creado o editado con IA, y el desalojo real de la acampada de Sol fue el 3 de noviembre, por vivienda. El de Palma es de una operación contra manteros de octubre. Otro que se sitúa en Madrid es de Ceuta, de septiembre.",
+      "facts": [
+        "Forman parte de una oleada de al menos 31 publicaciones en X, en ocho idiomas como mínimo y con más de 10 millones de visualizaciones, que presentan como nuevas políticas migratorias vídeos antiguos o sin relación con las elecciones.",
+        "Sol: el vídeo habla de un «campamento de migrantes» desmontado por el «presidente electo». La herramienta SynthID lo detecta como creado o editado con IA. La acampada que sí hubo en Sol era una protesta por la vivienda y se desalojó el 3 de noviembre, casi un mes antes del 29N.",
+        "Palma: es una operación policial contra la venta ambulante de octubre de 2026, en una ciudad gobernada por el PP desde 2023. Superó los 3 millones de visualizaciones.",
+        "El vídeo que dice estar grabado en Madrid «24 horas después de las elecciones» es de Ceuta, del 16 de septiembre: un traslado de argelinos a un CIE de la península antes de su expulsión."
+      ],
+      "realData": {
+        "value": "3 de noviembre de 2026",
+        "detail": "Fecha del desalojo real de la acampada por la vivienda de la Puerta del Sol, casi un mes antes de las elecciones. El vídeo de Palma es de octubre y el de «Madrid», de Ceuta el 16 de septiembre.",
+        "source": "https://maldita.es/investigaciones/20261204/videos-descontextualizados-inmigrantes-elecciones/"
+      },
+      "date": "2026-12-04",
+      "topics": [
+        "migracion",
+        "ia"
+      ],
+      "about": [
+        "PP",
+        "Vox",
+        "Migrantes"
+      ],
+      "keywords": [
+        "sol",
+        "puerta del sol",
+        "campamento",
+        "acampada",
+        "palma",
+        "mallorca",
+        "manteros",
+        "venta ambulante",
+        "patriotas",
+        "recuperando el pais",
+        "espana despierta",
+        "limpieza",
+        "migrantes",
+        "inmigrantes",
+        "presidente electo",
+        "deportaciones"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: vídeos fuera de contexto sobre migración tras el 29N",
+          "url": "https://maldita.es/investigaciones/20261204/videos-descontextualizados-inmigrantes-elecciones/"
         }
       ]
     }

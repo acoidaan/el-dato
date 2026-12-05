@@ -152,14 +152,15 @@
     },
     {
       "date": "2026-12-04",
-      "title": "Escrutinio general",
-      "text": "Las juntas electorales provinciales hacen el recuento oficial, con el voto de los residentes en el extranjero (CERA), del 4 al 7 de diciembre. Hasta entonces, los resultados son provisionales.",
+      "title": "Empieza el escrutinio general",
+      "text": "Las juntas electorales provinciales hacen el recuento oficial, con el voto de los residentes en el extranjero (CERA), hasta el 7 de diciembre. El voto exterior da al PSOE el último escaño de A Coruña, que era del BNG: PSOE 117 y BNG 2. Asturias sigue pendiente. PP y Vox siguen sumando 184.",
       "claims": [
         "actas-fotografiar",
-        "mayoria-pp-vox"
+        "mayoria-pp-vox",
+        "mapa-verdaderos-resultados-psoe",
+        "solo-vox-crece-votos"
       ],
-      "source": "https://www.newtral.es/webs-actas-elecciones-29n-recuento-ciudadano/20261129/",
-      "upcoming": true
+      "source": "https://www.democrata.es/elecciones-generales-espana/resultados-voto-cera-coruna-2026-psoe-arrebata-escano-bng/"
     },
     {
       "date": "2026-12-23",
