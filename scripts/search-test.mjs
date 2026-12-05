@@ -66,6 +66,11 @@ const CASES = [
   ['oscar puente sigue okupando el piso del ministerio', 'puente-atico-oficial-239', 1],
   ['en melilla pagaban 75 euros por votar al psoe', 'melilla-compra-votos-75-euros', 1],
   ['si hubieran votado los nietos ganaba sanchez', 'nietos-163000-ganado-psoe', 1],
+  ['me ha llegado un mapa con los resultados reales donde gana el psoe', 'mapa-verdaderos-resultados-psoe', 1],
+  ['vox es el unico que ha subido en votos', 'solo-vox-crece-votos', 1],
+  ['el pp va a echar al presidente de rtve por decreto', 'rtve-decreto-cese-presidente', 1],
+  ['han desmantelado el campamento de migrantes de sol', 'videos-patriotas-sol-palma', 1],
+  ['el psoe ha ganado un escaño con el voto cera', 'mayoria-pp-vox', 3],
 ];
 
 let failed = 0;
