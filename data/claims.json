@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -1390,7 +1390,7 @@
       "id": "mayoria-pp-vox",
       "claim": "PP y Vox tienen mayoría absoluta",
       "verdict": "cierto",
-      "summary": "Según el escrutinio provisional, el PP ganó con 132 escaños y el 32,53% de los votos, y Vox obtuvo 52. Juntos suman 184, por encima de los 176 de la mayoría absoluta. El voto exterior (CERA), que se cuenta en el escrutinio general, ha cambiado un escaño entre PSOE y BNG, pero no la mayoría.",
+      "summary": "Según el escrutinio provisional, el PP ganó con 132 escaños y el 32,53% de los votos, y Vox obtuvo 52. Juntos suman 184, por encima de los 176 de la mayoría absoluta. El voto exterior (CERA), contado en el escrutinio general, ha cambiado un escaño entre PSOE y BNG en A Coruña y ha dejado igual Asturias, pero no cambia la mayoría.",
       "facts": [
         "El PSOE quedó segundo con el 28,87%. La noche electoral tenía 116 escaños; con el voto exterior suma 117, porque en A Coruña gana el último escaño, que era del BNG (que baja de 3 a 2).",
         "El PP saca cinco escaños menos que en 2023; Vox, 19 más.",
@@ -1398,7 +1398,8 @@
         "Los 132 escaños del PP no incluyen los 2 de UPN-PP, la coalición con la que se presenta en Navarra.",
         "Siguen siendo datos provisionales hasta que las juntas provinciales cierren el escrutinio general (plazo hasta el 7 de diciembre) y se proclame a los electos.",
         "A Coruña: en el voto exterior el PSOE sacó 4.635 votos y el BNG 1.580. Esa diferencia de 3.055 votos supera los 1.619 con los que el BNG había ganado el escaño el 29N.",
-        "A 5 de diciembre seguía pendiente Asturias, donde el séptimo escaño es del PSOE y Frente Amplio se queda a 122 votos, con 15.033 votos del extranjero por contar y reclamaciones por posibles errores en las actas. Las juntas provinciales tienen hasta el 7 de diciembre; después hay un día para reclamaciones y luego la proclamación de electos."
+        "Asturias: el voto exterior no cambia el reparto (PP 3, PSOE 3, Vox 1). En el CERA el PP sacó 4.902 votos, el PSOE 4.663, Vox 2.701 y Frente Amplio 904, así que el PSOE conserva el séptimo escaño, por el que Frente Amplio estaba a 122 votos. Frente Amplio dijo que revisaría actas de algunas mesas por posibles errores; a 5 de diciembre no constaba una reclamación formal.",
+        "Las juntas provinciales tienen hasta el 7 de diciembre para cerrar el escrutinio general; después hay plazo para reclamaciones y luego la proclamación de electos. Hasta entonces los datos siguen siendo provisionales."
       ],
       "date": "2026-11-30",
       "topics": [
@@ -1461,11 +1462,19 @@
         {
           "name": "Las Voces del Pueblo: escrutinio del voto CERA y Asturias a 122 votos",
           "url": "https://www.lasvocesdelpueblo.com/el-escrutinio-del-voto-cera-del-29n-confirma-el-vuelco-del-psoe-al-bng-en-la-coruna-y-deja-asturias-en-vilo-por-122-votos/"
+        },
+        {
+          "name": "Herqles: el voto exterior en Asturias, partido a partido",
+          "url": "https://herqles.com/2026/12/05/pp-gana-voto-exterior-asturias-frente-amplio/"
+        },
+        {
+          "name": "miGijón: el voto exterior mantiene el tercer escaño del PSOE en Asturias",
+          "url": "https://migijon.com/el-voto-exterior-da-la-puntilla-a-frente-ampliu-y-blinda-el-tercer-escano-del-psoe-en-asturias/"
         }
       ],
       "realData": {
         "value": "184 de 350",
-        "detail": "PP 132 + Vox 52. La mayoría absoluta está en 176. El voto exterior no cambia esta suma: el único escaño movido hasta el 5 de diciembre pasa del BNG al PSOE en A Coruña.",
+        "detail": "PP 132 + Vox 52. La mayoría absoluta está en 176. El voto exterior no cambia esta suma: el único escaño movido pasa del BNG al PSOE en A Coruña, y en Asturias el reparto sigue igual.",
         "source": "https://maldita.es/prebunking/20261130/datos-elecciones-29n/"
       }
     },
@@ -2773,7 +2782,7 @@
         "Melilla tiene antecedentes de irregularidades probadas en otras elecciones: la repetición de las generales de 1989, la condena por compra de votos por correo en las autonómicas de 2007 (a favor del PP) y la de 2008 (a dirigentes de CpM y del PSOE). Eso no prueba que haya pasado algo parecido en 2026.",
         "El caso judicial de compra de votos en Melilla que cita El Español es otro: afecta a Coalición por Melilla y a las elecciones de 2023, y sigue en instrucción.",
         "La última vez que el PSOE ganó en Melilla, en 1993, sacó el 48,79%, así que el 50,01% supera ese resultado. No hemos encontrado una serie completa que confirme que sea el mejor de su historia allí; lo documentado es que recupera el escaño después de 33 años.",
-        "El 3 y el 4 de diciembre, El Español publicó con fuentes anónimas que se pagaron votos a 75 euros y se repartieron papeletas; lo verificamos en una ficha aparte. El PP anuncia un escrito a la Junta Electoral y el Gobierno de Melilla quiere pedir que se repitan las elecciones."
+        "El 3 y el 4 de diciembre, El Español publicó con fuentes anónimas que se pagaron votos a 75 euros y se repartieron papeletas; lo verificamos en una ficha aparte. El 5 de diciembre la Junta Electoral de Zona admitió una reclamación-protesta del PP por «anomalías» sin detallar, y Vox pidió repetir la votación en cinco mesas. Ninguna de las dos menciona a Marruecos."
       ],
       "realData": {
         "value": "50,01%",
@@ -3659,12 +3668,14 @@
         "CpM no se presentó, pidió el voto para el PSOE y le cedió militantes como interventores y apoderados. Eso no es ilegal.",
         "El único dato documental del reportaje es que la línea de autobús C1 tuvo 1.283 viajeros el 29N, más del triple que la media de los tres domingos anteriores. Muestra que cruzó más gente, pero no prueba pagos ni traslados organizados. Votar viniendo de Nador es legal si se está inscrito en el censo de Melilla.",
         "La delegada del Gobierno, Sabrina Moh, que también es la secretaria general del PSOE de Melilla, niega cualquier incidencia. El PP registró dos reclamaciones en mesas concretas, anuncia un escrito a la Junta Electoral y no descarta denunciar. El Gobierno de Melilla (PP) quiere pedir que se repitan las elecciones.",
+        "5 de diciembre: tras el escrutinio general, la Junta Electoral de Zona de Melilla admitió una reclamación-protesta del PP sobre «anomalías» señaladas por sus interventores y apoderados (antes le había rechazado un escrito por presentarlo en un momento del procedimiento que no tocaba). El PP no ha detallado qué mesas ni qué hechos. Vox ha pedido a la misma Junta que anule la votación en al menos cinco mesas de los colegios León Solá y Juan Caro y que se repita. Admitir la protesta no significa dar por probadas las anomalías; la Junta aún no ha resuelto.",
+        "El voto exterior sumó en Melilla 154 votos al PSOE, 60 al PP y 20 a Vox, así que la ventaja del PSOE pasa a unos 4.776 votos.",
         "Para anular el escaño, el Tribunal Supremo tendría que ver probadas, mesa por mesa, irregularidades que afecten a más votos que la ventaja del PSOE. Una condena penal por compra de votos no cambia el escaño por sí sola: hace falta un recurso contencioso-electoral. En 1989 se repitió la votación en Melilla por irregularidades en varias mesas.",
         "Si aparece una denuncia, una investigación confirmada o una resolución de la Junta Electoral, la ficha se actualizará."
       ],
       "realData": {
         "value": "4.682 votos",
-        "detail": "Ventaja del PSOE sobre el PP en Melilla según el escrutinio provisional (19.990 frente a 15.308). Es lo que habría que demostrar que está afectado por irregularidades para que el Supremo pudiera ordenar repetir la votación. Sobre los 75 euros no hay ningún dato comprobable.",
+        "detail": "Ventaja del PSOE sobre el PP en Melilla el 29N (19.990 frente a 15.308); con el voto exterior, unos 4.776. Es lo que habría que demostrar que está afectado por irregularidades para que el Supremo pudiera ordenar repetir la votación. Sobre los 75 euros no hay ningún dato comprobable.",
         "source": "https://www.estrelladigital.es/espana/melilla-repetir-elecciones-29n-imbroda-junta-electoral-ley-anular-escano-4682-votos/20261204120000454609.html"
       },
       "date": "2026-12-03",
@@ -3719,6 +3730,14 @@
         {
           "name": "EFE vía Infobae: el PP irá a la Junta Electoral",
           "url": "https://www.infobae.com/espana/agencias/2026/12/04/el-pp-se-quejara-a-la-junta-electoral-por-anomalias-en-melilla-y-no-descarta-denunciar/"
+        },
+        {
+          "name": "El Faro de Melilla: el PP presenta una reclamación-protesta ante la JEZ",
+          "url": "https://elfarodemelilla.es/el-pp-presenta-una-reclamacion-protesta-ante-la-jez-tras-el-escrutinio-general-del-29n/"
+        },
+        {
+          "name": "Demócrata: Vox pide repetir el 29N en cinco mesas de Melilla",
+          "url": "https://www.democrata.es/elecciones-generales-espana/elecciones-melilla-cinco-mesas/"
         }
       ]
     },
@@ -3993,6 +4012,249 @@
         {
           "name": "Maldita: vídeos fuera de contexto sobre migración tras el 29N",
           "url": "https://maldita.es/investigaciones/20261204/videos-descontextualizados-inmigrantes-elecciones/"
+        }
+      ]
+    },
+    {
+      "id": "celebracion-colon-banderas-29n",
+      "claim": "Vídeo: miles de personas celebran en Colón la victoria de la derecha el 29N, solo con banderas de España",
+      "verdict": "falso",
+      "summary": "El vídeo no es de estas elecciones: se grabó el 10 de febrero de 2019 en la concentración de la plaza de Colón convocada por PP y Ciudadanos. Ya había circulado antes con otros textos, en 2020 y 2021.",
+      "facts": [
+        "Circula en un reel de Instagram que lo presenta como la celebración del triunfo de la derecha en las generales de 2026, con el texto «No EU flags, No Palestinian Flags».",
+        "Maldita comparó las imágenes con el vídeo de la concentración de Colón del 10 de febrero de 2019 y con la cobertura de RTVE de aquel día: es la misma grabación.",
+        "El mismo vídeo ya se había difundido como protesta contra los indultos del procés y como protesta contra la investidura de Pedro Sánchez, y Maldita lo desmintió entonces.",
+        "El vídeo no dice nada de los resultados: que PP y Vox suman mayoría absoluta es cierto (ver la ficha de resultados), pero estas imágenes no son de ninguna celebración del 29N."
+      ],
+      "realData": {
+        "value": "10 de febrero de 2019",
+        "detail": "Fecha real del vídeo: la concentración de la plaza de Colón convocada por PP y Ciudadanos, siete años antes de las elecciones del 29N.",
+        "source": "https://maldita.es/desinfo/20261204/video-muestra-a-miles-de-personas-celebrando-la-victoria-de-la-derecha-solo-con-banderas-de-espana/"
+      },
+      "date": "2026-12-04",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "colon",
+        "plaza de colon",
+        "celebracion",
+        "celebrando",
+        "victoria",
+        "victoria de la derecha",
+        "banderas",
+        "banderas de espana",
+        "sin banderas europeas",
+        "palestina",
+        "miles de personas",
+        "manifestacion",
+        "2019",
+        "fiesta"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: el vídeo es de la concentración de Colón de 2019",
+          "url": "https://maldita.es/desinfo/20261204/video-muestra-a-miles-de-personas-celebrando-la-victoria-de-la-derecha-solo-con-banderas-de-espana/"
+        }
+      ]
+    },
+    {
+      "id": "atentado-falso-sanchez",
+      "claim": "El PSOE prepara un atentado falso contra Pedro Sánchez antes del 29N para ganar las elecciones",
+      "verdict": "sin-pruebas",
+      "summary": "Durante semanas circuló en X, presentado como algo seguro, que el PSOE iba a simular un atentado contra Sánchez (o contra Begoña Gómez) días antes de votar. No se aportó ninguna prueba y no ocurrió: las elecciones se celebraron el 29 de noviembre sin ningún ataque.",
+      "facts": [
+        "Las publicaciones empezaron después de que Sánchez convocara las elecciones el 5 de octubre. Algunas decían que sería «la semana que viene»; una cuenta lo publicó siete veces. Se difundió con la etiqueta #AtentadoFake.",
+        "La comparación más repetida era con el intento de asesinato de Donald Trump en 2024, acompañada de imágenes de Sánchez en esa escena. Llevan la marca SynthID, que indica que están creadas o editadas con IA.",
+        "Se usó como «prueba» el cierre de la Puerta del Sol por una falsa alerta de bomba, según informó Telemadrid. Otros hablaban de una «desgracia» en el metro de Madrid.",
+        "También se relacionó con la muerte de Maricarmen, una mujer de 87 años desahuciada en Madrid el 23 de septiembre, a la que llamaban «otro mártir».",
+        "Ni el atentado ni ninguno de los hechos anunciados ocurrió antes de la votación."
+      ],
+      "date": "2026-12-04",
+      "topics": [
+        "proceso",
+        "ia"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "atentado",
+        "atentado falso",
+        "falso atentado",
+        "atentadofake",
+        "montaje",
+        "autoatentado",
+        "sanchez",
+        "begona",
+        "trump",
+        "martir",
+        "metro",
+        "sol",
+        "alerta de bomba",
+        "bandera falsa"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: las teorías sobre un atentado falso contra Sánchez",
+          "url": "https://maldita.es/desinfo/20261204/teorias-atentado-falso-pedro-sanchez-elecciones/"
+        }
+      ],
+      "realData": {
+        "value": "Ningún atentado",
+        "detail": "Las elecciones se celebraron el 29 de noviembre sin ningún ataque contra Sánchez ni contra Begoña Gómez. Las imágenes de Sánchez en la escena del atentado contra Trump están hechas o editadas con IA, y el cierre de Sol fue por una falsa alerta de bomba.",
+        "source": "https://maldita.es/desinfo/20261204/teorias-atentado-falso-pedro-sanchez-elecciones/"
+      }
+    },
+    {
+      "id": "ayuso-concierto-audio-manipulado",
+      "claim": "Vídeo: el público de un concierto corea insultos contra Ayuso («Ayuso, facha», «borracha»)",
+      "verdict": "falso",
+      "summary": "El audio está manipulado. El vídeo original es de un concierto del cantante Cielbleu en la sala La Cigale de París el 27 de noviembre de 2026, y el público canta una canción del artista, en francés. La sala confirmó que no se mencionó a Ayuso.",
+      "facts": [
+        "Circulan varias versiones en X, alguna con la etiqueta #LaBorrachaDeChamberí.",
+        "Otros vídeos del mismo concierto, grabados por asistentes, muestran que el público cantaba una canción del propio Cielbleu.",
+        "La sala La Cigale dijo a Maldita que el cantante no habló de Ayuso durante el concierto.",
+        "Los vídeos que circulan llevan la marca de InShot, una aplicación de edición de vídeo para el móvil, que no aparece en las grabaciones originales.",
+        "Newtral llegó a la misma conclusión: el audio está manipulado."
+      ],
+      "realData": {
+        "value": "27 de noviembre de 2026, París",
+        "detail": "Concierto de Cielbleu en la sala La Cigale. El público canta en francés una canción del artista; no hay ningún cántico sobre Ayuso.",
+        "source": "https://maldita.es/desinfo/20261204/video-de-una-sala-de-conciertos-coreando-ayuso-facha-putisima-borracha/"
+      },
+      "date": "2026-12-04",
+      "topics": [
+        "ia"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "ayuso",
+        "concierto",
+        "corean",
+        "cantan",
+        "facha",
+        "borracha",
+        "la borracha de chamberi",
+        "sala",
+        "paris",
+        "cielbleu",
+        "audio",
+        "audio falso",
+        "insultos",
+        "publico"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: el audio del vídeo del concierto está manipulado",
+          "url": "https://maldita.es/desinfo/20261204/video-de-una-sala-de-conciertos-coreando-ayuso-facha-putisima-borracha/"
+        },
+        {
+          "name": "Newtral: el audio del vídeo está manipulado",
+          "url": "https://www.newtral.es/audio-ayuso-facha-borracha/20261205/"
+        }
+      ]
+    },
+    {
+      "id": "mapas-voto-por-grupos-29n",
+      "claim": "Este mapa muestra cómo votaron los jóvenes (y otros grupos) el 29N: si solo votaran ellos, ganaría tal partido",
+      "verdict": "contexto",
+      "summary": "Los mapas de Ateneo del Dato y de El País que circulan no son resultados: son estimaciones. El voto es secreto y nadie sabe cuánto votó cada grupo. Se calculan con una encuesta del CIS hecha en octubre, antes de las elecciones, aplicada a los resultados reales, y en los grupos pequeños el margen de error es grande.",
+      "facts": [
+        "Ateneo del Dato pinta, provincia a provincia, el partido más votado por cada grupo (por ejemplo, jóvenes de 18 a 24 años). Para eso aplica a cada provincia cómo vota ese grupo en el conjunto de España, lo que puede deformar los resultados locales.",
+        "El País hace un ejercicio parecido por comunidades autónomas, pero ajusta las cifras al resultado real de cada comunidad. Usa casi 36.000 entrevistas de personas que dijeron a quién iban a votar.",
+        "Los dos parten de la encuesta preelectoral del CIS, con trabajo de campo del 7 al 30 de octubre, y no de datos posteriores a la votación.",
+        "Cuanto más pequeño es el grupo, más error. El mapa de los jóvenes de 18 a 24 años se basa en 2.752 entrevistas; el de militares y policías, en 553. Los grupos con más entrevistas son trabajadores (28.429), hombres (23.316) y mujeres (21.758)."
+      ],
+      "realData": {
+        "value": "45.074 entrevistas",
+        "detail": "Tamaño de la encuesta preelectoral del CIS (7-30 de octubre) en la que se basan los mapas; para los jóvenes de 18 a 24 años son 2.752. Son estimaciones previas a la votación, no un recuento del voto por grupos, que no existe porque el voto es secreto.",
+        "source": "https://maldita.es/desinfo/20261203/un-mapa-del-ateneo-del-dato-muestra-como-habrian-sido-los-resultados-de-las-elecciones-si-solo-hubieran-votado-distintos-sectores-poblacionales"
+      },
+      "date": "2026-12-03",
+      "topics": [
+        "resultados",
+        "encuestas"
+      ],
+      "about": [
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "mapa",
+        "jovenes",
+        "voto joven",
+        "como votaron",
+        "si solo votaran",
+        "mujeres",
+        "hombres",
+        "grupos",
+        "sectores",
+        "ateneo del dato",
+        "el pais",
+        "cis",
+        "estimacion",
+        "militares",
+        "policias",
+        "edad",
+        "menores de 25"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: los mapas del voto por grupos son estimaciones",
+          "url": "https://maldita.es/desinfo/20261203/un-mapa-del-ateneo-del-dato-muestra-como-habrian-sido-los-resultados-de-las-elecciones-si-solo-hubieran-votado-distintos-sectores-poblacionales"
+        }
+      ]
+    },
+    {
+      "id": "abascal-vicepresidencia-trabajo",
+      "claim": "Última hora de El País: Abascal exige una vicepresidencia y el Ministerio de Trabajo para apoyar la investidura de Feijóo",
+      "verdict": "falso",
+      "summary": "La alerta imita el formato de El País, pero sale de una cuenta de X que se presenta como parodia. El País no lo ha publicado y, a 2 de diciembre, ningún medio ni agencia recogía esa exigencia. Abascal no ha dicho si Vox entrará en el Gobierno ni con qué condiciones.",
+      "facts": [
+        "La verificación es de InfoVeritas, dentro de la alianza Comprobado: localizó el origen en una cuenta satírica que publica a menudo «últimas horas» inventadas.",
+        "Abascal solo ha dicho que hay «muchas fórmulas posibles». Según La Razón, Vox dice que su prioridad en la negociación es el programa (la «prioridad nacional», inmigración, bajada de impuestos, desregulación) antes que los cargos.",
+        "Lo que sí hay: El Debate publicó el 5 de diciembre, con fuentes sin nombre, que el PP ofrecería a Vox cuatro ministerios (Cultura, Agricultura, Familia y Defensa) y una vicepresidencia para Abascal. Ninguno de los dos partidos lo ha confirmado ni desmentido, y no incluye el Ministerio de Trabajo ni es una exigencia de Vox.",
+        "PP y Vox han acordado formar un equipo negociador reducido. Las Cortes se constituyen el 23 de diciembre."
+      ],
+      "date": "2026-12-05",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "Vox",
+        "PP"
+      ],
+      "keywords": [
+        "abascal",
+        "vicepresidencia",
+        "vicepresidente",
+        "ministerio de trabajo",
+        "ministerios",
+        "exige",
+        "investidura",
+        "feijoo",
+        "pacto",
+        "negociacion",
+        "gobierno de coalicion",
+        "el pais",
+        "ultima hora",
+        "parodia",
+        "cuatro ministerios"
+      ],
+      "sources": [
+        {
+          "name": "InfoVeritas (Comprobado): Abascal no ha exigido una vicepresidencia y Trabajo",
+          "url": "https://info-veritas.com/desinformacion-abascal-no-exigido-vicepresidencia-ministerio-trabajo-para-apoyar-investidura/"
+        },
+        {
+          "name": "El Debate: el PP ofrecería a Vox cuatro ministerios y una vicepresidencia",
+          "url": "https://www.eldebate.com/espana/20261205/pp-ofrece-vox-cuatro-ministerios-abascal-ocuparia-vicepresidencia-nuevo-gobierno_488668.html"
         }
       ]
     }

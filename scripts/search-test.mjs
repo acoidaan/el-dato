@@ -71,6 +71,12 @@ const CASES = [
   ['el pp va a echar al presidente de rtve por decreto', 'rtve-decreto-cese-presidente', 1],
   ['han desmantelado el campamento de migrantes de sol', 'videos-patriotas-sol-palma', 1],
   ['el psoe ha ganado un escaño con el voto cera', 'mayoria-pp-vox', 3],
+  ['el video de la gente celebrando en colon con banderas de españa', 'celebracion-colon-banderas-29n', 1],
+  ['iban a hacer un atentado falso a sanchez antes de las elecciones', 'atentado-falso-sanchez', 1],
+  ['el concierto donde cantan ayuso borracha', 'ayuso-concierto-audio-manipulado', 1],
+  ['el mapa de lo que votaron los jovenes', 'mapas-voto-por-grupos-29n', 1],
+  ['abascal pide ser vicepresidente y el ministerio de trabajo', 'abascal-vicepresidencia-trabajo', 1],
+  ['al final que ha pasado en asturias con frente amplio', 'mayoria-pp-vox', 3],
 ];
 
 let failed = 0;
