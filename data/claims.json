@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -2768,7 +2768,7 @@
       "id": "melilla-marruecos-frontera",
       "claim": "Marruecos facilitó el cruce de votantes a Melilla, donde el PSOE logró un histórico 50%",
       "verdict": "contexto",
-      "summary": "El PSOE sacó el 50,01% en Melilla y recuperó el escaño por primera vez desde 1993. Que Marruecos facilitara el paso lo dice el presidente de Melilla, Juan José Imbroda (PP), autor de la frase «entraron, votaron y se fueron», y lo recogen medios citando fuentes sin nombre: más policía marroquí ordenando el tráfico y casi sin colas en la frontera. No hay datos oficiales de cruces ni ninguna denuncia, Interior niega que la policía tenga abierta una investigación, y cruzar la frontera para votar es legal para quien está inscrito en el censo de Melilla.",
+      "summary": "El PSOE sacó el 50,01% en Melilla y recuperó el escaño por primera vez desde 1993. Que Marruecos facilitara el paso lo dice el presidente de Melilla, Juan José Imbroda (PP), autor de la frase «entraron, votaron y se fueron», y lo recogen medios citando fuentes sin nombre: más policía marroquí ordenando el tráfico y casi sin colas en la frontera. No hay datos oficiales de cruces ni ninguna denuncia, la Junta Electoral de Melilla rechazó el 6 de diciembre las reclamaciones de PP y Vox, Interior niega que la policía tenga abierta una investigación, y cruzar la frontera para votar es legal para quien está inscrito en el censo de Melilla.",
       "facts": [
         "Resultado del 29N en Melilla: PSOE 19.990 votos (50,01%), PP 15.308 (38,29%) y Vox 3.681 (9,20%). En 2023 el PSOE sacó 6.943 votos (alrededor del 25%) y el PP 13.446 (49,16%).",
         "Coalición por Melilla, que en 2023 se presentó por separado, no se presentó esta vez y pidió el voto para el PSOE.",
@@ -2782,7 +2782,10 @@
         "Melilla tiene antecedentes de irregularidades probadas en otras elecciones: la repetición de las generales de 1989, la condena por compra de votos por correo en las autonómicas de 2007 (a favor del PP) y la de 2008 (a dirigentes de CpM y del PSOE). Eso no prueba que haya pasado algo parecido en 2026.",
         "El caso judicial de compra de votos en Melilla que cita El Español es otro: afecta a Coalición por Melilla y a las elecciones de 2023, y sigue en instrucción.",
         "La última vez que el PSOE ganó en Melilla, en 1993, sacó el 48,79%, así que el 50,01% supera ese resultado. No hemos encontrado una serie completa que confirme que sea el mejor de su historia allí; lo documentado es que recupera el escaño después de 33 años.",
-        "El 3 y el 4 de diciembre, El Español publicó con fuentes anónimas que se pagaron votos a 75 euros y se repartieron papeletas; lo verificamos en una ficha aparte. El 5 de diciembre la Junta Electoral de Zona admitió una reclamación-protesta del PP por «anomalías» sin detallar, y Vox pidió repetir la votación en cinco mesas. Ninguna de las dos menciona a Marruecos."
+        "El 3 y el 4 de diciembre, El Español publicó con fuentes anónimas que se pagaron votos a 75 euros y se repartieron papeletas; lo verificamos en una ficha aparte. El 5 de diciembre la Junta Electoral de Zona admitió una reclamación-protesta del PP por «anomalías» sin detallar, y Vox pidió repetir la votación en cinco mesas. Ninguna de las dos menciona a Marruecos.",
+        "6 de diciembre: Feijóo dijo en una conversación informal con periodistas en el Congreso que ni el resultado ni la participación en Melilla fueron «normales», que hubo mesas con un 98% de participación y que personas llegadas de Marruecos votaron «en masa» con la frontera «abierta», y pidió una investigación. No identificó esas mesas ni aportó datos; no hemos encontrado datos publicados de participación por mesa que permitan comprobar el 98%. La participación del conjunto de Melilla fue del 70,61%.",
+        "La portavoz del PP en el Congreso, Ester Muñoz, dijo en Telemadrid que las «primeras investigaciones» apuntan a personas con doble nacionalidad que cobran el ingreso mínimo vital y viven fuera de España. No precisó qué investigaciones ni aportó datos.",
+        "Ese mismo día la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por considerar insuficientes los datos aportados. La delegada del Gobierno y líder del PSOE en Melilla, Sabrina Moh, negó la compra de votos y acusó a PP y Vox de cuestionar el sistema cuando los resultados no les favorecen."
       ],
       "realData": {
         "value": "50,01%",
@@ -2811,7 +2814,14 @@
         "psoe melilla",
         "entraron votaron y se fueron",
         "injerencia",
-        "paguita"
+        "paguita",
+        "98%",
+        "feijoo melilla",
+        "investigacion",
+        "ester munoz",
+        "doble nacionalidad",
+        "ingreso minimo vital",
+        "imv"
       ],
       "sources": [
         {
@@ -2837,6 +2847,18 @@
         {
           "name": "El Faro de Melilla (editorial)",
           "url": "https://elfarodemelilla.es/un-sabado-inedito-en-la-frontera-por-la-falta-de-colas-para-entrar-a-melilla/"
+        },
+        {
+          "name": "Europa Press vía Infobae: Feijóo pide investigar Melilla",
+          "url": "https://www.infobae.com/espana/2026/12/06/feijoo-cuestiona-las-elecciones-en-melilla-y-pide-investigar-el-resultado-mientras-el-psoe-acusa-a-pp-y-vox-de-no-aceptar-la-derrota/"
+        },
+        {
+          "name": "Telecinco: Feijóo y las mesas con un 98% de participación",
+          "url": "https://www.telecinco.es/noticias/espana/20261206/alberto-nunez-feijoo-investigue-jornada-electoral-melilla-resultado-participacion_18_020907943.html"
+        },
+        {
+          "name": "El Debate: Ester Muñoz habla de «anomalía extraña»",
+          "url": "https://www.eldebate.com/espana/20261207/ester-munoz-duda-resultado-electoral-melilla-confia-investigaciones-anomalia-extrana_489267.html"
         }
       ]
     },
@@ -3660,7 +3682,7 @@
       "id": "melilla-compra-votos-75-euros",
       "claim": "En Melilla hubo reparto de papeletas en las puertas de los colegios, votos pagados a 75 euros y vehículos nodriza para llevar votantes desde la frontera, con investigados de Coalición por Melilla trabajando para el PSOE",
       "verdict": "sin-pruebas",
-      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. No consta ninguna denuncia por el 29N e Interior niega que la Policía o la Guardia Civil tengan abierta una investigación. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
+      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. Interior niega que la Policía o la Guardia Civil tengan abierta una investigación, y el 6 de diciembre la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por falta de datos suficientes y descartó repetir la votación. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
       "facts": [
         "La causa de 2023 existe: la Operación Santiago-Rusadir investiga a 51 personas por compra de votos por correo en las municipales de 2023, con informes de la UDEF en un juzgado de Melilla. Sigue en instrucción, sin juicio. Coalición por Melilla (CpM) está en una de sus seis piezas.",
         "El Español identifica por sus iniciales a uno de esos investigados, que aparece en una imagen del PSOE de Melilla agradeciendo su ayuda en la campaña. Que fueran «hasta tres», y que la policía los vigilara el día de la votación, solo lo dicen fuentes anónimas.",
@@ -3671,12 +3693,15 @@
         "5 de diciembre: tras el escrutinio general, la Junta Electoral de Zona de Melilla admitió una reclamación-protesta del PP sobre «anomalías» señaladas por sus interventores y apoderados (antes le había rechazado un escrito por presentarlo en un momento del procedimiento que no tocaba). El PP no ha detallado qué mesas ni qué hechos. Vox ha pedido a la misma Junta que anule la votación en al menos cinco mesas de los colegios León Solá y Juan Caro y que se repita. Admitir la protesta no significa dar por probadas las anomalías; la Junta aún no ha resuelto.",
         "El voto exterior sumó en Melilla 154 votos al PSOE, 60 al PP y 20 a Vox, así que la ventaja del PSOE pasa a unos 4.776 votos.",
         "Para anular el escaño, el Tribunal Supremo tendría que ver probadas, mesa por mesa, irregularidades que afecten a más votos que la ventaja del PSOE. Una condena penal por compra de votos no cambia el escaño por sí sola: hace falta un recurso contencioso-electoral. En 1989 se repitió la votación en Melilla por irregularidades en varias mesas.",
-        "Si aparece una denuncia, una investigación confirmada o una resolución de la Junta Electoral, la ficha se actualizará."
+        "6 de diciembre: la Junta Electoral de Zona de Melilla rechazó las reclamaciones de PP y Vox. Según EFE y Europa Press, consideró insuficientes los datos aportados para enviar el caso a la Fiscalía o repetir la votación, y dijo que anular mesas, como pedía Vox, excede lo que puede hacer en el escrutinio general. Si los partidos creen que hubo delitos, pueden llevarlos directamente a los tribunales.",
+        "La Junta explicó que solo cabría repetir la votación si, tras anular votos o mesas, el resultado quedara en duda, y que no es el caso con 4.781 votos de diferencia entre PSOE y PP tras el escrutinio general (20.149 frente a 15.368).",
+        "Vox argumentaba que en algunas mesas de los distritos 4 y 5 la participación se duplicó o triplicó y una candidatura pasó del 93% de los votos válidos, y que cinco votos anulados se contaron después para el PSOE. La Junta respondió que un voto vale cuando la intención del votante es clara aunque haya irregularidades. Una participación alta o un voto muy concentrado no prueban por sí solos un fraude.",
+        "El PP ha anunciado que recurrirá a la Junta Electoral Central y que no descarta ir a los tribunales para pedir que se repitan las elecciones. La ficha se actualizará con lo que resuelvan."
       ],
       "realData": {
-        "value": "4.682 votos",
-        "detail": "Ventaja del PSOE sobre el PP en Melilla el 29N (19.990 frente a 15.308); con el voto exterior, unos 4.776. Es lo que habría que demostrar que está afectado por irregularidades para que el Supremo pudiera ordenar repetir la votación. Sobre los 75 euros no hay ningún dato comprobable.",
-        "source": "https://www.estrelladigital.es/espana/melilla-repetir-elecciones-29n-imbroda-junta-electoral-ley-anular-escano-4682-votos/20261204120000454609.html"
+        "value": "4.781 votos",
+        "detail": "Ventaja del PSOE sobre el PP en Melilla tras el escrutinio general, con el voto exterior (20.149 frente a 15.368; la noche electoral era de 4.682). Es la cifra que la Junta Electoral tomó como referencia para descartar repetir la votación. Sobre los 75 euros no hay ningún dato comprobable.",
+        "source": "https://theobjective.com/espana/politica/2026-12-06/junta-electoral-tumba-denuncias-pp-vox-elecciones-melilla/"
       },
       "date": "2026-12-03",
       "topics": [
@@ -3708,7 +3733,14 @@
         "psoe melilla",
         "el espanol",
         "repetir elecciones",
-        "impugnar"
+        "impugnar",
+        "junta electoral",
+        "reclamacion",
+        "rechaza",
+        "repetir votacion",
+        "distrito 5",
+        "leon sola",
+        "juan caro"
       ],
       "sources": [
         {
@@ -3738,6 +3770,18 @@
         {
           "name": "Demócrata: Vox pide repetir el 29N en cinco mesas de Melilla",
           "url": "https://www.democrata.es/elecciones-generales-espana/elecciones-melilla-cinco-mesas/"
+        },
+        {
+          "name": "The Objective: la Junta Electoral rechaza las denuncias de PP y Vox en Melilla",
+          "url": "https://theobjective.com/espana/politica/2026-12-06/junta-electoral-tumba-denuncias-pp-vox-elecciones-melilla/"
+        },
+        {
+          "name": "Europa Press vía Infobae: la Junta descarta repetir las elecciones en Melilla",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/06/la-junta-electoral-de-zona-rechaza-las-reclamaciones-de-pp-y-vox-por-el-29n-y-descarta-repetir-las-elecciones-en-melilla/"
+        },
+        {
+          "name": "El Folio: qué pedía Vox en su reclamación",
+          "url": "https://elfolio.es/vox-pide-anular-elecciones-29n-melilla/"
         }
       ]
     },
@@ -4220,7 +4264,8 @@
         "La verificación es de InfoVeritas, dentro de la alianza Comprobado: localizó el origen en una cuenta satírica que publica a menudo «últimas horas» inventadas.",
         "Abascal solo ha dicho que hay «muchas fórmulas posibles». Según La Razón, Vox dice que su prioridad en la negociación es el programa (la «prioridad nacional», inmigración, bajada de impuestos, desregulación) antes que los cargos.",
         "Lo que sí hay: El Debate publicó el 5 de diciembre, con fuentes sin nombre, que el PP ofrecería a Vox cuatro ministerios (Cultura, Agricultura, Familia y Defensa) y una vicepresidencia para Abascal. Ninguno de los dos partidos lo ha confirmado ni desmentido, y no incluye el Ministerio de Trabajo ni es una exigencia de Vox.",
-        "PP y Vox han acordado formar un equipo negociador reducido. Las Cortes se constituyen el 23 de diciembre."
+        "PP y Vox han acordado formar un equipo negociador reducido. Las Cortes se constituyen el 23 de diciembre.",
+        "6 de diciembre, según EFE: Feijóo dijo que es «optimista» sobre cerrar un acuerdo programático con Vox antes del 23 de diciembre, habló de una coalición «bien fundamentada» y vio «muy difícil» que la investidura sea antes del 6 de enero. Ninguno de los dos ha dicho públicamente qué cargos tendría Vox."
       ],
       "date": "2026-12-05",
       "topics": [
@@ -4255,6 +4300,59 @@
         {
           "name": "El Debate: el PP ofrecería a Vox cuatro ministerios y una vicepresidencia",
           "url": "https://www.eldebate.com/espana/20261205/pp-ofrece-vox-cuatro-ministerios-abascal-ocuparia-vicepresidencia-nuevo-gobierno_488668.html"
+        },
+        {
+          "name": "EFE vía Cooperativa: PP y Vox esperan un acuerdo en diciembre e investidura en enero",
+          "url": "https://www.cooperativa.cl/noticias/mundo/espana/espana-pp-y-vox-esperan-un-acuerdo-en-diciembre-e-investidura-en-enero/2026-12-06/173141.html"
+        }
+      ]
+    },
+    {
+      "id": "feijoo-14-millones-votos",
+      "claim": "Feijóo: «14 millones de votos» han pedido un cambio político",
+      "verdict": "cierto",
+      "summary": "La cifra es correcta redondeando: PP, Vox y UPN-PP (la coalición del PP en Navarra) suman unos 13,9 millones de votos según el escrutinio provisional, antes de añadir el voto exterior. Que esos votantes «quieran un cambio» es una interpretación política, no un dato. En porcentaje, esos votos son algo menos de la mitad del total.",
+      "facts": [
+        "Lo dijo el 6 de diciembre en el Congreso, durante los actos del Día de la Constitución, al defender una coalición con Vox, según EFE.",
+        "Escrutinio provisional del 29N: PP 9.203.551 votos (32,53%), Vox 4.555.225 (16,10%) y UPN-PP 118.540 (0,41%). Suman 13.877.316, el 49,04% de los votos.",
+        "Estas cifras todavía no incluyen el voto de los residentes en el extranjero (CERA), que se suma en el escrutinio general.",
+        "Sin UPN-PP, PP y Vox suman 13.758.776 votos (48,63%). En escaños, PP y Vox tienen 184 de 350.",
+        "El resto de los votos válidos se reparte entre las demás candidaturas, con el PSOE (8.168.941 votos, 28,87%) y Frente Amplio (1.434.767, 5,07%) a la cabeza, y el voto en blanco (1,26%)."
+      ],
+      "realData": {
+        "value": "13,9 millones",
+        "detail": "Votos de PP (9.203.551), Vox (4.555.225) y UPN-PP (118.540) en el escrutinio provisional del 29N: 13.877.316, el 49,04% de los votos. Falta sumar el voto exterior.",
+        "source": "https://www.datosclaros.es/resultados-29n-congreso-escanos-participacion/"
+      },
+      "date": "2026-12-06",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "14 millones",
+        "catorce millones",
+        "votos",
+        "feijoo",
+        "cambio politico",
+        "quieren cambio",
+        "coalicion",
+        "pp y vox",
+        "cuantos votos",
+        "mitad",
+        "mayoria social"
+      ],
+      "sources": [
+        {
+          "name": "EFE vía Cooperativa: Feijóo y los «14 millones de votos»",
+          "url": "https://www.cooperativa.cl/noticias/mundo/espana/espana-pp-y-vox-esperan-un-acuerdo-en-diciembre-e-investidura-en-enero/2026-12-06/173141.html"
+        },
+        {
+          "name": "DatosClaros: votos, escaños y participación",
+          "url": "https://www.datosclaros.es/resultados-29n-congreso-escanos-participacion/"
         }
       ]
     }

@@ -77,6 +77,9 @@ const CASES = [
   ['el mapa de lo que votaron los jovenes', 'mapas-voto-por-grupos-29n', 1],
   ['abascal pide ser vicepresidente y el ministerio de trabajo', 'abascal-vicepresidencia-trabajo', 1],
   ['al final que ha pasado en asturias con frente amplio', 'mayoria-pp-vox', 3],
+  ['feijoo dice que hay 14 millones de votos que quieren cambio', 'feijoo-14-millones-votos', 1],
+  ['la junta electoral de melilla ha rechazado repetir las elecciones', 'melilla-compra-votos-75-euros', 2],
+  ['feijoo dice que en melilla hubo mesas con el 98% de participacion', 'melilla-marruecos-frontera', 2],
 ];
 
 let failed = 0;
