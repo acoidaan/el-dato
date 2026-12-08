@@ -80,6 +80,8 @@ const CASES = [
   ['feijoo dice que hay 14 millones de votos que quieren cambio', 'feijoo-14-millones-votos', 1],
   ['la junta electoral de melilla ha rechazado repetir las elecciones', 'melilla-compra-votos-75-euros', 2],
   ['feijoo dice que en melilla hubo mesas con el 98% de participacion', 'melilla-marruecos-frontera', 2],
+  ['sanchez le deja a feijoo un agujero de 109000 millones en la seguridad social', 'seguridad-social-agujero-109000', 1],
+  ['pp y vox van a recurrir lo de melilla a la junta electoral central', 'melilla-compra-votos-75-euros', 2],
 ];
 
 let failed = 0;

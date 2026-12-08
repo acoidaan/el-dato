@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -3312,7 +3312,8 @@
         "Maldita encontró el mismo momento grabado por la Cadena SER y por RTVE el 18 de septiembre: migrantes llevados desde las playas del Trampolín y Benítez a campamentos montados en el puerto, con unas 1.700 plazas. Habían entrado en Ceuta el 30 y 31 de julio.",
         "Sí hubo una operación policial en el campamento de Los Rosales el 1 de diciembre, pero no es lo que sale en el vídeo. Según la Policía Nacional, llevó a esas personas al Centro de Atención Temporal de Extranjeros para revisar sus solicitudes de asilo; a quienes la tenían denegada se les aplicó la ley y el resto volvió al centro.",
         "No es el único: Maldita ha revisado al menos ocho vídeos de Ceuta que circulan como si fueran «deportaciones» tras el 29N («63 argelinos deportados», tanquetas en la playa, el desmantelamiento de un asentamiento, una excavadora retirando tiendas…). Todos se grabaron entre septiembre y octubre de 2026, durante los traslados y desalojos que siguieron a la entrada de finales de julio.",
-        "Maldita contó el 3 de diciembre 31 publicaciones en X con estos vídeos fuera de contexto, en al menos ocho idiomas y con más de 10 millones de visualizaciones. Las operaciones policiales de los días 1 y 2 de diciembre en Los Rosales y Loma Colmenar las hizo el Gobierno en funciones de Sánchez."
+        "Maldita contó el 3 de diciembre 31 publicaciones en X con estos vídeos fuera de contexto, en al menos ocho idiomas y con más de 10 millones de visualizaciones. Las operaciones policiales de los días 1 y 2 de diciembre en Los Rosales y Loma Colmenar las hizo el Gobierno en funciones de Sánchez.",
+        "EFE Verifica y Verificat llegan a lo mismo. EFE localizó otro de los vídeos, el de una excavadora con el mensaje en alemán «España, Ceuta. El fin del comunismo» y más de 300.000 visualizaciones: es del desalojo de la playa de Benítez en septiembre. Verificat recuerda que para expulsar a un solicitante de asilo primero tiene que denegarse su solicitud, un trámite que puede tardar hasta seis meses."
       ],
       "realData": {
         "value": "18 de septiembre de 2026",
@@ -3361,6 +3362,14 @@
         {
           "name": "Maldita: así circulan los vídeos sacados de contexto",
           "url": "https://maldita.es/investigaciones/20261204/videos-descontextualizados-inmigrantes-elecciones/"
+        },
+        {
+          "name": "Verificat: no han comenzado «expulsiones masivas»",
+          "url": "https://www.verificat.cat/es/expulsiones-migrantes-ceuta-manipulacion/"
+        },
+        {
+          "name": "EFE Verifica vía Infobae: el resultado electoral, munición para desinformar sobre inmigración",
+          "url": "https://www.infobae.com/america/agencias/2026/12/04/el-resultado-de-las-elecciones-en-espana-municion-para-desinformar-sobre-inmigracion/"
         }
       ]
     },
@@ -3682,7 +3691,7 @@
       "id": "melilla-compra-votos-75-euros",
       "claim": "En Melilla hubo reparto de papeletas en las puertas de los colegios, votos pagados a 75 euros y vehículos nodriza para llevar votantes desde la frontera, con investigados de Coalición por Melilla trabajando para el PSOE",
       "verdict": "sin-pruebas",
-      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. Interior niega que la Policía o la Guardia Civil tengan abierta una investigación, y el 6 de diciembre la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por falta de datos suficientes y descartó repetir la votación. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
+      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. Interior niega que la Policía o la Guardia Civil tengan abierta una investigación, y el 6 de diciembre la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por falta de datos suficientes y descartó repetir la votación; PP y Vox han anunciado que recurrirán a la Junta Electoral Central. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
       "facts": [
         "La causa de 2023 existe: la Operación Santiago-Rusadir investiga a 51 personas por compra de votos por correo en las municipales de 2023, con informes de la UDEF en un juzgado de Melilla. Sigue en instrucción, sin juicio. Coalición por Melilla (CpM) está en una de sus seis piezas.",
         "El Español identifica por sus iniciales a uno de esos investigados, que aparece en una imagen del PSOE de Melilla agradeciendo su ayuda en la campaña. Que fueran «hasta tres», y que la policía los vigilara el día de la votación, solo lo dicen fuentes anónimas.",
@@ -3696,7 +3705,7 @@
         "6 de diciembre: la Junta Electoral de Zona de Melilla rechazó las reclamaciones de PP y Vox. Según EFE y Europa Press, consideró insuficientes los datos aportados para enviar el caso a la Fiscalía o repetir la votación, y dijo que anular mesas, como pedía Vox, excede lo que puede hacer en el escrutinio general. Si los partidos creen que hubo delitos, pueden llevarlos directamente a los tribunales.",
         "La Junta explicó que solo cabría repetir la votación si, tras anular votos o mesas, el resultado quedara en duda, y que no es el caso con 4.781 votos de diferencia entre PSOE y PP tras el escrutinio general (20.149 frente a 15.368).",
         "Vox argumentaba que en algunas mesas de los distritos 4 y 5 la participación se duplicó o triplicó y una candidatura pasó del 93% de los votos válidos, y que cinco votos anulados se contaron después para el PSOE. La Junta respondió que un voto vale cuando la intención del votante es clara aunque haya irregularidades. Una participación alta o un voto muy concentrado no prueban por sí solos un fraude.",
-        "El PP ha anunciado que recurrirá a la Junta Electoral Central y que no descarta ir a los tribunales para pedir que se repitan las elecciones. La ficha se actualizará con lo que resuelvan."
+        "7 de diciembre: PP y Vox anunciaron en notas de prensa idénticas que impugnarán ante la Junta Electoral Central el resultado de Melilla, «sin perjuicio de estimar otras vías», y que promoverán al inicio de la legislatura una comisión de investigación en el Congreso sobre el censo, el voto exterior y la adquisición de la nacionalidad. No aportaron datos nuevos sobre los pagos ni sobre las mesas. La ficha se actualizará con lo que resuelva la Junta Electoral Central."
       ],
       "realData": {
         "value": "4.781 votos",
@@ -3740,7 +3749,10 @@
         "repetir votacion",
         "distrito 5",
         "leon sola",
-        "juan caro"
+        "juan caro",
+        "junta electoral central",
+        "jec",
+        "comision de investigacion"
       ],
       "sources": [
         {
@@ -3782,6 +3794,10 @@
         {
           "name": "El Folio: qué pedía Vox en su reclamación",
           "url": "https://elfolio.es/vox-pide-anular-elecciones-29n-melilla/"
+        },
+        {
+          "name": "elDiario.es/EFE: PP y Vox impugnarán Melilla ante la JEC",
+          "url": "https://www.eldiario.es/politica/pp-vox-impugnaran-jec-elecciones-melilla-gano-psoe_1_13720728.html"
         }
       ]
     },
@@ -4017,7 +4033,8 @@
         "Forman parte de una oleada de al menos 31 publicaciones en X, en ocho idiomas como mínimo y con más de 10 millones de visualizaciones, que presentan como nuevas políticas migratorias vídeos antiguos o sin relación con las elecciones.",
         "Sol: el vídeo habla de un «campamento de migrantes» desmontado por el «presidente electo». La herramienta SynthID lo detecta como creado o editado con IA. La acampada que sí hubo en Sol era una protesta por la vivienda y se desalojó el 3 de noviembre, casi un mes antes del 29N.",
         "Palma: es una operación policial contra la venta ambulante de octubre de 2026, en una ciudad gobernada por el PP desde 2023. Superó los 3 millones de visualizaciones.",
-        "El vídeo que dice estar grabado en Madrid «24 horas después de las elecciones» es de Ceuta, del 16 de septiembre: un traslado de argelinos a un CIE de la península antes de su expulsión."
+        "El vídeo que dice estar grabado en Madrid «24 horas después de las elecciones» es de Ceuta, del 16 de septiembre: un traslado de argelinos a un CIE de la península antes de su expulsión.",
+        "EFE Verifica añade que en el vídeo de Palma no son vecinos los que ayudan a la Policía, como dicen algunos mensajes, sino agentes de paisano, según la Policía Municipal. Una de las primeras cuentas en difundirlo, RadioGenoa, está señalada por el Observatorio Europeo de Medios Digitales (EDMO) por difundir desinformación contra minorías."
       ],
       "realData": {
         "value": "3 de noviembre de 2026",
@@ -4050,12 +4067,17 @@
         "migrantes",
         "inmigrantes",
         "presidente electo",
-        "deportaciones"
+        "deportaciones",
+        "vecinos ayudan a la policia"
       ],
       "sources": [
         {
           "name": "Maldita: vídeos fuera de contexto sobre migración tras el 29N",
           "url": "https://maldita.es/investigaciones/20261204/videos-descontextualizados-inmigrantes-elecciones/"
+        },
+        {
+          "name": "EFE Verifica vía Infobae: el resultado electoral, munición para desinformar sobre inmigración",
+          "url": "https://www.infobae.com/america/agencias/2026/12/04/el-resultado-de-las-elecciones-en-espana-municion-para-desinformar-sobre-inmigracion/"
         }
       ]
     },
@@ -4353,6 +4375,79 @@
         {
           "name": "DatosClaros: votos, escaños y participación",
           "url": "https://www.datosclaros.es/resultados-29n-congreso-escanos-participacion/"
+        }
+      ]
+    },
+    {
+      "id": "seguridad-social-agujero-109000",
+      "claim": "Sánchez deja a Feijóo un agujero de casi 109.000 millones en la Seguridad Social y una hucha de las pensiones que no llegó a los 25.000 millones",
+      "verdict": "contexto",
+      "summary": "La cifra sale de datos oficiales, pero no es un agujero nuevo ni un déficit de un año: es lo que ha crecido la deuda de la Seguridad Social con el propio Estado, que le presta dinero cada año para pagar pensiones, desde junio de 2018. Esos préstamos se retomaron en 2017, antes de que gobernara Sánchez, y el Tribunal de Cuentas cree que no se van a devolver. Lo del Fondo de Reserva es cierto: la ministra prometió superar los 25.000 millones y el último saldo publicado es de 15.267.",
+      "facts": [
+        "Lo publicó NoticiasTrabajo el 3 de diciembre y Maldita lo tiene como caso abierto en su Buloteca desde el 4 de diciembre, todavía sin veredicto.",
+        "El cálculo: la Seguridad Social debía al Estado 27.387 millones cuando Sánchez llegó a la Moncloa, a principios de junio de 2018, y 136.176 millones en el último dato del Banco de España. La diferencia son 108.789 millones.",
+        "Según el Tribunal de Cuentas, de esa deuda 17.169 millones son préstamos de 1992 a 1999 y 109.002 millones se pidieron entre 2017 y 2024. El Estado concede los préstamos sin intereses a la Tesorería General de la Seguridad Social para cubrir el desfase entre ingresos y gastos.",
+        "El Pacto de Toledo pidió en 2020 dejar de financiar así la Seguridad Social antes de que acabara 2023, pero hubo préstamos en 2024, 2025 y 2026. El 20 de octubre de 2026 el Consejo de Ministros aprobó otro de hasta 10.003,8 millones, que llevaría la deuda a unos 146.000 millones.",
+        "El Tribunal de Cuentas llama a los préstamos «mecanismo de financiación inadecuado» y dice que no parece que se vayan a devolver: la Seguridad Social no tiene capacidad para hacerlo y el Estado no ha mostrado intención de reclamarlos, así que en la práctica funcionan como transferencias. Propone sustituirlos por transferencias en los Presupuestos.",
+        "Además de los préstamos, el Estado transfiere dinero a la Seguridad Social: 45.616 millones de enero a octubre de 2026. Con esas transferencias, las cuentas del sistema tenían superávit a octubre (lo explicamos en la ficha del «agujero de 20.000 millones»).",
+        "Fondo de Reserva: en enero de 2024 la ministra Elma Saiz anunció en el Congreso que superaría los 25.000 millones al final de la legislatura. El último saldo oficial, a 31 de marzo de 2026, es de 15.267 millones; el Gobierno prevé cerrar 2026 en torno a 20.000 y ese dinero no se podrá usar hasta 2033."
+      ],
+      "realData": {
+        "value": "136.176 millones de deuda con el Estado (108.789 más que en junio de 2018)",
+        "detail": "Deuda de la Seguridad Social con el Estado según el Banco de España, frente a 27.387 millones en junio de 2018. Es deuda por préstamos del Estado acumulada desde 1992, no un déficit anual. Fondo de Reserva: 15.267 millones a 31 de marzo de 2026, frente a los 25.000 prometidos.",
+        "source": "https://www.noticiastrabajo.es/economia/pensiones/un-agujero-de-casi-109000-millones-en-la-seguridad-social-y-una-hucha-que-no-llego-a-los-25000-millones-son-la-herencia-que-sanchez-deja-a-feijoo-en-las-pensiones/"
+      },
+      "date": "2026-12-03",
+      "topics": [
+        "pensiones",
+        "economia"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "seguridad social",
+        "agujero",
+        "109.000 millones",
+        "109000",
+        "deuda",
+        "prestamos",
+        "prestamos del estado",
+        "herencia",
+        "feijoo",
+        "hucha de las pensiones",
+        "fondo de reserva",
+        "25.000 millones",
+        "136.176",
+        "tribunal de cuentas",
+        "pacto de toledo",
+        "pensiones",
+        "quiebra"
+      ],
+      "sources": [
+        {
+          "name": "NoticiasTrabajo (la noticia original)",
+          "url": "https://www.noticiastrabajo.es/economia/pensiones/un-agujero-de-casi-109000-millones-en-la-seguridad-social-y-una-hucha-que-no-llego-a-los-25000-millones-son-la-herencia-que-sanchez-deja-a-feijoo-en-las-pensiones/"
+        },
+        {
+          "name": "Maldita Buloteca: caso abierto",
+          "url": "https://maldita.es/buloteca/claim/pedro-sanchez-deja-un-agujero-de-casi-109-000-millones-en-la-seguridad-social"
+        },
+        {
+          "name": "Infobae: el Tribunal de Cuentas y los préstamos a la Seguridad Social",
+          "url": "https://www.infobae.com/espana/2026/06/26/el-gobierno-incumple-las-reglas-y-sigue-pagando-las-pensiones-con-prestamos-la-deuda-de-la-seguridad-social-supera-los-126000-millones/"
+        },
+        {
+          "name": "El Debate: la deuda de la Seguridad Social según el Banco de España",
+          "url": "https://www.eldebate.com/economia/20260917/deuda-seguridad-social-dispara-casi-8-ultimo-ano_459775.html"
+        },
+        {
+          "name": "Malagaes: el Fondo de Reserva",
+          "url": "https://www.malagaes.com/la-seguridad-social-que-hereda-feijoo-una-deuda-de-136-176-millones-y-una-hucha-de-las-pensiones-lejos-de-los-25-000-millones-prometidos/"
+        },
+        {
+          "name": "Seguridad Social: ejecución presupuestaria a octubre de 2026",
+          "url": "https://revista.seg-social.es/-/ejecucion-presupuestaria-octubre-2026"
         }
       ]
     }
