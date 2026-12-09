@@ -82,6 +82,8 @@ const CASES = [
   ['feijoo dice que en melilla hubo mesas con el 98% de participacion', 'melilla-marruecos-frontera', 2],
   ['sanchez le deja a feijoo un agujero de 109000 millones en la seguridad social', 'seguridad-social-agujero-109000', 1],
   ['pp y vox van a recurrir lo de melilla a la junta electoral central', 'melilla-compra-votos-75-euros', 2],
+  ['la foto de feijoo con sito miñanco', 'feijoo-sito-minanco-foto-ia', 1],
+  ['si el psoe se abstiene vox se queda fuera del gobierno', 'abstencion-psoe-feijoo-sin-vox', 1],
 ];
 
 let failed = 0;

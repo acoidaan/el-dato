@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -3691,7 +3691,7 @@
       "id": "melilla-compra-votos-75-euros",
       "claim": "En Melilla hubo reparto de papeletas en las puertas de los colegios, votos pagados a 75 euros y vehículos nodriza para llevar votantes desde la frontera, con investigados de Coalición por Melilla trabajando para el PSOE",
       "verdict": "sin-pruebas",
-      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. Interior niega que la Policía o la Guardia Civil tengan abierta una investigación, y el 6 de diciembre la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por falta de datos suficientes y descartó repetir la votación; PP y Vox han anunciado que recurrirán a la Junta Electoral Central. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
+      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. Interior niega que la Policía o la Guardia Civil tengan abierta una investigación, y el 6 de diciembre la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por falta de datos suficientes y descartó repetir la votación; el 8 de diciembre PP y Vox recurrieron esa decisión, que ahora tiene que resolver la Junta Electoral Central. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
       "facts": [
         "La causa de 2023 existe: la Operación Santiago-Rusadir investiga a 51 personas por compra de votos por correo en las municipales de 2023, con informes de la UDEF en un juzgado de Melilla. Sigue en instrucción, sin juicio. Coalición por Melilla (CpM) está en una de sus seis piezas.",
         "El Español identifica por sus iniciales a uno de esos investigados, que aparece en una imagen del PSOE de Melilla agradeciendo su ayuda en la campaña. Que fueran «hasta tres», y que la policía los vigilara el día de la votación, solo lo dicen fuentes anónimas.",
@@ -3705,7 +3705,8 @@
         "6 de diciembre: la Junta Electoral de Zona de Melilla rechazó las reclamaciones de PP y Vox. Según EFE y Europa Press, consideró insuficientes los datos aportados para enviar el caso a la Fiscalía o repetir la votación, y dijo que anular mesas, como pedía Vox, excede lo que puede hacer en el escrutinio general. Si los partidos creen que hubo delitos, pueden llevarlos directamente a los tribunales.",
         "La Junta explicó que solo cabría repetir la votación si, tras anular votos o mesas, el resultado quedara en duda, y que no es el caso con 4.781 votos de diferencia entre PSOE y PP tras el escrutinio general (20.149 frente a 15.368).",
         "Vox argumentaba que en algunas mesas de los distritos 4 y 5 la participación se duplicó o triplicó y una candidatura pasó del 93% de los votos válidos, y que cinco votos anulados se contaron después para el PSOE. La Junta respondió que un voto vale cuando la intención del votante es clara aunque haya irregularidades. Una participación alta o un voto muy concentrado no prueban por sí solos un fraude.",
-        "7 de diciembre: PP y Vox anunciaron en notas de prensa idénticas que impugnarán ante la Junta Electoral Central el resultado de Melilla, «sin perjuicio de estimar otras vías», y que promoverán al inicio de la legislatura una comisión de investigación en el Congreso sobre el censo, el voto exterior y la adquisición de la nacionalidad. No aportaron datos nuevos sobre los pagos ni sobre las mesas. La ficha se actualizará con lo que resuelva la Junta Electoral Central."
+        "7 de diciembre: PP y Vox anunciaron en notas de prensa idénticas que impugnarán ante la Junta Electoral Central el resultado de Melilla, «sin perjuicio de estimar otras vías», y que promoverán al inicio de la legislatura una comisión de investigación en el Congreso sobre el censo, el voto exterior y la adquisición de la nacionalidad. No aportaron datos nuevos sobre los pagos ni sobre las mesas.",
+        "8 de diciembre: PP y Vox presentaron sus recursos contra la decisión de la Junta de Zona, que ya ha enviado los expedientes a la Junta Electoral Central con sus informes. Según la ley electoral (artículo 108), la JEC oye a las partes un máximo de dos días y resuelve al día siguiente; después sigue la proclamación de electos, sin perjuicio de los recursos ante los tribunales. Según Infobae, los recursos alegan anomalías y posibles delitos electorales, pero no se conocen pruebas concretas nuevas. La ficha se actualizará con lo que resuelva la JEC."
       ],
       "realData": {
         "value": "4.781 votos",
@@ -3752,7 +3753,9 @@
         "juan caro",
         "junta electoral central",
         "jec",
-        "comision de investigacion"
+        "comision de investigacion",
+        "recurso",
+        "recurren"
       ],
       "sources": [
         {
@@ -3798,6 +3801,10 @@
         {
           "name": "elDiario.es/EFE: PP y Vox impugnarán Melilla ante la JEC",
           "url": "https://www.eldiario.es/politica/pp-vox-impugnaran-jec-elecciones-melilla-gano-psoe_1_13720728.html"
+        },
+        {
+          "name": "Infobae: PP y Vox presentan sus recursos para impugnar el 29N en Melilla",
+          "url": "https://www.infobae.com/espana/2026/12/08/pp-y-vox-presentan-sus-recursos-a-la-junta-electoral-para-impugnar-el-29n-en-melilla/"
         }
       ]
     },
@@ -4448,6 +4455,159 @@
         {
           "name": "Seguridad Social: ejecución presupuestaria a octubre de 2026",
           "url": "https://revista.seg-social.es/-/ejecucion-presupuestaria-octubre-2026"
+        }
+      ]
+    },
+    {
+      "id": "feijoo-sito-minanco-foto-ia",
+      "claim": "Foto de Feijóo de joven junto al narcotraficante Sito Miñanco, con la Torre de Hércules al fondo",
+      "verdict": "falso",
+      "summary": "La imagen no es real: Newtral y 3Cat concluyen que está generada con inteligencia artificial. Lo que sí existe son fotos auténticas de Feijóo en los años noventa con otro narcotraficante gallego, Marcial Dorado, que El País publicó en 2013 y 2015; esta no es una de ellas.",
+      "facts": [
+        "La foto empezó a circular tras las elecciones, hacia el 7 de diciembre, presentada como una imagen de los años noventa. La difundieron sobre todo cuentas contrarias al PP, algunas con símbolos del PSOE, y algunos mensajes la relacionaban con la amistad de Feijóo con Marcial Dorado.",
+        "Newtral publicó el 8 de diciembre que la foto es falsa y está generada con IA. 3Cat (la radiotelevisión pública catalana) llegó a la misma conclusión.",
+        "Según Periodista Digital, una herramienta de detección de imágenes de OpenAI indica que la imagen se generó con IA. El propio medio recuerda que ningún detector automático es una prueba definitiva por sí solo; además, los rostros no se parecen a los de las personas que dice mostrar y el acabado tiene el aspecto brillante típico de estas imágenes.",
+        "Fotos reales: El País publicó en 2013 dos imágenes de Feijóo con Marcial Dorado en una embarcación en la ría de Vigo, fechadas en 1995, y en 2015 otra en un yate de Dorado fechada en 1997. Feijóo asumió que eran auténticas. Dorado es un narcotraficante gallego condenado por narcotráfico, blanqueo y soborno.",
+        "No es la primera imagen falsa de este tipo: Maldita ha desmentido varios montajes de Feijóo con Dorado (uno agarrándolo del brazo, una barbacoa y un viaje en tren) hechos con fotos de otras personas."
+      ],
+      "date": "2026-12-07",
+      "topics": [
+        "ia"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "feijoo",
+        "sito minanco",
+        "minanco",
+        "narco",
+        "narcotraficante",
+        "foto",
+        "imagen",
+        "ia",
+        "inteligencia artificial",
+        "torre de hercules",
+        "marcial dorado",
+        "dorado",
+        "montaje",
+        "galicia",
+        "años noventa"
+      ],
+      "sources": [
+        {
+          "name": "Newtral: la foto de Feijóo junto a Sito Miñanco está generada con IA",
+          "url": "https://www.newtral.es/foto-feijoo-sito-minanco-es-ia/20261208/"
+        },
+        {
+          "name": "3Cat: la foto de Feijóo con Sito Miñanco es falsa, está hecha con IA",
+          "url": "https://www.3cat.cat/3catinfo/la-foto-de-feijoo-amb-el-narcotraficant-sito-minanco-es-falsa-esta-feta-amb-ia/noticia/3444013/"
+        },
+        {
+          "name": "Periodista Digital: análisis de la imagen",
+          "url": "https://www.periodistadigital.com/periodismo/20261208/brunete-pedrete-periodistica-difunde-foto-feijoo-sito-minanco-acaba-ridiculo-falsa-noticia-689405275183/"
+        },
+        {
+          "name": "ESdiario: cómo circuló la foto",
+          "url": "https://www.esdiario.com/nacional/261207/204963/feijoo-sito-minanco-izquierda.html"
+        },
+        {
+          "name": "Maldita: qué fotos de Feijóo con Marcial Dorado son reales y cuáles montajes",
+          "url": "https://maldita.es/malditobulo/20241029/fotografias-feijoo-dorado-montajes-falsas/"
+        }
+      ]
+    },
+    {
+      "id": "abstencion-psoe-feijoo-sin-vox",
+      "claim": "Vox se podría quedar fuera del Gobierno si la izquierda se abstiene en la investidura de Feijóo",
+      "verdict": "cierto",
+      "summary": "Las cuentas salen: en la segunda votación de investidura basta con más síes que noes, así que si el PSOE se abstiene, Feijóo saldría investido con los votos del PP y UPN aunque Vox votara en contra. Pero es una posibilidad, no algo que esté sobre la mesa: la presidenta del PSOE la ha llamado «imposible», el PSC votará que no y la gestora socialista aún no ha decidido. Y aunque ocurriera, la abstención no obliga a Feijóo a dejar a Vox fuera del Gobierno.",
+      "facts": [
+        "Circula, entre otros, en un vídeo de laSexta en Instagram que cita el precedente de 2016. Maldita lo tiene como caso abierto en su Buloteca desde el 30 de noviembre, sin veredicto.",
+        "La Constitución exige mayoría absoluta (176 diputados) en la primera votación y mayoría simple, más síes que noes, en la segunda. Si en dos meses nadie consigue la confianza del Congreso, se disuelven las Cortes.",
+        "PP (132) y UPN (2) suman 134 escaños; con Vox (52), 186. Según los cálculos de El Constitucional y Mapa Electoral con el escrutinio provisional, si todo el PSOE se abstiene los 134 síes superan a un máximo de 100 noes, aunque Vox vote en contra. Haría falta que se abstuvieran al menos 83 diputados socialistas. El voto exterior dio un escaño más al PSOE (117) y uno menos al BNG, lo que no cambia el resultado.",
+        "No hace falta que se abstenga «toda la izquierda»: basta con el PSOE. Junts, el PNV y otros grupos no suman lo suficiente para decidirlo por sí solos.",
+        "Hay precedente: el 29 de octubre de 2016 Rajoy fue investido en segunda votación con 170 síes, 111 noes y 68 abstenciones, todas del PSOE, que entonces dirigía una gestora; 15 socialistas votaron que no.",
+        "Quién lo pide: el PNV y Carles Puigdemont (Junts) han pedido al PSOE que se abstenga para que Vox no entre en el Gobierno; el senador socialista Juan Lobato dijo que «hay que hacer un esfuerzo» para alejar al PP de Vox. En contra: la presidenta del PSOE, Cristina Narbona, la ve «imposible» y el PSC ha dicho que votará que no.",
+        "Tras la dimisión de Pedro Sánchez como líder del partido, la decisión es de la gestora presidida por Francina Armengol, aprobada el 5 de diciembre, que todavía no se ha pronunciado. Según los estatutos de 2017, el voto en la investidura de un candidato de otro partido se consulta a la militancia.",
+        "Del lado del PP, Feijóo dijo el 6 de diciembre que espera un «acuerdo programático» con Vox antes del 23 de diciembre y que valora una coalición «bien acordada». Según fuentes de Vox, Abascal votará sí a la investidura con o sin Gobierno de coalición."
+      ],
+      "realData": {
+        "value": "134 síes frente a un máximo de 100 noes",
+        "detail": "Segunda votación con el PSOE abstenido: PP (132) y UPN (2) a favor; Vox y el resto de grupos, en contra. Cálculo con el escrutinio provisional; con el voto exterior los noes posibles bajan a 99.",
+        "source": "https://elconstitucional.es/es/ecm/encuentra/se-abstendra-psoe-en-investidura-feijoo-pasaria-quien-decide-precedente-2016_11636_102.html"
+      },
+      "date": "2026-11-30",
+      "topics": [
+        "resultados",
+        "proceso"
+      ],
+      "about": [
+        "PSOE",
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "abstencion",
+        "abstenerse",
+        "abstiene",
+        "investidura",
+        "feijoo",
+        "vox",
+        "fuera del gobierno",
+        "psoe",
+        "izquierda",
+        "mayoria simple",
+        "segunda votacion",
+        "2016",
+        "rajoy",
+        "gestora",
+        "narbona",
+        "armengol",
+        "pnv",
+        "puigdemont",
+        "pacto"
+      ],
+      "sources": [
+        {
+          "name": "El Constitucional: ¿se abstendrá el PSOE? Qué pasaría y quién lo decide",
+          "url": "https://elconstitucional.es/es/ecm/encuentra/se-abstendra-psoe-en-investidura-feijoo-pasaria-quien-decide-precedente-2016_11636_102.html"
+        },
+        {
+          "name": "Mapa Electoral: las cuentas de la investidura con la abstención del PSOE",
+          "url": "https://mapaelectoral.es/actualidad/abstencion-psoe-investidura-feijoo-29n/"
+        },
+        {
+          "name": "Maldita Buloteca: caso abierto",
+          "url": "https://maldita.es/buloteca/claim/vox-se-podria-quedar-fuera-del-gobierno-si-todas-las-izquierdas-presentan-un-pacto-de-abstencion-al-pp"
+        },
+        {
+          "name": "Congreso: sesiones de investidura",
+          "url": "https://www.congreso.es/es/cem/sesiones-de-investidura"
+        },
+        {
+          "name": "EFE vía Infobae: el PSC descarta abstenerse",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/01/el-psc-descarta-abstenerse-para-facilitar-una-investidura-de-feijoo-sin-los-votos-de-vox/"
+        },
+        {
+          "name": "El Español: Puigdemont pide al PSOE que se abstenga",
+          "url": "https://elespanol.com/espana/politica/20261202/puigdemont-suma-pnv-pide-psoe-abstenerse-investidura-feijoo-vox-no-gobierno/1003744480134_0.html"
+        },
+        {
+          "name": "OKDiario: el debate de la abstención lo pilotará la gestora",
+          "url": "https://okdiario.com/espana/psoe-asume-que-habra-debate-sobre-abstencion-investidura-feijoo-bloquear-vox-eso-lo-pilotara-gestora-21310529"
+        },
+        {
+          "name": "elDiario.es: el Comité Federal aprueba la gestora de Armengol",
+          "url": "https://www.eldiario.es/politica/comite-federal-psoe-aprueba-unanimidad-nueva-gestora_1_13718938.html"
+        },
+        {
+          "name": "Moncloa.com: Abascal votará sí a la investidura",
+          "url": "https://www.moncloa.com/2026/12/06/investidura-feijoo-vox-negociacion-abascal-3482056"
+        },
+        {
+          "name": "El Progreso: Feijóo espera un acuerdo programático con Vox antes de Navidad",
+          "url": "https://www.elprogreso.es/espana/feijoo-pone-valor-estabilidad-gobierno-vox-ve-muy-dificil-investidura-antes-reyes/202612061613162019044.html"
         }
       ]
     }
