@@ -1,6 +1,13 @@
 # Cómo se actualiza El dato
 
-Cada mañana una tarea automática revisa los verificadores y, si hay algo nuevo, abre un pull request en una rama `actualizacion/AAAA-MM-DD`. Nada se publica sin que alguien lo apruebe y lo fusione en `main`.
+Cada mañana una tarea automática revisa los verificadores y, si hay algo nuevo, abre un pull request en una rama `actualizacion/AAAA-MM-DD` y lo fusiona ella misma en `main` en cuanto pasa la comprobación `validate`. Así la web se actualiza sola.
+
+Hay dos excepciones que **no** se fusionan solas y esperan la aprobación del dueño del repo:
+
+- **Lo que sale de un issue de un lector** (`verificar` o `error`): va en su propio PR (rama `issue-N`), con «Cierra #N», nunca en el PR del día.
+- **Una ficha cuya conclusión no se ha podido leer** en ninguna fuente (por ejemplo, porque la web del verificador da error y solo se ve el titular): va en un PR aparte, `revision/AAAA-MM-DD`, explicando qué falta.
+
+Si `validate` falla y no se puede arreglar, el PR del día se queda abierto y se avisa al dueño.
 
 Si no hay nada nuevo, no se abre ningún PR.
 
@@ -59,4 +66,4 @@ Si un partido rectifica o una medida llega al Congreso, se añade a `reality` co
 
 ## Issues de la gente
 
-Los issues con etiqueta `verificar` o `error` son avisos, no fuentes. Para cada uno: buscar fuentes fiables; si las hay, hacer la ficha o la corrección en el PR del día y enlazar el issue en la descripción (`Cierra #N`); si no hay nada verificable, comentar en el issue qué se ha buscado y dejarlo abierto. Nunca se copia el contenido de un issue a la web sin verificarlo.
+Los issues con etiqueta `verificar` o `error` son avisos, no fuentes. Para cada uno: buscar fuentes fiables; si las hay, hacer la ficha o la corrección en un PR propio (rama `issue-N`, sin fusionar: lo aprueba el dueño) y enlazar el issue en la descripción (`Cierra #N`); si no hay nada verificable, comentar en el issue qué se ha buscado y dejarlo abierto. Nunca se copia el contenido de un issue a la web sin verificarlo.
