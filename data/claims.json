@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -1390,7 +1390,7 @@
       "id": "mayoria-pp-vox",
       "claim": "PP y Vox tienen mayoría absoluta",
       "verdict": "cierto",
-      "summary": "Según el escrutinio provisional, el PP ganó con 132 escaños y el 32,53% de los votos, y Vox obtuvo 52. Juntos suman 184, por encima de los 176 de la mayoría absoluta. El voto exterior (CERA), contado en el escrutinio general, ha cambiado un escaño entre PSOE y BNG en A Coruña y ha dejado igual Asturias, pero no cambia la mayoría.",
+      "summary": "Según el escrutinio provisional, el PP ganó con 132 escaños y el 32,53% de los votos, y Vox obtuvo 52. Juntos suman 184, por encima de los 176 de la mayoría absoluta. El voto exterior (CERA), contado en el escrutinio general, ha cambiado un escaño entre PSOE y BNG en A Coruña y ha dejado igual Asturias, pero no cambia la mayoría. Los electos aún no están proclamados porque Vox ha recurrido el voto exterior en todas las provincias.",
       "facts": [
         "El PSOE quedó segundo con el 28,87%. La noche electoral tenía 116 escaños; con el voto exterior suma 117, porque en A Coruña gana el último escaño, que era del BNG (que baja de 3 a 2).",
         "El PP saca cinco escaños menos que en 2023; Vox, 19 más.",
@@ -1399,7 +1399,8 @@
         "Siguen siendo datos provisionales hasta que las juntas provinciales cierren el escrutinio general (plazo hasta el 7 de diciembre) y se proclame a los electos.",
         "A Coruña: en el voto exterior el PSOE sacó 4.635 votos y el BNG 1.580. Esa diferencia de 3.055 votos supera los 1.619 con los que el BNG había ganado el escaño el 29N.",
         "Asturias: el voto exterior no cambia el reparto (PP 3, PSOE 3, Vox 1). En el CERA el PP sacó 4.902 votos, el PSOE 4.663, Vox 2.701 y Frente Amplio 904, así que el PSOE conserva el séptimo escaño, por el que Frente Amplio estaba a 122 votos. Frente Amplio dijo que revisaría actas de algunas mesas por posibles errores; a 5 de diciembre no constaba una reclamación formal.",
-        "Las juntas provinciales tienen hasta el 7 de diciembre para cerrar el escrutinio general; después hay plazo para reclamaciones y luego la proclamación de electos. Hasta entonces los datos siguen siendo provisionales."
+        "El voto exterior ya está contado, pero la proclamación de electos sigue pendiente: el 9 de diciembre Vox recurrió en todas las provincias el recuento del voto exterior, que según sus cifras ha crecido mucho más para el PSOE que para el resto. Vox dice que no pone en duda el resultado y no ha presentado pruebas de irregularidades.",
+        "Los recursos van a la Junta Electoral Central, que debe resolverlos como tarde el 15 de diciembre; mientras tanto se ha parado la entrega de credenciales a los diputados. Según El Español, la proclamación podría quedar entre el 15 y el 17 de diciembre, y la constitución de las Cortes sigue prevista para el 23 salvo que el Supremo admitiera algún recurso."
       ],
       "date": "2026-11-30",
       "topics": [
@@ -1428,7 +1429,13 @@
         "coruna",
         "bng",
         "117",
-        "asturias"
+        "asturias",
+        "proclamacion",
+        "electos",
+        "actas",
+        "credenciales",
+        "recurso de vox",
+        "recurso voto exterior"
       ],
       "sources": [
         {
@@ -1470,6 +1477,14 @@
         {
           "name": "miGijón: el voto exterior mantiene el tercer escaño del PSOE en Asturias",
           "url": "https://migijon.com/el-voto-exterior-da-la-puntilla-a-frente-ampliu-y-blinda-el-tercer-escano-del-psoe-en-asturias/"
+        },
+        {
+          "name": "Infobae: Vox recurre el voto exterior y las Cortes se seguirán constituyendo el 23",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/09/vox-recurre-el-voto-exterior-pero-la-constitucion-de-las-cortes-seguira-siendo-el-dia-23/"
+        },
+        {
+          "name": "El Español: la proclamación de diputados puede irse al día 17",
+          "url": "https://www.elespanol.com/espana/politica/20261210/proclamacion-diputados-puede-irse-dia-solo-afectara-constitucion-cortes-ts-atiende-recursos-vox/1003744487877_0.html"
         }
       ],
       "realData": {
@@ -3167,7 +3182,8 @@
         "La primera versión de Politico recogía: «Yo no he dicho que vaya a hacer un millón de viviendas, he dicho que España necesita un millón de viviendas».",
         "Politico rectificó después la frase, que quedó como «Yo no he dicho que vaya a hacer un millón de viviendas públicas», y lo indica en una nota en el propio artículo.",
         "El punto 144 del programa electoral del PP para el 29N incluye la construcción de un millón de viviendas.",
-        "Maldita ha contado 16 ocasiones en las que Feijóo prometió ese millón de viviendas."
+        "Maldita ha contado 16 ocasiones en las que Feijóo prometió ese millón de viviendas.",
+        "El 9 de diciembre circuló además que el PP había borrado la medida de su programa. Es falso: sigue en la página 41 (lo explicamos en su propia ficha)."
       ],
       "realData": {
         "value": "1 millón de viviendas",
@@ -3200,6 +3216,10 @@
         {
           "name": "Maldita: el vídeo de Feijóo y el millón de viviendas",
           "url": "https://maldita.es/desinfo/20261201/alberto-nunez-feijoo-nego-en-declaraciones-a-politico-que-haya-prometido-construir-un-millon-de-viviendas-cuando-en-el-programa-electoral-del-pp-incluye-esta-medida/"
+        },
+        {
+          "name": "Maldita: el PP no ha borrado la promesa del programa",
+          "url": "https://maldita.es/desinfo/20261209/el-pp-borra-de-su-programa-electoral-la-promesa-de-construir-un-millon-de-viviendas/"
         }
       ]
     },
@@ -4608,6 +4628,127 @@
         {
           "name": "El Progreso: Feijóo espera un acuerdo programático con Vox antes de Navidad",
           "url": "https://www.elprogreso.es/espana/feijoo-pone-valor-estabilidad-gobierno-vox-ve-muy-dificil-investidura-antes-reyes/202612061613162019044.html"
+        }
+      ]
+    },
+    {
+      "id": "aborto-prohibido-extremadura",
+      "claim": "PP y Vox han prohibido el aborto en Extremadura",
+      "verdict": "falso",
+      "summary": "El aborto sigue siendo legal en Extremadura: lo regula una ley estatal que nadie ha cambiado. Lo que pasó el 3 de diciembre es que PP y Vox votaron en la Asamblea de Extremadura contra una iniciativa de Unidas por Extremadura para que los hospitales públicos hicieran abortos con sus propios medios. Hoy casi todos se hacen en clínicas privadas pagadas con dinero público, algo que ya ocurría con los gobiernos del PSOE.",
+      "facts": [
+        "Circuló en un carrusel de Instagram con el texto «PP y Vox prohíbe el aborto en Extremadura».",
+        "La iniciativa, de Unidas por Extremadura, se votó en el pleno del 3 de diciembre de 2026. Pedía que el Servicio Extremeño de Salud practicara abortos de forma efectiva en sus hospitales, con medios y profesionales propios. El PSOE la apoyó y PP y Vox votaron en contra.",
+        "Rechazar esa iniciativa no cambia la ley: el aborto se regula en una ley orgánica estatal (reformada en 2023, BOE-A-2023-5364), y una comunidad autónoma no puede prohibirlo.",
+        "Según los datos del Ministerio de Sanidad que recoge Maldita, en 2025 solo 2 de los casi 1.500 abortos hechos en Extremadura fueron en centros públicos (un 0,14%, el segundo porcentaje más bajo de España tras Castilla-La Mancha). El resto se hicieron en centros privados con financiación pública.",
+        "Con gobiernos del PSOE, de 2015 a 2023, solo hubo dos abortos en centros públicos de Extremadura, uno en 2015 y otro en 2017."
+      ],
+      "realData": {
+        "value": "El aborto sigue siendo legal; 2 de casi 1.500 abortos en centros públicos en 2025",
+        "detail": "PP y Vox votaron el 3 de diciembre contra que la sanidad pública extremeña practique abortos con medios propios, no contra el aborto, que regula una ley estatal. En 2025 el 0,14% de los abortos de Extremadura se hicieron en centros públicos, según el Ministerio de Sanidad.",
+        "source": "https://maldita.es/desinfo/20261209/pp-y-vox-han-prohibido-el-aborto-en-extremadura/"
+      },
+      "date": "2026-12-09",
+      "topics": [
+        "derechos",
+        "sanidad"
+      ],
+      "about": [
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "aborto",
+        "abortar",
+        "prohibir el aborto",
+        "prohiben el aborto",
+        "prohibido",
+        "interrupcion del embarazo",
+        "ive",
+        "extremadura",
+        "asamblea de extremadura",
+        "unidas por extremadura",
+        "sanidad publica",
+        "hospitales publicos",
+        "clinicas privadas",
+        "derechos",
+        "mujeres"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: PP y Vox no han prohibido el aborto en Extremadura",
+          "url": "https://maldita.es/desinfo/20261209/pp-y-vox-han-prohibido-el-aborto-en-extremadura/"
+        },
+        {
+          "name": "Demócrata: el pleno del 3 de diciembre debate una iniciativa sobre el aborto",
+          "url": "https://www.democrata.es/en/extremadura/the-thursday-plenary-session-in-the-assembly-will-focus-on-abortion-agricultural-employment-and-oversight-of-the-extremaduran-government/"
+        },
+        {
+          "name": "BOE: Ley Orgánica 1/2023, que reforma la ley del aborto",
+          "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-5364"
+        },
+        {
+          "name": "Ministerio de Sanidad: datos de interrupción voluntaria del embarazo 2025",
+          "url": "https://www.sanidad.gob.es/areas/promocionPrevencion/embarazo/docs/IVE_2025.pdf#page=20"
+        }
+      ]
+    },
+    {
+      "id": "pp-borra-millon-viviendas",
+      "claim": "El PP ha borrado de su programa la promesa de construir un millón de viviendas (la medida 144 de la página 41)",
+      "verdict": "falso",
+      "summary": "La medida sigue en la página 41 del programa electoral del PP, que mantiene el objetivo de construir un millón de viviendas en la legislatura. Las copias archivadas del programa del 1, el 3 y el 6 de diciembre también la incluyen. El bulo se apoya en la entrevista de Feijóo con Politico, cuya cita se corrigió después.",
+      "facts": [
+        "El mensaje viral decía que la promesa «era la medida 144 página 41» y que había desaparecido, con una captura del programa.",
+        "Maldita comprobó el 9 de diciembre que el programa publicado en la web del PP sigue incluyendo la medida en la página 41, y que también está en las versiones guardadas en Internet Archive el 1, el 3 y el 6 de diciembre. Verifica RTVE había llegado a la misma conclusión el 4 de diciembre, según Maldita.",
+        "El origen es una entrevista en Politico en la que Feijóo dijo no haber prometido un millón de viviendas. Politico corrigió la cita: lo que dijo es que no había prometido un millón de viviendas «públicas». Lo explicamos en la ficha sobre Feijóo y el millón de viviendas."
+      ],
+      "realData": {
+        "value": "La medida 144 sigue en la página 41",
+        "detail": "El programa electoral del PP para el 29N mantiene el objetivo de construir un millón de viviendas, tanto en la versión actual como en las archivadas del 1, 3 y 6 de diciembre.",
+        "source": "https://programaelectoralpp.com/programa-electoral.pdf#page=41"
+      },
+      "date": "2026-12-09",
+      "topics": [
+        "vivienda"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "millon de viviendas",
+        "un millon",
+        "viviendas",
+        "pisos",
+        "casas",
+        "programa del pp",
+        "programa electoral",
+        "borrado",
+        "borra",
+        "quitado",
+        "eliminado",
+        "desaparecido",
+        "medida 144",
+        "pagina 41",
+        "promesa",
+        "feijoo"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: el PP no ha borrado la promesa del millón de viviendas",
+          "url": "https://maldita.es/desinfo/20261209/el-pp-borra-de-su-programa-electoral-la-promesa-de-construir-un-millon-de-viviendas/"
+        },
+        {
+          "name": "Programa electoral del PP, página 41",
+          "url": "https://programaelectoralpp.com/programa-electoral.pdf#page=41"
+        },
+        {
+          "name": "Internet Archive: el programa a 6 de diciembre",
+          "url": "https://web.archive.org/web/20261206091910/https://programaelectoralpp.com/programa-electoral.pdf"
+        },
+        {
+          "name": "Verifica RTVE (citado por Maldita)",
+          "url": "https://www.rtve.es/noticias/20261204/pp-no-borra-compromiso-construir-millon-viviendas-feijoo-falso/17345533.shtml"
         }
       ]
     }

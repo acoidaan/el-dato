@@ -84,6 +84,9 @@ const CASES = [
   ['pp y vox van a recurrir lo de melilla a la junta electoral central', 'melilla-compra-votos-75-euros', 2],
   ['la foto de feijoo con sito miñanco', 'feijoo-sito-minanco-foto-ia', 1],
   ['si el psoe se abstiene vox se queda fuera del gobierno', 'abstencion-psoe-feijoo-sin-vox', 1],
+  ['es verdad que en extremadura ya no se puede abortar', 'aborto-prohibido-extremadura', 1],
+  ['el pp ha quitado del programa lo del millon de pisos', 'pp-borra-millon-viviendas', 1],
+  ['por que no han proclamado todavia a los diputados', 'mayoria-pp-vox', 2],
 ];
 
 let failed = 0;
