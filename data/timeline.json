@@ -219,6 +219,24 @@
       "source": "https://www.infobae.com/espana/agencias/2026/12/09/vox-recurre-el-voto-exterior-pero-la-constitucion-de-las-cortes-seguira-siendo-el-dia-23/"
     },
     {
+      "date": "2026-12-10",
+      "title": "Sánchez y Feijóo fijan su reunión para el traspaso",
+      "text": "El Gobierno en funciones y el PP anuncian que Sánchez y Feijóo se reunirán el lunes 14 de diciembre en la Moncloa para empezar el traspaso de poderes. La cumbre europea del 17 y 18 de diciembre se aplaza a enero a petición de Sánchez.",
+      "claims": [
+        "sanchez-huido-republica-dominicana"
+      ],
+      "source": "https://www.que.es/2026/12/10/traspaso-poderes-sanchez-feijoo/"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Los letrados de la JEC proponen rechazar los recursos de Melilla",
+      "text": "Según elDiario.es, sus informes no ven indicios suficientes de fraude para repetir la votación, como piden PP y Vox. La decisión corresponde al pleno de la Junta Electoral Central.",
+      "claims": [
+        "melilla-compra-votos-75-euros"
+      ],
+      "source": "https://www.eldiario.es/politica/letrados-junta-electoral-central-proponen-rechazar-recurso-vox-pp-repetir-elecciones-melilla_1_13728626.html"
+    },
+    {
       "date": "2026-12-23",
       "title": "Se constituyen las Cortes",
       "text": "Congreso y Senado eligen a sus presidentes y Mesas. Después vendrán las consultas del Rey; la investidura necesita 176 votos en la primera votación o más síes que noes en la segunda, 48 horas después.",

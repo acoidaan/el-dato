@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -1400,7 +1400,8 @@
         "A Coruña: en el voto exterior el PSOE sacó 4.635 votos y el BNG 1.580. Esa diferencia de 3.055 votos supera los 1.619 con los que el BNG había ganado el escaño el 29N.",
         "Asturias: el voto exterior no cambia el reparto (PP 3, PSOE 3, Vox 1). En el CERA el PP sacó 4.902 votos, el PSOE 4.663, Vox 2.701 y Frente Amplio 904, así que el PSOE conserva el séptimo escaño, por el que Frente Amplio estaba a 122 votos. Frente Amplio dijo que revisaría actas de algunas mesas por posibles errores; a 5 de diciembre no constaba una reclamación formal.",
         "El voto exterior ya está contado, pero la proclamación de electos sigue pendiente: el 9 de diciembre Vox recurrió en todas las provincias el recuento del voto exterior, que según sus cifras ha crecido mucho más para el PSOE que para el resto. Vox dice que no pone en duda el resultado y no ha presentado pruebas de irregularidades.",
-        "Los recursos van a la Junta Electoral Central, que debe resolverlos como tarde el 15 de diciembre; mientras tanto se ha parado la entrega de credenciales a los diputados. Según El Español, la proclamación podría quedar entre el 15 y el 17 de diciembre, y la constitución de las Cortes sigue prevista para el 23 salvo que el Supremo admitiera algún recurso."
+        "Los recursos van a la Junta Electoral Central, que debe resolverlos como tarde el 15 de diciembre; mientras tanto se ha parado la entrega de credenciales a los diputados. Según El Español, la proclamación podría quedar entre el 15 y el 17 de diciembre, y la constitución de las Cortes sigue prevista para el 23 salvo que el Supremo admitiera algún recurso.",
+        "A 9 de diciembre varias juntas provinciales (A Coruña, Gipuzkoa, Córdoba, Navarra y Bizkaia) ya habían rechazado investigar el voto exterior como pedía Vox; esas decisiones se pueden recurrir ante la Junta Electoral Central. El Congreso iba a retomar el 10 de diciembre la recepción de credenciales donde fuera posible."
       ],
       "date": "2026-11-30",
       "topics": [
@@ -1485,6 +1486,10 @@
         {
           "name": "El Español: la proclamación de diputados puede irse al día 17",
           "url": "https://www.elespanol.com/espana/politica/20261210/proclamacion-diputados-puede-irse-dia-solo-afectara-constitucion-cortes-ts-atiende-recursos-vox/1003744487877_0.html"
+        },
+        {
+          "name": "elDiario.es: Vox recurre el voto exterior y el Congreso retoma las credenciales",
+          "url": "https://www.eldiario.es/politica/vox-recurre-recuento-voto-exterior-provincias-e-insiste-pruebas-sospechas-cera_1_13723909.html"
         }
       ],
       "realData": {
@@ -3711,7 +3716,7 @@
       "id": "melilla-compra-votos-75-euros",
       "claim": "En Melilla hubo reparto de papeletas en las puertas de los colegios, votos pagados a 75 euros y vehículos nodriza para llevar votantes desde la frontera, con investigados de Coalición por Melilla trabajando para el PSOE",
       "verdict": "sin-pruebas",
-      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. Interior niega que la Policía o la Guardia Civil tengan abierta una investigación, y el 6 de diciembre la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por falta de datos suficientes y descartó repetir la votación; el 8 de diciembre PP y Vox recurrieron esa decisión, que ahora tiene que resolver la Junta Electoral Central. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
+      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. Interior niega que la Policía o la Guardia Civil tengan abierta una investigación, y el 6 de diciembre la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por falta de datos suficientes y descartó repetir la votación; el 8 de diciembre PP y Vox recurrieron esa decisión, que ahora tiene que resolver la Junta Electoral Central; sus letrados proponen rechazar los recursos por falta de indicios. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
       "facts": [
         "La causa de 2023 existe: la Operación Santiago-Rusadir investiga a 51 personas por compra de votos por correo en las municipales de 2023, con informes de la UDEF en un juzgado de Melilla. Sigue en instrucción, sin juicio. Coalición por Melilla (CpM) está en una de sus seis piezas.",
         "El Español identifica por sus iniciales a uno de esos investigados, que aparece en una imagen del PSOE de Melilla agradeciendo su ayuda en la campaña. Que fueran «hasta tres», y que la policía los vigilara el día de la votación, solo lo dicen fuentes anónimas.",
@@ -3726,7 +3731,8 @@
         "La Junta explicó que solo cabría repetir la votación si, tras anular votos o mesas, el resultado quedara en duda, y que no es el caso con 4.781 votos de diferencia entre PSOE y PP tras el escrutinio general (20.149 frente a 15.368).",
         "Vox argumentaba que en algunas mesas de los distritos 4 y 5 la participación se duplicó o triplicó y una candidatura pasó del 93% de los votos válidos, y que cinco votos anulados se contaron después para el PSOE. La Junta respondió que un voto vale cuando la intención del votante es clara aunque haya irregularidades. Una participación alta o un voto muy concentrado no prueban por sí solos un fraude.",
         "7 de diciembre: PP y Vox anunciaron en notas de prensa idénticas que impugnarán ante la Junta Electoral Central el resultado de Melilla, «sin perjuicio de estimar otras vías», y que promoverán al inicio de la legislatura una comisión de investigación en el Congreso sobre el censo, el voto exterior y la adquisición de la nacionalidad. No aportaron datos nuevos sobre los pagos ni sobre las mesas.",
-        "8 de diciembre: PP y Vox presentaron sus recursos contra la decisión de la Junta de Zona, que ya ha enviado los expedientes a la Junta Electoral Central con sus informes. Según la ley electoral (artículo 108), la JEC oye a las partes un máximo de dos días y resuelve al día siguiente; después sigue la proclamación de electos, sin perjuicio de los recursos ante los tribunales. Según Infobae, los recursos alegan anomalías y posibles delitos electorales, pero no se conocen pruebas concretas nuevas. La ficha se actualizará con lo que resuelva la JEC."
+        "8 de diciembre: PP y Vox presentaron sus recursos contra la decisión de la Junta de Zona, que ya ha enviado los expedientes a la Junta Electoral Central con sus informes. Según la ley electoral (artículo 108), la JEC oye a las partes un máximo de dos días y resuelve al día siguiente; después sigue la proclamación de electos, sin perjuicio de los recursos ante los tribunales. Según Infobae, los recursos alegan anomalías y posibles delitos electorales, pero no se conocen pruebas concretas nuevas. La ficha se actualizará con lo que resuelva la JEC.",
+        "11 de diciembre: según elDiario.es, los letrados de la Junta Electoral Central han preparado dos informes que proponen rechazar los recursos de PP y Vox, porque no ven indicios suficientes de fraude ni pruebas contundentes. La JEC tiene que decidir; si los rechaza, PP y Vox aún podrían acudir al Tribunal Supremo o al Constitucional."
       ],
       "realData": {
         "value": "4.781 votos",
@@ -3775,7 +3781,10 @@
         "jec",
         "comision de investigacion",
         "recurso",
-        "recurren"
+        "recurren",
+        "letrados",
+        "jec",
+        "junta electoral central"
       ],
       "sources": [
         {
@@ -3825,6 +3834,14 @@
         {
           "name": "Infobae: PP y Vox presentan sus recursos para impugnar el 29N en Melilla",
           "url": "https://www.infobae.com/espana/2026/12/08/pp-y-vox-presentan-sus-recursos-a-la-junta-electoral-para-impugnar-el-29n-en-melilla/"
+        },
+        {
+          "name": "elDiario.es: los letrados de la JEC proponen rechazar el recurso de PP y Vox",
+          "url": "https://www.eldiario.es/politica/letrados-junta-electoral-central-proponen-rechazar-recurso-vox-pp-repetir-elecciones-melilla_1_13728626.html"
+        },
+        {
+          "name": "Maldita: el voto de Melilla, preguntas y respuestas (actualizado el 10 de diciembre)",
+          "url": "https://maldita.es/desinfo/20261210/voto-melilla-29n-preguntas-respuestas/"
         }
       ]
     },
@@ -4488,7 +4505,8 @@
         "Newtral publicó el 8 de diciembre que la foto es falsa y está generada con IA. 3Cat (la radiotelevisión pública catalana) llegó a la misma conclusión.",
         "Según Periodista Digital, una herramienta de detección de imágenes de OpenAI indica que la imagen se generó con IA. El propio medio recuerda que ningún detector automático es una prueba definitiva por sí solo; además, los rostros no se parecen a los de las personas que dice mostrar y el acabado tiene el aspecto brillante típico de estas imágenes.",
         "Fotos reales: El País publicó en 2013 dos imágenes de Feijóo con Marcial Dorado en una embarcación en la ría de Vigo, fechadas en 1995, y en 2015 otra en un yate de Dorado fechada en 1997. Feijóo asumió que eran auténticas. Dorado es un narcotraficante gallego condenado por narcotráfico, blanqueo y soborno.",
-        "No es la primera imagen falsa de este tipo: Maldita ha desmentido varios montajes de Feijóo con Dorado (uno agarrándolo del brazo, una barbacoa y un viaje en tren) hechos con fotos de otras personas."
+        "No es la primera imagen falsa de este tipo: Maldita ha desmentido varios montajes de Feijóo con Dorado (uno agarrándolo del brazo, una barbacoa y un viaje en tren) hechos con fotos de otras personas.",
+        "El 10 de diciembre Maldita recopiló otras imágenes falsas que circulan estos días: una de Feijóo con Miñanco en un puerto, también hecha con IA según SynthID y difundida desde la detención de Miñanco; otra de Feijóo con varios narcos gallegos, editada con IA a partir de una foto de los actores de la serie «Fariña»; y un montaje con la cara de Feijóo junto a Pablo Escobar. Las fotos reales con Marcial Dorado siguen siendo solo las que publicó El País."
       ],
       "date": "2026-12-07",
       "topics": [
@@ -4512,7 +4530,13 @@
         "dorado",
         "montaje",
         "galicia",
-        "años noventa"
+        "años noventa",
+        "fariña",
+        "farina",
+        "pablo escobar",
+        "escobar",
+        "oubiña",
+        "charlin"
       ],
       "sources": [
         {
@@ -4534,6 +4558,10 @@
         {
           "name": "Maldita: qué fotos de Feijóo con Marcial Dorado son reales y cuáles montajes",
           "url": "https://maldita.es/malditobulo/20241029/fotografias-feijoo-dorado-montajes-falsas/"
+        },
+        {
+          "name": "Maldita: las imágenes falsas de Feijóo con Dorado, Miñanco o Escobar",
+          "url": "https://maldita.es/desinfo/20261210/imagenes-falsas-feijoo-narcotraficantes/"
         }
       ]
     },
@@ -4749,6 +4777,195 @@
         {
           "name": "Verifica RTVE (citado por Maldita)",
           "url": "https://www.rtve.es/noticias/20261204/pp-no-borra-compromiso-construir-millon-viviendas-feijoo-falso/17345533.shtml"
+        }
+      ]
+    },
+    {
+      "id": "sanchez-huido-republica-dominicana",
+      "claim": "Pedro Sánchez ha huido a República Dominicana con Begoña Gómez después de dejar la secretaría general del PSOE",
+      "verdict": "sin-pruebas",
+      "summary": "No hay ninguna prueba de ese viaje. Desde que anunció el 30 de noviembre que deja la secretaría general del PSOE, Sánchez ha seguido con actos públicos y al frente del Gobierno en funciones: presidió los Consejos de Ministros del 1 y el 9 de diciembre y estuvo en los actos del Día de la Constitución el 6. Los mensajes que lo afirman citan a un cargo socialista sin identificar.",
+      "facts": [
+        "El mensaje más difundido, en X, asegura que Sánchez «está volando» a República Dominicana y que «no coge el teléfono», según un supuesto cargo socialista del que no da el nombre. Otras publicaciones dicen que la pareja «baraja» irse a vivir allí.",
+        "La agenda oficial de la Moncloa recoge que Sánchez presidió el Consejo de Ministros el 1 y el 9 de diciembre, y el 6 participó en Madrid en los actos del aniversario de la Constitución, según comprobó Maldita.",
+        "El 9 de diciembre la portavoz del Gobierno en funciones, Elma Saiz, anunció una reunión entre Sánchez y Feijóo para empezar el traspaso de poderes. Ambas partes la han fijado para el lunes 14 de diciembre en la Moncloa.",
+        "La cumbre del Consejo Europeo prevista para el 17 y 18 de diciembre se ha aplazado a enero a petición de Sánchez, porque su Gobierno está en funciones.",
+        "Sánchez sigue siendo presidente en funciones hasta que el Congreso invista a un nuevo presidente. Maldita no puede comprobar qué planes tiene la pareja para después.",
+        "Que Begoña Gómez tenga o tramite la nacionalidad dominicana es un bulo distinto, de 2025, que el Gobierno dominicano negó a Maldita."
+      ],
+      "date": "2026-12-10",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "sanchez",
+        "pedro sanchez",
+        "begona gomez",
+        "begoña",
+        "republica dominicana",
+        "dominicana",
+        "punta cana",
+        "huido",
+        "ha huido",
+        "se ha ido",
+        "se ha fugado",
+        "fuga",
+        "escapado",
+        "mudanza",
+        "vivir fuera",
+        "secretaria general",
+        "dimision",
+        "en funciones",
+        "traspaso"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: no hay pruebas de que Sánchez haya huido a República Dominicana",
+          "url": "https://maldita.es/desinfo/20261210/cuidado-con-las-afirmaciones-sin-pruebas-sobre-que-pedro-sanchez-ha-huido-a-republica-dominicana-despues-de-renunciar-a-la-secretaria-general-del-psoe/"
+        },
+        {
+          "name": "La Moncloa: agenda del presidente, 9 de diciembre",
+          "url": "https://www.lamoncloa.gob.es/presidente/agenda/Paginas/agenda.aspx?d=20261209"
+        },
+        {
+          "name": "Qué.es: Sánchez y Feijóo se reúnen el 14 de diciembre para el traspaso",
+          "url": "https://www.que.es/2026/12/10/traspaso-poderes-sanchez-feijoo/"
+        },
+        {
+          "name": "Politico: la cumbre europea se aplaza por las elecciones españolas",
+          "url": "https://www.politico.eu/article/antonio-costa-pushes-eu-budget-summit-back-to-2027-due-to-spanish-election/"
+        }
+      ]
+    },
+    {
+      "id": "delcy-oro-sanchez-el-espanol",
+      "claim": "El Español publica que Delcy Rodríguez exige a Sánchez que le devuelva el oro que le trajo «porque ya no es presidente»",
+      "verdict": "falso",
+      "summary": "Esa publicación no existe: es una imagen editada con inteligencia artificial a partir de una publicación real de El Español sobre otro asunto (Delcy Rodríguez prometiendo elecciones en Venezuela). No hay rastro de ella en la web ni en las redes del periódico, ni declaraciones de Rodríguez en ese sentido.",
+      "facts": [
+        "Maldita encontró el contenido original: una publicación de El Español cuyo titular hablaba de que Delcy Rodríguez prometía elecciones en Venezuela con una autoridad electoral renovada. El texto se sustituyó por el del supuesto oro.",
+        "El detector SynthID indica que la imagen se creó o editó con herramientas de IA de OpenAI, por una marca de agua invisible.",
+        "El bulo juega con una investigación real de la UCO sobre supuestas entregas de oro de dirigentes venezolanos a Víctor de Aldama y Koldo García en 2020. Lo que sí ha reclamado Rodríguez es el oro venezolano bloqueado en el Banco de Inglaterra desde 2019, que no tiene relación con Sánchez.",
+        "Tras las elecciones Sánchez sigue siendo presidente del Gobierno en funciones hasta la investidura de su sucesor."
+      ],
+      "date": "2026-12-10",
+      "topics": [
+        "ia"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "delcy",
+        "delcy rodriguez",
+        "venezuela",
+        "oro",
+        "devuelva el oro",
+        "sanchez",
+        "el español",
+        "portada",
+        "ya no es presidente",
+        "aldama",
+        "koldo",
+        "ia",
+        "inteligencia artificial",
+        "montaje"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: la publicación de El Español sobre Delcy y el oro está editada con IA",
+          "url": "https://maldita.es/desinfo/20261210/delcy-le-exige-a-sanchez-que-le-devuelva-el-oro-que-le-trajo-para-los-acuerdos-ya-no-es-presidente/"
+        }
+      ]
+    },
+    {
+      "id": "emilio-delgado-hombres-heterosexuales",
+      "claim": "Emilio Delgado dice que la izquierda ha abandonado a los hombres heterosexuales y que se ha sentido atacado por ser hombre hetero",
+      "verdict": "enganoso",
+      "summary": "Delgado, diputado electo del Frente Amplio, no dijo que se sintiera atacado por ser hombre heterosexual. En La hora de La 1 (RTVE) el 9 de diciembre habló de que la izquierda ha abandonado a «sectores importantes» y de que a los hombres heterosexuales «les hemos dicho poco»: la frase que circula simplifica y exagera lo que dijo.",
+      "facts": [
+        "Preguntado por cómo debe recomponerse la izquierda, Delgado dijo que se ha abandonado a sectores importantes y que se les ha dicho poco a los hombres heterosexuales, y que no se puede dejar «hablando solo» a la extrema derecha con la gente del campo o con esos hombres.",
+        "Sobre qué mensaje darles, dijo que muchos sienten que el feminismo va contra sus derechos, y defendió que se les vea como «aliados y no enemigos». En ningún momento de la entrevista dice haberse sentido atacado.",
+        "Al día siguiente, en La Séptima, habló de reconocer «dolores específicos» de esos hombres, como una mayor tasa de suicidio y de accidentes laborales."
+      ],
+      "date": "2026-12-10",
+      "topics": [
+        "derechos"
+      ],
+      "about": [
+        "Sumar/izquierda"
+      ],
+      "keywords": [
+        "emilio delgado",
+        "delgado",
+        "frente amplio",
+        "mas madrid",
+        "hombres",
+        "heterosexuales",
+        "hetero",
+        "hombres hetero",
+        "izquierda",
+        "abandonado",
+        "atacado",
+        "feminismo",
+        "la hora de la 1",
+        "rtve"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: qué dijo Emilio Delgado sobre la izquierda y los hombres heterosexuales",
+          "url": "https://maldita.es/desinfo/20261210/emilio-delgado-izquierda-hombres-heterosexuales/"
+        },
+        {
+          "name": "RTVE: la entrevista en La hora de La 1",
+          "url": "https://www.rtve.es/play/videos/la-hora-de-la-1/delgado-si-companeros-creen-soy-util-no-renunciar/17349194/"
+        }
+      ]
+    },
+    {
+      "id": "desfile-nazi-malaga-villena",
+      "claim": "Vídeo de un desfile nazi en Málaga tras las elecciones: «esto es lo que habéis votado»",
+      "verdict": "falso",
+      "summary": "El vídeo no es de Málaga ni de un desfile nazi: es el desfile de Moros y Cristianos de Villena (Alicante) del 7 de septiembre de 2026, casi tres meses antes de las elecciones. Lo difundió con etiquetas del 29N una cuenta que suplanta la identidad de otra persona.",
+      "facts": [
+        "La publicación decía «ya comienzan los desfiles nazis en Málaga», hablaba de brazos en alto y mujeres de negro y cerraba con «esto es lo que habéis votado».",
+        "Maldita localizó una versión más larga del vídeo publicada el 7 de septiembre. Ese día el programa de fiestas de Villena incluía un desfile en la avenida de la Constitución, y Google Street View sitúa la grabación entre esa avenida y la calle Joaquín María López.",
+        "La cuenta que lo difundió es, según Maldita, una cuenta trol que suplanta a otra persona y mezcla política con mensajes absurdos."
+      ],
+      "realData": {
+        "value": "Villena (Alicante), 7 de septiembre de 2026",
+        "detail": "Las imágenes son de un desfile de las fiestas de Moros y Cristianos de Villena, grabado casi tres meses antes del 29N.",
+        "source": "https://maldita.es/desinfo/20261210/este-video-muestra-un-desfile-nazi-en-malaga-en-diciembre-de-2026/"
+      },
+      "date": "2026-12-10",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "desfile nazi",
+        "nazis",
+        "malaga",
+        "villena",
+        "moros y cristianos",
+        "brazo en alto",
+        "saludo nazi",
+        "fachas",
+        "esto es lo que habeis votado",
+        "video",
+        "desfile",
+        "mujeres de negro"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: el «desfile nazi» de Málaga es de las fiestas de Villena",
+          "url": "https://maldita.es/desinfo/20261210/este-video-muestra-un-desfile-nazi-en-malaga-en-diciembre-de-2026/"
         }
       ]
     }
