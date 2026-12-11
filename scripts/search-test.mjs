@@ -87,6 +87,12 @@ const CASES = [
   ['es verdad que en extremadura ya no se puede abortar', 'aborto-prohibido-extremadura', 1],
   ['el pp ha quitado del programa lo del millon de pisos', 'pp-borra-millon-viviendas', 1],
   ['por que no han proclamado todavia a los diputados', 'mayoria-pp-vox', 2],
+  ['sanchez se ha pirado a republica dominicana con begoña', 'sanchez-huido-republica-dominicana', 1],
+  ['delcy le pide a sanchez que le devuelva el oro', 'delcy-oro-sanchez-el-espanol', 1],
+  ['lo que dijo emilio delgado de los hombres heteros', 'emilio-delgado-hombres-heterosexuales', 1],
+  ['el video del desfile nazi en malaga', 'desfile-nazi-malaga-villena', 1],
+  ['la foto de feijoo con los narcos de fariña', 'feijoo-sito-minanco-foto-ia', 1],
+  ['que han dicho los letrados de la junta electoral central de melilla', 'melilla-compra-votos-75-euros', 2],
 ];
 
 let failed = 0;
