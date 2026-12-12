@@ -5118,6 +5118,62 @@
           "url": "https://maldita.es/desinfo/20261211/pp-y-vox-eliminan-tres-impuestos-medioambientales-en-andalucia-que-gravaban-las-emisiones-de-gases-a-la-atmosfera-los-vertidos-a-las-aguas-litorales-y-las-bolsas-de-plastico-de-un-solo-uso/"
         }
       ]
+    },
+    {
+      "id": "vox-simulador-sueldos-borrado",
+      "claim": "Vox ha borrado su web del simulador de sueldos, que prometía hasta 360 euros más al mes, ahora que ya gobierna",
+      "verdict": "falso",
+      "summary": "Según Newtral, el simulador de sueldos sigue en funcionamiento. Además, la web no es una herramienta oficial de Vox: según Demócrata, ella misma dice que es informativa y que no representa a ningún partido. Y Vox todavía no gobierna: no ha habido investidura.",
+      "facts": [
+        "Circula en redes que la web sueldovox.es ha desaparecido para «borrar el rastro» de las promesas de Vox ahora que «ya gobiernan».",
+        "Newtral publicó el 11 de diciembre que el simulador sigue funcionando.",
+        "El simulador apareció en octubre. Según Demócrata, aplica la reforma fiscal del programa de Vox (mínimo personal de 22.000 euros, IRPF del 15% hasta 70.000 euros y del 25% por encima, IVA general del 21% al 18%) y deja fuera los recortes de gasto que la financiarían.",
+        "Para un sueldo de 30.000 euros brutos (indefinido, 12 pagas, sin hijos), el neto mensual pasa de 1.927 a 2.286,88 euros: 359,88 euros más al mes.",
+        "Vox no gobierna: las Cortes se constituyen el 23 de diciembre y la investidura de Feijóo es posterior."
+      ],
+      "realData": {
+        "value": "La web sigue activa; 359,88 euros más al mes para 30.000 brutos",
+        "detail": "Newtral comprobó el 11 de diciembre que el simulador sigue en funcionamiento. El ejemplo de los 360 euros es el de un sueldo de 30.000 euros brutos anuales, según Demócrata, que también recoge que la web dice no representar a ningún partido.",
+        "source": "https://www.newtral.es/simulador-sueldo-vox-que-sabemos/20261211/"
+      },
+      "date": "2026-12-11",
+      "topics": [
+        "economia"
+      ],
+      "about": [
+        "Vox"
+      ],
+      "keywords": [
+        "simulador",
+        "simulador de sueldo",
+        "sueldovox",
+        "sueldo vox",
+        "calculadora",
+        "sueldo",
+        "nomina",
+        "360 euros",
+        "irpf",
+        "rebaja fiscal",
+        "borrado",
+        "borra la web",
+        "web",
+        "promesas",
+        "vox"
+      ],
+      "sources": [
+        {
+          "name": "Newtral: el simulador de sueldos de Vox sigue en funcionamiento",
+          "url": "https://www.newtral.es/simulador-sueldo-vox-que-sabemos/20261211/"
+        },
+        {
+          "name": "Demócrata: qué calcula el simulador del programa de Vox",
+          "url": "https://www.democrata.es/politica/este-es-simulador-programa-vox-calcula-cuanto-cobrarias-con-su-reforma-fiscal/"
+        },
+        {
+          "name": "elDiario.es: plazos del escrutinio y la investidura",
+          "url": "https://www.eldiario.es/politica/plazos-hay-investidura-feijoo-negociaciones-son-fechas-clave_1_13704539.html"
+        }
+      ]
     }
   ]
 }

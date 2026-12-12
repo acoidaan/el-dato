@@ -96,6 +96,7 @@ const CASES = [
   ['el video de los jovenes marroquies que cobraron 50 euros por votar al psoe en melilla', 'melilla-video-ia-marroquies-50-euros', 2],
   ['pp y vox quitan el impuesto de las bolsas de plastico en andalucia', 'andalucia-impuestos-ambientales', 1],
   ['la junta electoral central ha dicho que no se repiten las elecciones en melilla', 'melilla-compra-votos-75-euros', 2],
+  ['vox ha borrado la web que calculaba cuanto ibas a cobrar', 'vox-simulador-sueldos-borrado', 1],
 ];
 
 let failed = 0;
