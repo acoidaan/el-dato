@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -1390,7 +1390,7 @@
       "id": "mayoria-pp-vox",
       "claim": "PP y Vox tienen mayoría absoluta",
       "verdict": "cierto",
-      "summary": "Según el escrutinio provisional, el PP ganó con 132 escaños y el 32,53% de los votos, y Vox obtuvo 52. Juntos suman 184, por encima de los 176 de la mayoría absoluta. El voto exterior (CERA), contado en el escrutinio general, ha cambiado un escaño entre PSOE y BNG en A Coruña y ha dejado igual Asturias, pero no cambia la mayoría. Los electos aún no están proclamados porque Vox ha recurrido el voto exterior en todas las provincias.",
+      "summary": "Según el escrutinio provisional, el PP ganó con 132 escaños y el 32,53% de los votos, y Vox obtuvo 52. Juntos suman 184, por encima de los 176 de la mayoría absoluta. El voto exterior (CERA), contado en el escrutinio general, ha cambiado un escaño entre PSOE y BNG en A Coruña y ha dejado igual Asturias, pero no cambia la mayoría. Vox recurrió el voto exterior en todas las provincias; el 11 de diciembre la Junta Electoral Central rechazó los primeros recursos y ya se entregan credenciales en esas provincias. El resto se resuelve como tarde el 15 de diciembre.",
       "facts": [
         "El PSOE quedó segundo con el 28,87%. La noche electoral tenía 116 escaños; con el voto exterior suma 117, porque en A Coruña gana el último escaño, que era del BNG (que baja de 3 a 2).",
         "El PP saca cinco escaños menos que en 2023; Vox, 19 más.",
@@ -1401,7 +1401,10 @@
         "Asturias: el voto exterior no cambia el reparto (PP 3, PSOE 3, Vox 1). En el CERA el PP sacó 4.902 votos, el PSOE 4.663, Vox 2.701 y Frente Amplio 904, así que el PSOE conserva el séptimo escaño, por el que Frente Amplio estaba a 122 votos. Frente Amplio dijo que revisaría actas de algunas mesas por posibles errores; a 5 de diciembre no constaba una reclamación formal.",
         "El voto exterior ya está contado, pero la proclamación de electos sigue pendiente: el 9 de diciembre Vox recurrió en todas las provincias el recuento del voto exterior, que según sus cifras ha crecido mucho más para el PSOE que para el resto. Vox dice que no pone en duda el resultado y no ha presentado pruebas de irregularidades.",
         "Los recursos van a la Junta Electoral Central, que debe resolverlos como tarde el 15 de diciembre; mientras tanto se ha parado la entrega de credenciales a los diputados. Según El Español, la proclamación podría quedar entre el 15 y el 17 de diciembre, y la constitución de las Cortes sigue prevista para el 23 salvo que el Supremo admitiera algún recurso.",
-        "A 9 de diciembre varias juntas provinciales (A Coruña, Gipuzkoa, Córdoba, Navarra y Bizkaia) ya habían rechazado investigar el voto exterior como pedía Vox; esas decisiones se pueden recurrir ante la Junta Electoral Central. El Congreso iba a retomar el 10 de diciembre la recepción de credenciales donde fuera posible."
+        "A 9 de diciembre varias juntas provinciales (A Coruña, Gipuzkoa, Córdoba, Navarra y Bizkaia) ya habían rechazado investigar el voto exterior como pedía Vox; esas decisiones se pueden recurrir ante la Junta Electoral Central. El Congreso iba a retomar el 10 de diciembre la recepción de credenciales donde fuera posible.",
+        "11 de diciembre: la Junta Electoral Central rechazó los primeros recursos de Vox contra el voto exterior. Según Maldita y Demócrata fueron 13 (Castellón, Valencia, Palencia, Ávila, Segovia, Gipuzkoa, Cuenca, Tarragona, Cáceres, Burgos, Baleares, Las Palmas y Ceuta), inadmitidos por presentarse fuera de plazo: había un día desde el final del escrutinio general. Maldita añade que en ocho la JEC dice además que los datos de Vox no son indicios suficientes para hacer comprobaciones. Otros medios hablan de 12 en la primera tanda.",
+        "En esas provincias ya se pueden expedir las credenciales de los diputados. Contra los acuerdos de la JEC no cabe otro recurso administrativo: Vox solo podría ir al recurso contencioso-electoral. La JEC verá los recursos que quedan en otra reunión; el plazo para resolverlos acaba el 15 de diciembre, la proclamación debe cerrarse el 16 y la constitución de las Cortes sigue fijada para el 23.",
+        "Vox basa sus recursos en que el voto exterior del PSOE casi se duplicó (de 42.140 a 81.477 papeletas, según Vox). Con los datos provisionales de 43 de las 52 circunscripciones que recoge Infobae, el partido que más creció en voto exterior en porcentaje fue el propio Vox (+119%), por delante del PSOE (alrededor de +98%)."
       ],
       "date": "2026-11-30",
       "topics": [
@@ -1436,7 +1439,13 @@
         "actas",
         "credenciales",
         "recurso de vox",
-        "recurso voto exterior"
+        "recurso voto exterior",
+        "junta electoral central",
+        "jec",
+        "rechaza",
+        "fuera de plazo",
+        "recursos vox",
+        "cera"
       ],
       "sources": [
         {
@@ -1490,6 +1499,22 @@
         {
           "name": "elDiario.es: Vox recurre el voto exterior y el Congreso retoma las credenciales",
           "url": "https://www.eldiario.es/politica/vox-recurre-recuento-voto-exterior-provincias-e-insiste-pruebas-sospechas-cera_1_13723909.html"
+        },
+        {
+          "name": "Maldita: los acuerdos de la JEC del 11 de diciembre (Melilla y voto exterior)",
+          "url": "https://maldita.es/desinfo/20261211/voto-melilla-29n-preguntas-respuestas/"
+        },
+        {
+          "name": "Demócrata: la JEC inadmite 13 recursos de Vox por llegar tarde",
+          "url": "https://www.democrata.es/politica/congreso-y-senado/ampliacion-la-jec-respalda-la-inadmision-de-trece-recursos-de-vox-sobre-el-voto-exterior-por-llegar-tarde/"
+        },
+        {
+          "name": "El Independiente: la JEC rechaza el recurso de Melilla y los primeros de Vox sobre el voto exterior",
+          "url": "https://www.elindependiente.com/espana/2026/12/11/junta-electoral-voto-cera-recursos-vox-congreso-diputados-melilla-pp/"
+        },
+        {
+          "name": "Infobae: el calendario no cambia y Vox es quien más crece en voto exterior",
+          "url": "https://www.infobae.com/espana/2026/12/11/vox-no-logra-alterar-el-calendario-con-su-ofensiva-contra-el-voto-exterior-la-junta-electoral-central-descarta-que-se-tenga-que-aplazar-la-constitucion-de-las-cortes/"
         }
       ],
       "realData": {
@@ -2788,7 +2813,7 @@
       "id": "melilla-marruecos-frontera",
       "claim": "Marruecos facilitó el cruce de votantes a Melilla, donde el PSOE logró un histórico 50%",
       "verdict": "contexto",
-      "summary": "El PSOE sacó el 50,01% en Melilla y recuperó el escaño por primera vez desde 1993. Que Marruecos facilitara el paso lo dice el presidente de Melilla, Juan José Imbroda (PP), autor de la frase «entraron, votaron y se fueron», y lo recogen medios citando fuentes sin nombre: más policía marroquí ordenando el tráfico y casi sin colas en la frontera. No hay datos oficiales de cruces ni ninguna denuncia, la Junta Electoral de Melilla rechazó el 6 de diciembre las reclamaciones de PP y Vox, Interior niega que la policía tenga abierta una investigación, y cruzar la frontera para votar es legal para quien está inscrito en el censo de Melilla.",
+      "summary": "El PSOE sacó el 50,01% en Melilla y recuperó el escaño por primera vez desde 1993. Que Marruecos facilitara el paso lo dice el presidente de Melilla, Juan José Imbroda (PP), autor de la frase «entraron, votaron y se fueron», y lo recogen medios citando fuentes sin nombre: más policía marroquí ordenando el tráfico y casi sin colas en la frontera. No hay datos oficiales de cruces ni ninguna denuncia, la Junta Electoral de Melilla rechazó el 6 de diciembre las reclamaciones de PP y Vox (y la Junta Electoral Central confirmó el rechazo el 11 de diciembre), Interior niega que la policía tenga abierta una investigación, y cruzar la frontera para votar es legal para quien está inscrito en el censo de Melilla.",
       "facts": [
         "Resultado del 29N en Melilla: PSOE 19.990 votos (50,01%), PP 15.308 (38,29%) y Vox 3.681 (9,20%). En 2023 el PSOE sacó 6.943 votos (alrededor del 25%) y el PP 13.446 (49,16%).",
         "Coalición por Melilla, que en 2023 se presentó por separado, no se presentó esta vez y pidió el voto para el PSOE.",
@@ -2805,7 +2830,8 @@
         "El 3 y el 4 de diciembre, El Español publicó con fuentes anónimas que se pagaron votos a 75 euros y se repartieron papeletas; lo verificamos en una ficha aparte. El 5 de diciembre la Junta Electoral de Zona admitió una reclamación-protesta del PP por «anomalías» sin detallar, y Vox pidió repetir la votación en cinco mesas. Ninguna de las dos menciona a Marruecos.",
         "6 de diciembre: Feijóo dijo en una conversación informal con periodistas en el Congreso que ni el resultado ni la participación en Melilla fueron «normales», que hubo mesas con un 98% de participación y que personas llegadas de Marruecos votaron «en masa» con la frontera «abierta», y pidió una investigación. No identificó esas mesas ni aportó datos; no hemos encontrado datos publicados de participación por mesa que permitan comprobar el 98%. La participación del conjunto de Melilla fue del 70,61%.",
         "La portavoz del PP en el Congreso, Ester Muñoz, dijo en Telemadrid que las «primeras investigaciones» apuntan a personas con doble nacionalidad que cobran el ingreso mínimo vital y viven fuera de España. No precisó qué investigaciones ni aportó datos.",
-        "Ese mismo día la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por considerar insuficientes los datos aportados. La delegada del Gobierno y líder del PSOE en Melilla, Sabrina Moh, negó la compra de votos y acusó a PP y Vox de cuestionar el sistema cuando los resultados no les favorecen."
+        "Ese mismo día la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por considerar insuficientes los datos aportados. La delegada del Gobierno y líder del PSOE en Melilla, Sabrina Moh, negó la compra de votos y acusó a PP y Vox de cuestionar el sistema cuando los resultados no les favorecen.",
+        "11 de diciembre: la Junta Electoral Central rechazó por unanimidad los recursos de PP y Vox para repetir la votación en Melilla por no ver indicios suficientes de fraude, y rechazó las comprobaciones que pedía Vox, entre ellas si residentes en Marruecos votaron en mesas de la ciudad. Esa comprobación queda, si la piden, para los tribunales."
       ],
       "realData": {
         "value": "50,01%",
@@ -2879,6 +2905,10 @@
         {
           "name": "El Debate: Ester Muñoz habla de «anomalía extraña»",
           "url": "https://www.eldebate.com/espana/20261207/ester-munoz-duda-resultado-electoral-melilla-confia-investigaciones-anomalia-extrana_489267.html"
+        },
+        {
+          "name": "elDiario.es: la Junta Electoral Central rechaza por unanimidad repetir las elecciones en Melilla",
+          "url": "https://www.eldiario.es/politica/junta-electoral-rechaza-unanimidad-recurso-vox-pp-repetir-elecciones-melilla_1_13730201.html"
         }
       ]
     },
@@ -3716,7 +3746,7 @@
       "id": "melilla-compra-votos-75-euros",
       "claim": "En Melilla hubo reparto de papeletas en las puertas de los colegios, votos pagados a 75 euros y vehículos nodriza para llevar votantes desde la frontera, con investigados de Coalición por Melilla trabajando para el PSOE",
       "verdict": "sin-pruebas",
-      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. Interior niega que la Policía o la Guardia Civil tengan abierta una investigación, y el 6 de diciembre la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por falta de datos suficientes y descartó repetir la votación; el 8 de diciembre PP y Vox recurrieron esa decisión, que ahora tiene que resolver la Junta Electoral Central; sus letrados proponen rechazar los recursos por falta de indicios. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
+      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. Interior niega que la Policía o la Guardia Civil tengan abierta una investigación, y el 6 de diciembre la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por falta de datos suficientes y descartó repetir la votación; PP y Vox recurrieron, y el 11 de diciembre la Junta Electoral Central rechazó por unanimidad sus recursos por no ver indicios suficientes de fraude. El escaño queda para el PSOE salvo que un tribunal diga otra cosa. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
       "facts": [
         "La causa de 2023 existe: la Operación Santiago-Rusadir investiga a 51 personas por compra de votos por correo en las municipales de 2023, con informes de la UDEF en un juzgado de Melilla. Sigue en instrucción, sin juicio. Coalición por Melilla (CpM) está en una de sus seis piezas.",
         "El Español identifica por sus iniciales a uno de esos investigados, que aparece en una imagen del PSOE de Melilla agradeciendo su ayuda en la campaña. Que fueran «hasta tres», y que la policía los vigilara el día de la votación, solo lo dicen fuentes anónimas.",
@@ -3731,8 +3761,11 @@
         "La Junta explicó que solo cabría repetir la votación si, tras anular votos o mesas, el resultado quedara en duda, y que no es el caso con 4.781 votos de diferencia entre PSOE y PP tras el escrutinio general (20.149 frente a 15.368).",
         "Vox argumentaba que en algunas mesas de los distritos 4 y 5 la participación se duplicó o triplicó y una candidatura pasó del 93% de los votos válidos, y que cinco votos anulados se contaron después para el PSOE. La Junta respondió que un voto vale cuando la intención del votante es clara aunque haya irregularidades. Una participación alta o un voto muy concentrado no prueban por sí solos un fraude.",
         "7 de diciembre: PP y Vox anunciaron en notas de prensa idénticas que impugnarán ante la Junta Electoral Central el resultado de Melilla, «sin perjuicio de estimar otras vías», y que promoverán al inicio de la legislatura una comisión de investigación en el Congreso sobre el censo, el voto exterior y la adquisición de la nacionalidad. No aportaron datos nuevos sobre los pagos ni sobre las mesas.",
-        "8 de diciembre: PP y Vox presentaron sus recursos contra la decisión de la Junta de Zona, que ya ha enviado los expedientes a la Junta Electoral Central con sus informes. Según la ley electoral (artículo 108), la JEC oye a las partes un máximo de dos días y resuelve al día siguiente; después sigue la proclamación de electos, sin perjuicio de los recursos ante los tribunales. Según Infobae, los recursos alegan anomalías y posibles delitos electorales, pero no se conocen pruebas concretas nuevas. La ficha se actualizará con lo que resuelva la JEC.",
-        "11 de diciembre: según elDiario.es, los letrados de la Junta Electoral Central han preparado dos informes que proponen rechazar los recursos de PP y Vox, porque no ven indicios suficientes de fraude ni pruebas contundentes. La JEC tiene que decidir; si los rechaza, PP y Vox aún podrían acudir al Tribunal Supremo o al Constitucional."
+        "8 de diciembre: PP y Vox presentaron sus recursos contra la decisión de la Junta de Zona, que ya ha enviado los expedientes a la Junta Electoral Central con sus informes. Según la ley electoral (artículo 108), la JEC oye a las partes un máximo de dos días y resuelve al día siguiente; después sigue la proclamación de electos, sin perjuicio de los recursos ante los tribunales. Según Infobae, los recursos alegan anomalías y posibles delitos electorales, pero no se conocen pruebas concretas nuevas.",
+        "11 de diciembre: según elDiario.es, los letrados de la Junta Electoral Central han preparado dos informes que proponen rechazar los recursos de PP y Vox, porque no ven indicios suficientes de fraude ni pruebas contundentes. La JEC tiene que decidir; si los rechaza, PP y Vox aún podrían acudir al Tribunal Supremo o al Constitucional.",
+        "11 de diciembre: la Junta Electoral Central rechazó por unanimidad los recursos de PP y Vox. Según elDiario.es, no vio indicios suficientes del fraude denunciado. Según Maldita, incorporó al expediente los escritos del PP y dejó constancia de su protesta, pero no los envió a la Fiscalía (el PP no pedía anular la votación); a Vox le negó las comprobaciones y la anulación de mesas, porque eso corresponde a los tribunales y sus alegaciones no justifican suspender la proclamación. Solo le dio la razón en que no estaba justificado dar por válidos cinco votos que al principio se habían considerado nulos. El diputado de Melilla queda proclamado sin cambios en el escrutinio.",
+        "Contra esa decisión ya solo cabe ir a los tribunales: acudir al Tribunal Supremo o al Constitucional. PP y Vox han dicho que lo harán «si fuera necesario». Según elDiario.es, el Constitucional solo admite repetir una votación cuando los indicios de fraude son claros.",
+        "11 de diciembre: también circula un vídeo de «jóvenes marroquíes» que dicen en laSexta que les pagaron 50 euros por empadronarse en Melilla y votar al PSOE. Está hecho con inteligencia artificial: ver la ficha melilla-video-ia-marroquies-50-euros."
       ],
       "realData": {
         "value": "4.781 votos",
@@ -3783,8 +3816,13 @@
         "recurso",
         "recurren",
         "letrados",
-        "jec",
-        "junta electoral central"
+        "unanimidad",
+        "rechazado",
+        "tribunal supremo",
+        "supremo",
+        "constitucional",
+        "contencioso",
+        "proclamado"
       ],
       "sources": [
         {
@@ -3840,8 +3878,12 @@
           "url": "https://www.eldiario.es/politica/letrados-junta-electoral-central-proponen-rechazar-recurso-vox-pp-repetir-elecciones-melilla_1_13728626.html"
         },
         {
-          "name": "Maldita: el voto de Melilla, preguntas y respuestas (actualizado el 10 de diciembre)",
-          "url": "https://maldita.es/desinfo/20261210/voto-melilla-29n-preguntas-respuestas/"
+          "name": "Maldita: el voto de Melilla, preguntas y respuestas (actualizado el 11 de diciembre)",
+          "url": "https://maldita.es/desinfo/20261211/voto-melilla-29n-preguntas-respuestas/"
+        },
+        {
+          "name": "elDiario.es: la Junta Electoral Central rechaza por unanimidad repetir las elecciones en Melilla",
+          "url": "https://www.eldiario.es/politica/junta-electoral-rechaza-unanimidad-recurso-vox-pp-repetir-elecciones-melilla_1_13730201.html"
         }
       ]
     },
@@ -4966,6 +5008,114 @@
         {
           "name": "Maldita: el «desfile nazi» de Málaga es de las fiestas de Villena",
           "url": "https://maldita.es/desinfo/20261210/este-video-muestra-un-desfile-nazi-en-malaga-en-diciembre-de-2026/"
+        }
+      ]
+    },
+    {
+      "id": "melilla-video-ia-marroquies-50-euros",
+      "claim": "Vídeo de laSexta: jóvenes marroquíes cuentan que les ofrecieron 50 euros por meterlos en el censo de Melilla, llevarlos en furgoneta y votar al PSOE",
+      "verdict": "falso",
+      "summary": "El vídeo no es una entrevista de laSexta: está generado con inteligencia artificial. Lo publica una cuenta que se presenta como productora audiovisual y de IA, y las propias redes donde circula lo marcan como contenido creado con IA.",
+      "facts": [
+        "Circula desde el 10 de diciembre en Instagram, Facebook y YouTube, publicado por la cuenta «Jaranor Films», que se describe como «Productor Audiovisual & IA». En las tres plataformas aparece la etiqueta de contenido generado con IA.",
+        "El micrófono que se ve no es el de laSexta: no coinciden la forma, los colores ni el logotipo.",
+        "El texto habla de «hasta cuatro farmacias» en unos metros y la imagen enseña tres seguidas. En Melilla tiene que haber al menos 250 metros entre dos farmacias, según su boletín oficial.",
+        "La matrícula de la furgoneta que aparece detrás de los jóvenes es ilegible, algo habitual en imágenes generadas con IA.",
+        "No hay ninguna prueba de pagos por votar en Melilla el 29N: la Junta Electoral Central rechazó el 11 de diciembre los recursos de PP y Vox por falta de indicios (ver la ficha melilla-compra-votos-75-euros)."
+      ],
+      "realData": {
+        "value": "Vídeo generado con IA",
+        "detail": "No es una entrevista real de laSexta. La cuenta que lo publica se dedica a hacer vídeos con IA, y Instagram, Facebook y YouTube lo etiquetan como contenido creado con IA.",
+        "source": "https://maldita.es/desinfo/20261211/este-video-muestra-una-entrevista-de-la-sexta-a-jovenes-marroquies-explicando-que-les-ofrecieron-50-euros-a-cada-uno-para-incluirlos-en-el-censo-llevarlos-en-furgoneta-a-melilla-y-votar-al-psoe/"
+      },
+      "date": "2026-12-11",
+      "topics": [
+        "censo",
+        "ia"
+      ],
+      "about": [
+        "PSOE",
+        "Migrantes",
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "melilla",
+        "marroquies",
+        "jovenes marroquies",
+        "50 euros",
+        "cincuenta euros",
+        "censo",
+        "empadronar",
+        "empadronamiento",
+        "furgoneta",
+        "lasexta",
+        "la sexta",
+        "entrevista",
+        "video",
+        "ia",
+        "inteligencia artificial",
+        "compra de votos",
+        "jaranor"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: el vídeo de los «jóvenes marroquíes» de Melilla está hecho con IA",
+          "url": "https://maldita.es/desinfo/20261211/este-video-muestra-una-entrevista-de-la-sexta-a-jovenes-marroquies-explicando-que-les-ofrecieron-50-euros-a-cada-uno-para-incluirlos-en-el-censo-llevarlos-en-furgoneta-a-melilla-y-votar-al-psoe/"
+        }
+      ]
+    },
+    {
+      "id": "andalucia-impuestos-ambientales",
+      "claim": "PP y Vox eliminan en Andalucía los impuestos a las emisiones contaminantes, a los vertidos al mar y a las bolsas de plástico a partir del 1 de enero",
+      "verdict": "contexto",
+      "summary": "No está aprobado. Son enmiendas de Vox a los presupuestos andaluces de 2027, admitidas a trámite, que se votan el 21 y el 22 de diciembre. Quitar estos tres impuestos ya figuraba en el acuerdo de Gobierno de PP y Vox en Andalucía, así que es probable que salga adelante, pero hoy siguen en vigor. Además, cobrar las bolsas de plástico es obligatorio en toda España por un real decreto estatal.",
+      "facts": [
+        "Una enmienda suprime los tres impuestos y otra elimina la Oficina Andaluza de Cambio Climático, cuyas funciones pasarían a la consejería competente.",
+        "Los impuestos sobre emisiones a la atmósfera (CO2, óxidos de nitrógeno y de azufre de instalaciones industriales) y sobre vertidos a aguas litorales son de 2003 y los pagan empresas, no particulares.",
+        "El impuesto andaluz sobre bolsas de plástico de un solo uso es de 2010 (en vigor desde 2011) y supone 5 céntimos por bolsa. Desde 2018 un real decreto estatal obliga a cobrar las bolsas en toda España, así que quitar el impuesto autonómico no las hace gratis.",
+        "Los presupuestos se aprueban definitivamente en dos plenos, el 21 y el 22 de diciembre de 2026.",
+        "Que «las empresas ya pueden contaminar» sin coste es una valoración, no un dato: la medida no está aprobada y otras normas ambientales siguen vigentes."
+      ],
+      "realData": {
+        "value": "Algo más de 4 millones de euros en 2025",
+        "detail": "Lo que recaudaron los tres impuestos en 2025 según la Consejería de Economía (citada por Público): vertidos, 3,2 millones; emisiones, 1,1 millones; bolsas, unos 94.000 euros. Vox y la consejera Carolina España hablan de un ahorro de casi 3 millones.",
+        "source": "https://maldita.es/desinfo/20261211/pp-y-vox-eliminan-tres-impuestos-medioambientales-en-andalucia-que-gravaban-las-emisiones-de-gases-a-la-atmosfera-los-vertidos-a-las-aguas-litorales-y-las-bolsas-de-plastico-de-un-solo-uso/"
+      },
+      "date": "2026-12-11",
+      "topics": [
+        "economia"
+      ],
+      "about": [
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "andalucia",
+        "impuestos",
+        "impuestos ambientales",
+        "impuestos medioambientales",
+        "medio ambiente",
+        "contaminar",
+        "contaminacion",
+        "emisiones",
+        "vertidos",
+        "bolsas",
+        "bolsas de plastico",
+        "plastico",
+        "presupuestos",
+        "enmiendas",
+        "junta de andalucia",
+        "moreno",
+        "cambio climatico",
+        "oficina de cambio climatico",
+        "eliminan",
+        "quitan",
+        "empresas"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: qué sabemos de la eliminación de tres impuestos ambientales en Andalucía",
+          "url": "https://maldita.es/desinfo/20261211/pp-y-vox-eliminan-tres-impuestos-medioambientales-en-andalucia-que-gravaban-las-emisiones-de-gases-a-la-atmosfera-los-vertidos-a-las-aguas-litorales-y-las-bolsas-de-plastico-de-un-solo-uso/"
         }
       ]
     }
