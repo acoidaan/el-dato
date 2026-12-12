@@ -93,6 +93,9 @@ const CASES = [
   ['el video del desfile nazi en malaga', 'desfile-nazi-malaga-villena', 1],
   ['la foto de feijoo con los narcos de fariña', 'feijoo-sito-minanco-foto-ia', 1],
   ['que han dicho los letrados de la junta electoral central de melilla', 'melilla-compra-votos-75-euros', 2],
+  ['el video de los jovenes marroquies que cobraron 50 euros por votar al psoe en melilla', 'melilla-video-ia-marroquies-50-euros', 2],
+  ['pp y vox quitan el impuesto de las bolsas de plastico en andalucia', 'andalucia-impuestos-ambientales', 1],
+  ['la junta electoral central ha dicho que no se repiten las elecciones en melilla', 'melilla-compra-votos-75-euros', 2],
 ];
 
 let failed = 0;
