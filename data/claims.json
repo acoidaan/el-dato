@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -102,7 +102,8 @@
       "summary": "Está en su programa electoral: derogarla y aprobar en su lugar una Ley de Concordia.",
       "facts": [
         "El secretario general del PP, Miguel Tellado, dijo que se derogaría en el primer Consejo de Ministros de Feijóo.",
-        "Es una promesa de programa: se cumplirá o no según lo que se apruebe en las Cortes."
+        "Es una promesa de programa: se cumplirá o no según lo que se apruebe en las Cortes.",
+        "El 10 de diciembre, ya tras las elecciones, la portavoz del PP Ester Muñoz confirmó en la COPE que el partido derogará la Ley de Memoria Democrática y también la de amnistía, y fijó el 23 de diciembre como plazo para cerrar un acuerdo con Vox."
       ],
       "date": "2026-11-09",
       "topics": [
@@ -116,7 +117,10 @@
         "memoria historica",
         "ley de concordia",
         "franco",
-        "fosas"
+        "fosas",
+        "ester munoz",
+        "derogar",
+        "amnistia"
       ],
       "sources": [
         {
@@ -130,6 +134,10 @@
         {
           "name": "elDiario.es: Tellado y la Ley de Memoria",
           "url": "https://www.eldiario.es/1_cc457a"
+        },
+        {
+          "name": "Catalunya Press: Ester Muñoz confirma la derogación de las leyes de memoria y amnistía",
+          "url": "https://www.catalunyapress.es/articulo/politica-nacional/2026-12-10/6126731-pp-confirma-derogara-leyes-amnistia-memoria-democratica-fija-fecha-pactar-vox"
         }
       ]
     },
@@ -1390,7 +1398,7 @@
       "id": "mayoria-pp-vox",
       "claim": "PP y Vox tienen mayoría absoluta",
       "verdict": "cierto",
-      "summary": "Según el escrutinio provisional, el PP ganó con 132 escaños y el 32,53% de los votos, y Vox obtuvo 52. Juntos suman 184, por encima de los 176 de la mayoría absoluta. El voto exterior (CERA), contado en el escrutinio general, ha cambiado un escaño entre PSOE y BNG en A Coruña y ha dejado igual Asturias, pero no cambia la mayoría. Vox recurrió el voto exterior en todas las provincias; el 11 de diciembre la Junta Electoral Central rechazó los primeros recursos y ya se entregan credenciales en esas provincias. El resto se resuelve como tarde el 15 de diciembre.",
+      "summary": "Según el escrutinio provisional, el PP ganó con 132 escaños y el 32,53% de los votos, y Vox obtuvo 52. Juntos suman 184, por encima de los 176 de la mayoría absoluta. El voto exterior (CERA), contado en el escrutinio general, ha cambiado un escaño entre PSOE y BNG en A Coruña y ha dejado igual Asturias, pero no cambia la mayoría. Vox recurrió el voto exterior en todas las provincias, pero la Junta Electoral Central rechazó los recursos el 11 y el 12 de diciembre y ordenó proclamar a los electos. La constitución de las Cortes sigue fijada para el 23 de diciembre.",
       "facts": [
         "El PSOE quedó segundo con el 28,87%. La noche electoral tenía 116 escaños; con el voto exterior suma 117, porque en A Coruña gana el último escaño, que era del BNG (que baja de 3 a 2).",
         "El PP saca cinco escaños menos que en 2023; Vox, 19 más.",
@@ -1404,7 +1412,9 @@
         "A 9 de diciembre varias juntas provinciales (A Coruña, Gipuzkoa, Córdoba, Navarra y Bizkaia) ya habían rechazado investigar el voto exterior como pedía Vox; esas decisiones se pueden recurrir ante la Junta Electoral Central. El Congreso iba a retomar el 10 de diciembre la recepción de credenciales donde fuera posible.",
         "11 de diciembre: la Junta Electoral Central rechazó los primeros recursos de Vox contra el voto exterior. Según Maldita y Demócrata fueron 13 (Castellón, Valencia, Palencia, Ávila, Segovia, Gipuzkoa, Cuenca, Tarragona, Cáceres, Burgos, Baleares, Las Palmas y Ceuta), inadmitidos por presentarse fuera de plazo: había un día desde el final del escrutinio general. Maldita añade que en ocho la JEC dice además que los datos de Vox no son indicios suficientes para hacer comprobaciones. Otros medios hablan de 12 en la primera tanda.",
         "En esas provincias ya se pueden expedir las credenciales de los diputados. Contra los acuerdos de la JEC no cabe otro recurso administrativo: Vox solo podría ir al recurso contencioso-electoral. La JEC verá los recursos que quedan en otra reunión; el plazo para resolverlos acaba el 15 de diciembre, la proclamación debe cerrarse el 16 y la constitución de las Cortes sigue fijada para el 23.",
-        "Vox basa sus recursos en que el voto exterior del PSOE casi se duplicó (de 42.140 a 81.477 papeletas, según Vox). Con los datos provisionales de 43 de las 52 circunscripciones que recoge Infobae, el partido que más creció en voto exterior en porcentaje fue el propio Vox (+119%), por delante del PSOE (alrededor de +98%)."
+        "Vox basa sus recursos en que el voto exterior del PSOE casi se duplicó (de 42.140 a 81.477 papeletas, según Vox). Con los datos provisionales de 43 de las 52 circunscripciones que recoge Infobae, el partido que más creció en voto exterior en porcentaje fue el propio Vox (+119%), por delante del PSOE (alrededor de +98%).",
+        "12 de diciembre: la Junta Electoral Central desestimó los recursos de Vox contra el voto exterior en otras 35 provincias y ordenó a las juntas provinciales proclamar a los electos y expedir sus credenciales, que se pueden presentar hasta el 22. Dice que la ley solo permite reclamar por incidencias que consten en las actas, que un resultado inesperado no es por sí solo un indicio, y que los representantes de Vox firmaron las actas sin protestar. En varias provincias, además, las reclamaciones llegaron fuera de plazo.",
+        "Con estos acuerdos se agota la vía administrativa. A Vox le queda presentar, en tres días, un recurso contencioso-electoral ante el Tribunal Supremo contra la proclamación de cada circunscripción; eso no paraliza la sesión constitutiva del 23 de diciembre."
       ],
       "date": "2026-11-30",
       "topics": [
@@ -1445,7 +1455,12 @@
         "rechaza",
         "fuera de plazo",
         "recursos vox",
-        "cera"
+        "cera",
+        "proclamados",
+        "diputados electos",
+        "supremo",
+        "contencioso electoral",
+        "35 provincias"
       ],
       "sources": [
         {
@@ -1515,6 +1530,14 @@
         {
           "name": "Infobae: el calendario no cambia y Vox es quien más crece en voto exterior",
           "url": "https://www.infobae.com/espana/2026/12/11/vox-no-logra-alterar-el-calendario-con-su-ofensiva-contra-el-voto-exterior-la-junta-electoral-central-descarta-que-se-tenga-que-aplazar-la-constitucion-de-las-cortes/"
+        },
+        {
+          "name": "Infobae (Europa Press): la JEC desestima los recursos de Vox en 35 provincias",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/12/la-junta-electoral-central-desestima-los-recursos-de-vox-contra-el-escrutinio-del-voto-exterior-en-35-provincias/"
+        },
+        {
+          "name": "Estrella Digital: proclamación de electos y plazos tras el acuerdo de la JEC",
+          "url": "https://www.estrelladigital.es/espana/junta-electoral-central-rechaza-recursos-vox-voto-cera-35-provincias-proclamacion-electos/20261212161200455054.html"
         }
       ],
       "realData": {
@@ -5116,6 +5139,84 @@
         {
           "name": "Maldita: qué sabemos de la eliminación de tres impuestos ambientales en Andalucía",
           "url": "https://maldita.es/desinfo/20261211/pp-y-vox-eliminan-tres-impuestos-medioambientales-en-andalucia-que-gravaban-las-emisiones-de-gases-a-la-atmosfera-los-vertidos-a-las-aguas-litorales-y-las-bolsas-de-plastico-de-un-solo-uso/"
+        }
+      ]
+    },
+    {
+      "id": "vox-voto-exterior-psoe-fraude",
+      "claim": "El voto exterior del PSOE ha crecido de forma desproporcionada: es un indicio de irregularidades en el recuento",
+      "verdict": "enganoso",
+      "summary": "Es verdad que el voto exterior del PSOE casi se duplicó, pero no es un caso aislado: el de Vox creció todavía más en porcentaje y el número de votantes desde el extranjero subió en general. La Junta Electoral Central rechazó los recursos de Vox: dice que un resultado distinto del esperado no es por sí solo un indicio de fraude y que los representantes de Vox firmaron las actas sin protestar. Vox no ha presentado pruebas de irregularidades.",
+      "facts": [
+        "Vox recurrió el 9 de diciembre el recuento del voto de los residentes en el extranjero (CERA) en todas las provincias. Según sus cifras, las papeletas del PSOE en el exterior pasaron de 42.140 a 81.477.",
+        "Con los datos que ha recopilado Público, entre 2023 y 2026 el voto exterior del PSOE creció un 97,5% (de 57.746 a 114.057 votos), el de Vox un 112,4% (de 22.765 a 48.355) y el del PP un 48,3% (de 66.196 a 98.159). Público avisa de que le faltan datos de Vox en alguna provincia.",
+        "Infobae llegó a una conclusión parecida con datos provisionales de 43 de las 52 circunscripciones: el partido que más creció en voto exterior en porcentaje fue Vox (+119%), por delante del PSOE (alrededor de +98%).",
+        "La participación desde el extranjero ha subido: según la Junta Electoral Central votaron 145.908 personas en 2019 y 203.115 en 2023, y en 2026 las papeletas a las principales candidaturas superan las 311.000. El censo exterior creció un 14,4%.",
+        "El voto exterior solo ha cambiado un escaño, en A Coruña, que pasa del BNG al PSOE. Según Público, ni anulándolo entero ganarían PP o Vox algún diputado.",
+        "El 11 y el 12 de diciembre la Junta Electoral Central desestimó los recursos. Recuerda que la ley electoral limita las reclamaciones a incidencias que consten en las actas y que no cabe una revisión general sin indicios objetivos. En varias provincias Vox reclamó fuera de plazo.",
+        "Las juntas provinciales acreditaron que apartaron sin abrir los sobres de los electores cuyo voto suspendió el Supremo (los de la ley de nietos): el expediente cita 412 en Barcelona y 126 en León.",
+        "Vox se queja de que no ha podido ver parte de la documentación (por qué se descartaron algunos votos, listas de votantes, actas de los consulados). Son dudas sobre el procedimiento, no pruebas de que se contaran votos indebidos.",
+        "Vox aún puede ir al Tribunal Supremo con un recurso contencioso-electoral contra la proclamación de los electos."
+      ],
+      "realData": {
+        "value": "PSOE +97,5%; Vox +112,4%",
+        "detail": "Crecimiento del voto exterior entre 2023 y 2026 según los datos recopilados por Público: PSOE de 57.746 a 114.057 votos, Vox de 22.765 a 48.355 y PP de 66.196 a 98.159 (+48,3%). Las cifras que usa Vox para el PSOE (de 42.140 a 81.477) son distintas porque salen de su propio recuento.",
+        "source": "https://www.publico.es/politica/partidos/cuatro-datos-desmontan-bulo-vox-sobre-voto-exterior.html"
+      },
+      "date": "2026-12-09",
+      "topics": [
+        "resultados",
+        "proceso"
+      ],
+      "about": [
+        "Vox",
+        "PSOE",
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "voto exterior",
+        "voto cera",
+        "cera",
+        "extranjero",
+        "residentes en el extranjero",
+        "voto desde fuera",
+        "emigrantes",
+        "consulados",
+        "psoe duplica",
+        "se ha duplicado",
+        "desproporcionado",
+        "fraude",
+        "pucherazo",
+        "irregularidades",
+        "recurso de vox",
+        "recursos",
+        "junta electoral central",
+        "jec",
+        "actas",
+        "ley de nietos",
+        "no escrutables",
+        "supremo"
+      ],
+      "sources": [
+        {
+          "name": "Público: los datos del voto exterior frente a los recursos de Vox",
+          "url": "https://www.publico.es/politica/partidos/cuatro-datos-desmontan-bulo-vox-sobre-voto-exterior.html"
+        },
+        {
+          "name": "Infobae (Europa Press): la JEC desestima los recursos de Vox en 35 provincias",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/12/la-junta-electoral-central-desestima-los-recursos-de-vox-contra-el-escrutinio-del-voto-exterior-en-35-provincias/"
+        },
+        {
+          "name": "Infobae: Vox es quien más crece en voto exterior",
+          "url": "https://www.infobae.com/espana/2026/12/11/vox-no-logra-alterar-el-calendario-con-su-ofensiva-contra-el-voto-exterior-la-junta-electoral-central-descarta-que-se-tenga-que-aplazar-la-constitucion-de-las-cortes/"
+        },
+        {
+          "name": "Vozpópuli: lo que Vox dice no poder comprobar en sus recursos",
+          "url": "https://www.vozpopuli.com/espana/vox-denuncia-que-la-autoridad-electoral-oculta-los-datos-clave-para-confirmar-la-manipulacion-del-voto.html"
+        },
+        {
+          "name": "elDiario.es: Vox recurre el voto exterior en todas las provincias",
+          "url": "https://www.eldiario.es/politica/vox-recurre-recuento-voto-exterior-provincias-e-insiste-pruebas-sospechas-cera_1_13723909.html"
         }
       ]
     }
