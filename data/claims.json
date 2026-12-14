@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -1678,8 +1678,8 @@
     {
       "id": "agresion-bambu-29n",
       "claim": "Dos simpatizantes de Vox dieron una paliza a un chico homosexual frente a la sede de Vox en Madrid la noche de las elecciones",
-      "verdict": "sin-pruebas",
-      "summary": "Se viralizó en Instagram y en X la misma noche electoral, pero nadie ha aportado pruebas. La Policía Nacional dice a Maldita que no tiene constancia de una agresión así, y el SAMUR, que tenía un dispositivo en la sede de Vox, no atendió a nadie allí. Ningún medio ni fuente oficial lo recoge.",
+      "verdict": "falso",
+      "summary": "No hay ninguna prueba de esa agresión y la propia cuenta que lo difundió pidió perdón y borró la publicación: reconoció que había publicado sin verificar un testimonio y que la persona que se lo contó la bloqueó y desapareció sin dar las pruebas que le pidió. La Policía Nacional no tiene constancia de una agresión así y el SAMUR, que tenía un dispositivo en la sede de Vox, no atendió a nadie allí. Maldita la califica ahora de falsa.",
       "facts": [
         "Las publicaciones dicen que los agresores le gritaron \"ahora no tenéis quien os defienda\". El contenido original salió de la cuenta de Instagram «Altavoznecesario».",
         "Vox celebró su noche electoral en su sede de la calle Bambú, en Madrid, desde las 20:00.",
@@ -1689,7 +1689,8 @@
         "Varios medios cubrían esa noche la sede de Vox en la calle Bambú y ninguno ha informado de la agresión.",
         "Una de las cuentas que lo difundió escribió después que, si era un bulo, no hacía ningún favor.",
         "La cuenta que lo publicó aseguró en los comentarios que la víctima grabaría un vídeo y que tenía un parte de lesiones, pero a la mañana del 1 de diciembre no había publicado ni lo uno ni lo otro.",
-        "Que no haya pruebas no demuestra que no ocurriera: si aparece una denuncia o un parte, la ficha se actualizará. Hasta entonces, no lo compartas como un hecho."
+        "La noche del 1 de diciembre la cuenta «Altavoznecesario» publicó una disculpa: dijo que la gravedad de lo que le contaron y las ganas de darle visibilidad la llevaron a publicar información sin verificar, y que quien le dio el testimonio la bloqueó sin aportar las pruebas. La publicación original se borró.",
+        "El 2 de diciembre Maldita actualizó su artículo: pasó de una alerta por falta de pruebas a calificar el contenido de falso."
       ],
       "date": "2026-11-30",
       "topics": [
@@ -1712,12 +1713,15 @@
         "noche electoral",
         "pegaron",
         "simpatizantes de vox",
-        "no teneis quien os defienda"
+        "no teneis quien os defienda",
+        "bulo",
+        "disculpa",
+        "altavoznecesario"
       ],
       "sources": [
         {
-          "name": "Maldita: «Cuidado con el contenido» sobre la supuesta agresión",
-          "url": "https://maldita.es/desinfo/20261201/un-chico-homosexual-es-agredido-fisicamente-en-madrid-frente-la-sede-de-vox-por-dos-simpatizantes-mientras-le-gritaban-ahora-no-teneis-quien-os-defienda-el-29n/"
+          "name": "Maldita: la supuesta agresión frente a la sede de Vox es falsa",
+          "url": "https://maldita.es/desinfo/20261202/un-chico-homosexual-es-agredido-fisicamente-en-madrid-frente-la-sede-de-vox-por-dos-simpatizantes-mientras-le-gritaban-ahora-no-teneis-quien-os-defienda-el-29n/"
         },
         {
           "name": "Vox: convocatoria de la noche electoral en Bambú",

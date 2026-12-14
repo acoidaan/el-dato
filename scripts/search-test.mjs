@@ -99,6 +99,7 @@ const CASES = [
   ['vox dice que el voto del extranjero del psoe se ha duplicado y que es un pucherazo', 'vox-voto-exterior-psoe-fraude', 2],
   ['la junta electoral ha tumbado los recursos de vox del voto exterior', 'vox-voto-exterior-psoe-fraude', 3],
   ['cuando proclaman a los diputados electos', 'mayoria-pp-vox', 3],
+  ['la cuenta que dijo lo de la agresion homofoba en bambu ha pedido perdon', 'agresion-bambu-29n', 2],
 ];
 
 let failed = 0;
