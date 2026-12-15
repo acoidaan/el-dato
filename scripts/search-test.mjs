@@ -100,6 +100,8 @@ const CASES = [
   ['la junta electoral ha tumbado los recursos de vox del voto exterior', 'vox-voto-exterior-psoe-fraude', 3],
   ['cuando proclaman a los diputados electos', 'mayoria-pp-vox', 3],
   ['la cuenta que dijo lo de la agresion homofoba en bambu ha pedido perdon', 'agresion-bambu-29n', 2],
+  ['han echado a intxaurrondo de la tele y la cambian por joaquin prat', 'intxaurrondo-despedida-rtve', 1],
+  ['sanchez y feijoo se han reunido en la moncloa para el traspaso', 'sanchez-huido-republica-dominicana', 3],
 ];
 
 let failed = 0;

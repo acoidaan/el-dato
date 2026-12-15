@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -4853,11 +4853,12 @@
       "id": "sanchez-huido-republica-dominicana",
       "claim": "Pedro Sánchez ha huido a República Dominicana con Begoña Gómez después de dejar la secretaría general del PSOE",
       "verdict": "sin-pruebas",
-      "summary": "No hay ninguna prueba de ese viaje. Desde que anunció el 30 de noviembre que deja la secretaría general del PSOE, Sánchez ha seguido con actos públicos y al frente del Gobierno en funciones: presidió los Consejos de Ministros del 1 y el 9 de diciembre y estuvo en los actos del Día de la Constitución el 6. Los mensajes que lo afirman citan a un cargo socialista sin identificar.",
+      "summary": "No hay ninguna prueba de ese viaje. Desde que anunció el 30 de noviembre que deja la secretaría general del PSOE, Sánchez ha seguido con actos públicos y al frente del Gobierno en funciones: presidió los Consejos de Ministros del 1 y el 9 de diciembre estuvo en los actos del Día de la Constitución el 6 y el 14 recibió a Feijóo en la Moncloa para empezar el traspaso de poderes. Los mensajes que lo afirman citan a un cargo socialista sin identificar.",
       "facts": [
         "El mensaje más difundido, en X, asegura que Sánchez «está volando» a República Dominicana y que «no coge el teléfono», según un supuesto cargo socialista del que no da el nombre. Otras publicaciones dicen que la pareja «baraja» irse a vivir allí.",
         "La agenda oficial de la Moncloa recoge que Sánchez presidió el Consejo de Ministros el 1 y el 9 de diciembre, y el 6 participó en Madrid en los actos del aniversario de la Constitución, según comprobó Maldita.",
         "El 9 de diciembre la portavoz del Gobierno en funciones, Elma Saiz, anunció una reunión entre Sánchez y Feijóo para empezar el traspaso de poderes. Ambas partes la han fijado para el lunes 14 de diciembre en la Moncloa.",
+        "La reunión se celebró el 14 de diciembre en la Moncloa y duró unas dos horas. Feijóo la describió como «cordial» y anunció que Vox participará en el traspaso. Por el Gobierno en funciones lo coordinan Félix Bolaños y Diego Rubio.",
         "La cumbre del Consejo Europeo prevista para el 17 y 18 de diciembre se ha aplazado a enero a petición de Sánchez, porque su Gobierno está en funciones.",
         "Sánchez sigue siendo presidente en funciones hasta que el Congreso invista a un nuevo presidente. Maldita no puede comprobar qué planes tiene la pareja para después.",
         "Que Begoña Gómez tenga o tramite la nacionalidad dominicana es un bulo distinto, de 2025, que el Gobierno dominicano negó a Maldita."
@@ -4888,7 +4889,9 @@
         "secretaria general",
         "dimision",
         "en funciones",
-        "traspaso"
+        "traspaso",
+        "reunion con feijoo",
+        "moncloa"
       ],
       "sources": [
         {
@@ -4906,6 +4909,10 @@
         {
           "name": "Politico: la cumbre europea se aplaza por las elecciones españolas",
           "url": "https://www.politico.eu/article/antonio-costa-pushes-eu-budget-summit-back-to-2027-due-to-spanish-election/"
+        },
+        {
+          "name": "Infobae (Europa Press): la reunión Sánchez-Feijóo del 14 de diciembre",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/14/feijoo-incluye-a-vox-en-el-traspaso-de-poderes-y-abascal-designara-a-un-cargo-para-recibir-esa-informacion/"
         }
       ]
     },
@@ -5221,6 +5228,57 @@
         {
           "name": "elDiario.es: Vox recurre el voto exterior en todas las provincias",
           "url": "https://www.eldiario.es/politica/vox-recurre-recuento-voto-exterior-provincias-e-insiste-pruebas-sospechas-cera_1_13723909.html"
+        }
+      ]
+    },
+    {
+      "id": "intxaurrondo-despedida-rtve",
+      "claim": "Silvia Intxaurrondo ha sido despedida de RTVE y la sustituirá Joaquín Prat, de la mano de la productora de Ana Rosa",
+      "verdict": "falso",
+      "summary": "A 14 de diciembre Intxaurrondo sigue en RTVE: ese día presentó «La hora de La 1» y RTVE ha negado a Maldita que la hayan despedido o sustituido. El mensaje parte de un comentario en un programa de radio sobre proyectos que se estarían presentando para posibles cambios en TVE después de las elecciones, que no hablaba de ningún despido ni citaba fuentes.",
+      "facts": [
+        "Circula desde el 13 de diciembre en redes sociales con capturas de pantalla. Una de las cuentas que lo difunden lo atribuye al programa «Versió» de RAC1.",
+        "En ese programa, el 11 de diciembre, un colaborador dijo que productoras como la de Ana Rosa Quintana (Unicorn Content) estarían «presentando proyectos» ante posibles cambios en TVE, y mencionó a Joaquín Prat. No citó ninguna fuente ni dijo que Intxaurrondo estuviera despedida.",
+        "Maldita comprobó que el programa del 14 de diciembre lo presentó Intxaurrondo, y RTVE le confirmó que no ha sido despedida ni sustituida.",
+        "Todavía no hay nuevo Gobierno ni se sabe quién dirigirá RTVE: la dirección actual tiene mandato hasta 2030, aunque el Congreso podría cesar antes al presidente (lo explicamos en la ficha sobre el decreto para cesar al presidente de RTVE)."
+      ],
+      "realData": {
+        "value": "Sigue en RTVE",
+        "detail": "A 14 de diciembre de 2026 Intxaurrondo seguía presentando «La hora de La 1» y RTVE negó que haya sido despedida o sustituida. No hay ninguna fuente pública sobre un fichaje de Joaquín Prat más allá del comentario en RAC1.",
+        "source": "https://maldita.es/desinfo/20261214/silvia-intxaurrondo-es-despedida-de-rtve-y-sera-sustituida-por-joaquin-prat-de-la-mano-de-la-productora-de-ana-rosa/"
+      },
+      "date": "2026-12-14",
+      "topics": [
+        "derechos"
+      ],
+      "about": [
+        "RTVE"
+      ],
+      "keywords": [
+        "intxaurrondo",
+        "silvia intxaurrondo",
+        "rtve",
+        "tve",
+        "la 1",
+        "la hora de la 1",
+        "despedida",
+        "despido",
+        "la echan",
+        "la han echado",
+        "sustituida",
+        "joaquin prat",
+        "prat",
+        "ana rosa",
+        "unicorn",
+        "productora",
+        "rac1",
+        "versio",
+        "television publica"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: Intxaurrondo sigue en RTVE a 14 de diciembre",
+          "url": "https://maldita.es/desinfo/20261214/silvia-intxaurrondo-es-despedida-de-rtve-y-sera-sustituida-por-joaquin-prat-de-la-mano-de-la-productora-de-ana-rosa/"
         }
       ]
     }
