@@ -5281,6 +5281,66 @@
           "url": "https://maldita.es/desinfo/20261214/silvia-intxaurrondo-es-despedida-de-rtve-y-sera-sustituida-por-joaquin-prat-de-la-mano-de-la-productora-de-ana-rosa/"
         }
       ]
+    },
+    {
+      "id": "baliza-v16-deja-obligatoria-29n",
+      "claim": "Tras las elecciones del 29N la baliza V-16 ha dejado de ser obligatoria",
+      "verdict": "falso",
+      "summary": "La baliza V-16 conectada sigue siendo obligatoria: es la única señal válida para un coche inmovilizado desde el 1 de enero de 2026 y su regulación no ha cambiado después de las elecciones. Un nuevo Gobierno podría modificarla con un real decreto, pero todavía no hay Gobierno nuevo ni ninguna decisión oficial.",
+      "facts": [
+        "La V-16 conectada sustituye a los triángulos desde el 1 de enero de 2026. La regula el Reglamento General de Vehículos, que tiene rango de real decreto: para aplazarla o cambiarla no hace falta una ley, basta con que el Gobierno apruebe otro real decreto.",
+        "Después del 29N el Gobierno sigue en funciones hasta la investidura y Pere Navarro sigue al frente de la DGT. A principios de diciembre no había ninguna decisión oficial para recuperar los triángulos.",
+        "Vox registró en diciembre de 2025 una proposición no de ley para suspender la obligatoriedad y permitir los triángulos; el PP ha criticado la medida. Ninguna de esas propuestas está en vigor.",
+        "No es el primer bulo sobre la V-16: en septiembre circuló que dejaría de ser obligatoria el 1 de octubre, y la DGT lo desmintió.",
+        "No llevar una baliza válida es una infracción leve (unos 80 euros); no señalizar bien un vehículo inmovilizado es grave (hasta 200 euros)."
+      ],
+      "realData": {
+        "value": "Obligatoria desde el 1 de enero de 2026",
+        "detail": "La V-16 conectada es la única señal válida para un vehículo inmovilizado. Nada de lo prometido en campaña sobre ella está en vigor, y cambiarla exigiría un real decreto del nuevo Gobierno.",
+        "source": "https://www.carwow.es/noticias/8807/resultado-electoral-29n-que-cambia-coche-plan-auto-zbe-v16-dgt"
+      },
+      "date": "2026-12-14",
+      "topics": [
+        "seguridad"
+      ],
+      "about": [
+        "Vox",
+        "PP"
+      ],
+      "keywords": [
+        "baliza",
+        "v16",
+        "v-16",
+        "baliza v16",
+        "triangulos",
+        "dgt",
+        "coche",
+        "averia",
+        "obligatoria",
+        "ya no es obligatoria",
+        "quitan la baliza",
+        "multa",
+        "pere navarro",
+        "nuevo gobierno"
+      ],
+      "sources": [
+        {
+          "name": "Carwow: qué puede cambiar para tu coche tras el 29N",
+          "url": "https://www.carwow.es/noticias/8807/resultado-electoral-29n-que-cambia-coche-plan-auto-zbe-v16-dgt"
+        },
+        {
+          "name": "Autopista: la V-16 sigue obligatoria a la espera del nuevo Gobierno",
+          "url": "https://www.autopista.es/noticias-motor/adios-definitivo-baliza-v16-polemica-vuelve-poner-en-duda-dispositivo-obligatorio_337141_102.html"
+        },
+        {
+          "name": "Transporte Profesional: la DGT desmiente el bulo de octubre",
+          "url": "https://transporteprofesional.es/legislacion-normativa-transporte-logistica/fin-a-los-bulos-la-v-16-sigue-siendo-obligatoria-para-todos-los-usuarios-de-la-carretera"
+        },
+        {
+          "name": "Newtral: la V-16 sigue siendo obligatoria tras el 29N (no se ha podido leer)",
+          "url": "https://www.newtral.es/cambios-baliza-v-16-obligatoria-29n/20261214/"
+        }
+      ]
     }
   ]
 }
