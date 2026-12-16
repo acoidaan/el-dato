@@ -101,6 +101,8 @@ const CASES = [
   ['cuando proclaman a los diputados electos', 'mayoria-pp-vox', 3],
   ['la cuenta que dijo lo de la agresion homofoba en bambu ha pedido perdon', 'agresion-bambu-29n', 2],
   ['han echado a intxaurrondo de la tele y la cambian por joaquin prat', 'intxaurrondo-despedida-rtve', 1],
+  ['el video de la playa de ceuta limpia despues de 10 dias de gobierno de pp y vox', 'ceuta-playa-ribera-10-dias-pp-vox', 1],
+  ['hay 10 millones de extranjeros y solo cotizan 3 y pico', 'extranjeros-10-millones-cotizan', 1],
   ['sanchez y feijoo se han reunido en la moncloa para el traspaso', 'sanchez-huido-republica-dominicana', 3],
 ];
 
