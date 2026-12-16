@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -5279,6 +5279,109 @@
         {
           "name": "Maldita: Intxaurrondo sigue en RTVE a 14 de diciembre",
           "url": "https://maldita.es/desinfo/20261214/silvia-intxaurrondo-es-despedida-de-rtve-y-sera-sustituida-por-joaquin-prat-de-la-mano-de-la-productora-de-ana-rosa/"
+        }
+      ]
+    },
+    {
+      "id": "ceuta-playa-ribera-10-dias-pp-vox",
+      "claim": "Vídeo: la playa de la Ribera de Ceuta, vacía y limpia tras «10 días de gobierno» de PP y Vox",
+      "verdict": "falso",
+      "summary": "PP y Vox no gobiernan: a 14 de diciembre el Gobierno de PSOE y Sumar sigue en funciones y PP y Vox todavía negocian. Además, la playa ya se veía así antes de las elecciones: hay un vídeo del 10 de octubre de 2026 en el que aparece igual de vacía.",
+      "facts": [
+        "El vídeo, con la fecha del 9 de diciembre sobreimpresa, circula en X presentado como el resultado de «10 días de gobierno» de PP y Vox.",
+        "Maldita localizó un vídeo publicado por La Gaceta en X el 10 de octubre de 2026, a raíz de un incidente con periodistas alemanes, en el que la playa de la Ribera aparece igual de vacía. Es decir, el estado de la playa es anterior al 29N.",
+        "Tras las elecciones, el Gobierno saliente sigue en funciones hasta la investidura. Según EFE, el 13 de diciembre PP y Vox negociaban un acuerdo de Gobierno con el objetivo de cerrarlo antes del 23 de diciembre, cuando se constituyen las Cortes.",
+        "Maldita ya había desmentido otros vídeos antiguos de Ceuta difundidos como si mostraran medidas de un Gobierno de PP y Vox (lo contamos en la ficha sobre las supuestas deportaciones de Ceuta)."
+      ],
+      "realData": {
+        "value": "Gobierno en funciones de PSOE y Sumar",
+        "detail": "A 14 de diciembre de 2026 PP y Vox no gobiernan: no ha habido investidura. La playa ya se veía vacía en un vídeo del 10 de octubre de 2026, antes de las elecciones.",
+        "source": "https://maldita.es/desinfo/20261215/este-video-muestra-la-playa-de-la-ribera-en-ceuta-limpia-tras-10-dias-de-gobierno-de-pp-y-vox/"
+      },
+      "date": "2026-12-14",
+      "topics": [
+        "migracion",
+        "resultados"
+      ],
+      "about": [
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "ceuta",
+        "playa",
+        "la ribera",
+        "playa de la ribera",
+        "limpia",
+        "vacia",
+        "10 dias",
+        "diez dias",
+        "gobierno de pp y vox",
+        "ya se nota",
+        "efecto",
+        "video",
+        "migrantes",
+        "inmigrantes",
+        "campamento"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: la playa ya estaba así antes de las elecciones",
+          "url": "https://maldita.es/desinfo/20261215/este-video-muestra-la-playa-de-la-ribera-en-ceuta-limpia-tras-10-dias-de-gobierno-de-pp-y-vox/"
+        }
+      ]
+    },
+    {
+      "id": "extranjeros-10-millones-cotizan",
+      "claim": "En España residen 10,4 millones de extranjeros y solo 3,6 millones cotizan a la Seguridad Social",
+      "verdict": "falso",
+      "summary": "Según el INE, en España viven 7,5 millones de extranjeros (1 de octubre de 2026). Los 10,4 millones salen de sumar a 3,4 millones de personas nacidas fuera que tienen nacionalidad española y, por tanto, no son extranjeras. De los extranjeros en edad de trabajar, algo más de la mitad estaban afiliados a la Seguridad Social.",
+      "facts": [
+        "La cifra circula en una publicación de X. Cuando otro usuario le señaló el error, el autor respondió que el cálculo «no es correcto desde un punto de vista puramente formal y administrativo».",
+        "El INE contaba 7.518.237 extranjeros residentes a 1 de octubre de 2026. Los 3.437.792 nacidos en el extranjero con nacionalidad española no son extranjeros.",
+        "Para comparar con la afiliación hay que mirar la población en edad de trabajar: el INE cuenta 5.840.819 extranjeros de 16 a 67 años a 1 de enero de 2026, el último dato por edades.",
+        "En diciembre de 2025 había 3.135.581 trabajadores extranjeros afiliados a la Seguridad Social, el 53,68% de ese grupo. En el conjunto de la población de esa edad la proporción era del 63,86% (21.844.414 afiliados de 34.248.017 personas).",
+        "Es un cálculo aproximado, porque cruza dos fuentes distintas (padrón y afiliación) y deja fuera a quien trabaja con otro régimen o en otro país. Lo explicamos también en la ficha sobre la frase de Abascal de que la mitad de los extracomunitarios no cotizan."
+      ],
+      "realData": {
+        "value": "7,5 millones de extranjeros; 53,68% afiliados",
+        "detail": "7.518.237 extranjeros residentes a 1 de octubre de 2026 (INE). De los 5.840.819 extranjeros de 16 a 67 años, 3.135.581 estaban afiliados a la Seguridad Social en diciembre de 2025 (53,68%, frente al 63,86% del total de la población de esa edad).",
+        "source": "https://maldita.es/desinfo/20261215/en-espana-residen-10-4-millones-de-extranjeros-y-de-ellos-3-6-cotizan-a-la-seguridad-social/"
+      },
+      "date": "2026-12-15",
+      "topics": [
+        "migracion",
+        "economia"
+      ],
+      "about": [
+        "Migrantes"
+      ],
+      "keywords": [
+        "extranjeros",
+        "inmigrantes",
+        "10 millones",
+        "10,4 millones",
+        "3,6 millones",
+        "cotizan",
+        "no cotizan",
+        "no trabajan",
+        "seguridad social",
+        "afiliados",
+        "afiliacion",
+        "paguitas",
+        "cuantos extranjeros hay",
+        "nacidos fuera",
+        "ine",
+        "padron"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: no son 10,4 millones de extranjeros",
+          "url": "https://maldita.es/desinfo/20261215/en-espana-residen-10-4-millones-de-extranjeros-y-de-ellos-3-6-cotizan-a-la-seguridad-social/"
+        },
+        {
+          "name": "INE: Estadística Continua de Población, 3.er trimestre de 2026",
+          "url": "https://www.ine.es/dyngs/Prensa/ECP3T26.htm"
         }
       ]
     }
