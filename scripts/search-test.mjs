@@ -104,6 +104,8 @@ const CASES = [
   ['el video de la playa de ceuta limpia despues de 10 dias de gobierno de pp y vox', 'ceuta-playa-ribera-10-dias-pp-vox', 1],
   ['hay 10 millones de extranjeros y solo cotizan 3 y pico', 'extranjeros-10-millones-cotizan', 1],
   ['sanchez y feijoo se han reunido en la moncloa para el traspaso', 'sanchez-huido-republica-dominicana', 3],
+  ['han condenado a vox a pagar 54000 euros a intxaurrondo', 'vox-condenado-intxaurrondo-54000', 1],
+  ['vox ha recurrido al supremo lo de melilla', 'melilla-compra-votos-75-euros', 2],
 ];
 
 let failed = 0;

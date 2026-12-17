@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -3773,7 +3773,7 @@
       "id": "melilla-compra-votos-75-euros",
       "claim": "En Melilla hubo reparto de papeletas en las puertas de los colegios, votos pagados a 75 euros y vehículos nodriza para llevar votantes desde la frontera, con investigados de Coalición por Melilla trabajando para el PSOE",
       "verdict": "sin-pruebas",
-      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. Interior niega que la Policía o la Guardia Civil tengan abierta una investigación, y el 6 de diciembre la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por falta de datos suficientes y descartó repetir la votación; PP y Vox recurrieron, y el 11 de diciembre la Junta Electoral Central rechazó por unanimidad sus recursos por no ver indicios suficientes de fraude. El escaño queda para el PSOE salvo que un tribunal diga otra cosa. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
+      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. Interior niega que la Policía o la Guardia Civil tengan abierta una investigación, y el 6 de diciembre la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por falta de datos suficientes y descartó repetir la votación; PP y Vox recurrieron, y el 11 de diciembre la Junta Electoral Central rechazó por unanimidad sus recursos por no ver indicios suficientes de fraude. El escaño queda para el PSOE salvo que un tribunal diga otra cosa: el 15 de diciembre Vox presentó un recurso contencioso-electoral para que el Tribunal Supremo anule la elección en Melilla. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
       "facts": [
         "La causa de 2023 existe: la Operación Santiago-Rusadir investiga a 51 personas por compra de votos por correo en las municipales de 2023, con informes de la UDEF en un juzgado de Melilla. Sigue en instrucción, sin juicio. Coalición por Melilla (CpM) está en una de sus seis piezas.",
         "El Español identifica por sus iniciales a uno de esos investigados, que aparece en una imagen del PSOE de Melilla agradeciendo su ayuda en la campaña. Que fueran «hasta tres», y que la policía los vigilara el día de la votación, solo lo dicen fuentes anónimas.",
@@ -3792,6 +3792,7 @@
         "11 de diciembre: según elDiario.es, los letrados de la Junta Electoral Central han preparado dos informes que proponen rechazar los recursos de PP y Vox, porque no ven indicios suficientes de fraude ni pruebas contundentes. La JEC tiene que decidir; si los rechaza, PP y Vox aún podrían acudir al Tribunal Supremo o al Constitucional.",
         "11 de diciembre: la Junta Electoral Central rechazó por unanimidad los recursos de PP y Vox. Según elDiario.es, no vio indicios suficientes del fraude denunciado. Según Maldita, incorporó al expediente los escritos del PP y dejó constancia de su protesta, pero no los envió a la Fiscalía (el PP no pedía anular la votación); a Vox le negó las comprobaciones y la anulación de mesas, porque eso corresponde a los tribunales y sus alegaciones no justifican suspender la proclamación. Solo le dio la razón en que no estaba justificado dar por válidos cinco votos que al principio se habían considerado nulos. El diputado de Melilla queda proclamado sin cambios en el escrutinio.",
         "Contra esa decisión ya solo cabe ir a los tribunales: acudir al Tribunal Supremo o al Constitucional. PP y Vox han dicho que lo harán «si fuera necesario». Según elDiario.es, el Constitucional solo admite repetir una votación cuando los indicios de fraude son claros.",
+        "15 de diciembre: Vox presentó un recurso contencioso-electoral, a través de la Junta Electoral de Melilla, para que lo resuelva el Tribunal Supremo. Pide anular la elección al Congreso y al Senado en Melilla o, si no, la votación en cinco mesas concretas (05-003-A, B y C y 05-006-A y B) y otras de los distritos 4 y 5, además de los cinco votos recalificados en el escrutinio. Alega la participación de personas que no residirían en Melilla, la subida del PSOE y los casos anteriores de compra de votos en la ciudad, y pide al tribunal que compruebe el censo y los votos. No aporta pruebas nuevas conocidas sobre los pagos. Según la información publicada ese día, ni el PSOE ni el PP se habían pronunciado sobre el recurso.",
         "11 de diciembre: también circula un vídeo de «jóvenes marroquíes» que dicen en laSexta que les pagaron 50 euros por empadronarse en Melilla y votar al PSOE. Está hecho con inteligencia artificial: ver la ficha melilla-video-ia-marroquies-50-euros."
       ],
       "realData": {
@@ -3849,7 +3850,10 @@
         "supremo",
         "constitucional",
         "contencioso",
-        "proclamado"
+        "proclamado",
+        "recurso contencioso-electoral",
+        "anular elecciones melilla",
+        "vox recurre al supremo"
       ],
       "sources": [
         {
@@ -3911,6 +3915,14 @@
         {
           "name": "elDiario.es: la Junta Electoral Central rechaza por unanimidad repetir las elecciones en Melilla",
           "url": "https://www.eldiario.es/politica/junta-electoral-rechaza-unanimidad-recurso-vox-pp-repetir-elecciones-melilla_1_13730201.html"
+        },
+        {
+          "name": "The Objective: Vox recurre ante el Supremo los resultados de Melilla",
+          "url": "https://theobjective.com/espana/politica/2026-12-15/vox-recurre-supremo-resultados-29n-melilla-pide-nulidad/"
+        },
+        {
+          "name": "Moncloa.com: qué pide Vox en su recurso sobre Melilla",
+          "url": "https://moncloa.com/2026/12/15/vox-recurso-elecciones-melilla-29n-3487595"
         }
       ]
     },
@@ -5382,6 +5394,60 @@
         {
           "name": "INE: Estadística Continua de Población, 3.er trimestre de 2026",
           "url": "https://www.ine.es/dyngs/Prensa/ECP3T26.htm"
+        }
+      ]
+    },
+    {
+      "id": "vox-condenado-intxaurrondo-54000",
+      "claim": "Abascal (Vox) ha sido condenado a indemnizar a la periodista Silvia Intxaurrondo con 54.000 euros por daños y perjuicios",
+      "verdict": "sin-pruebas",
+      "summary": "No hay rastro de esa condena. A 16 de diciembre, el Tribunal Supremo y el Tribunal Superior de Justicia de Madrid dijeron a Maldita que no les consta, no aparece ninguna resolución judicial ni noticia con ese titular, e Intxaurrondo no ha dicho nada en público. Lo difundió la misma cuenta de Instagram que días antes publicó el bulo de que RTVE la había despedido.",
+      "facts": [
+        "Lo publicó el 15 de diciembre la cuenta de Instagram «Altavoznecesario», con varias imágenes y el mensaje de que Intxaurrondo «gana la batalla» a Abascal. El 16 de diciembre la cuenta ya no estaba disponible.",
+        "Maldita no encontró ninguna resolución judicial ni ninguna noticia con ese titular. El Tribunal Supremo y el TSJ de Madrid le dijeron que no tienen información sobre esa condena.",
+        "La cuenta aseguraba que Intxaurrondo le había mandado un mensaje de apoyo, pero la captura solo muestra una foto de perfil sin nombre; esa misma foto la usa un perfil falso que suplanta a la periodista.",
+        "Maldita preguntó a Vox y a Intxaurrondo; ninguno había respondido a 16 de diciembre.",
+        "Es la misma cuenta que difundió que Intxaurrondo había sido despedida de RTVE y sustituida por Joaquín Prat, algo que RTVE negó (ver la ficha intxaurrondo-despedida-rtve)."
+      ],
+      "realData": {
+        "value": "No consta ninguna condena",
+        "detail": "A 16 de diciembre de 2026 no hay ninguna resolución judicial pública que condene a Vox o a Abascal a pagar 54.000 euros a Intxaurrondo, y el Supremo y el TSJ de Madrid dicen no tener información sobre ella.",
+        "source": "https://maldita.es/desinfo/20261216/abascal-es-condenado-indemnizar-a-la-periodista-intxaurrondo-54-mil-euros/"
+      },
+      "date": "2026-12-16",
+      "topics": [
+        "derechos"
+      ],
+      "about": [
+        "Vox",
+        "RTVE"
+      ],
+      "keywords": [
+        "intxaurrondo",
+        "silvia intxaurrondo",
+        "abascal",
+        "vox",
+        "condenado",
+        "condena",
+        "indemnizar",
+        "indemnizacion",
+        "54.000 euros",
+        "54000",
+        "54 mil euros",
+        "daños y perjuicios",
+        "demanda",
+        "juicio",
+        "sentencia",
+        "gana a abascal",
+        "altavoznecesario",
+        "altavoz necesario",
+        "rtve",
+        "la hora de la 1"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: no hay rastro de la condena a Vox por 54.000 euros",
+          "url": "https://maldita.es/desinfo/20261216/abascal-es-condenado-indemnizar-a-la-periodista-intxaurrondo-54-mil-euros/"
         }
       ]
     }
