@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -2068,13 +2068,15 @@
       "id": "colau-pp-organizacion",
       "claim": "Colau: «Han condenado al PP por organización criminal»",
       "verdict": "falso",
-      "summary": "El PP no ha sido condenado penalmente. En el caso Gürtel fue condenado a título civil, como partícipe a título lucrativo (devolver el dinero del que se benefició), y en los papeles de Bárcenas como responsable civil subsidiario.",
+      "summary": "El PP no ha sido condenado penalmente. En el caso Gürtel fue condenado a título civil, como partícipe a título lucrativo (devolver el dinero del que se benefició), y en los papeles de Bárcenas como responsable civil subsidiario. La sentencia del caso Kitchen (15 de diciembre de 2026) condena a la antigua cúpula de Interior, pero tampoco condena al partido y descarta el delito de organización criminal.",
       "facts": [
-        "Sí hubo condenas por asociación ilícita, pero a personas, no al partido."
+        "Sí hubo condenas por asociación ilícita, pero a personas, no al partido.",
+        "15 de diciembre de 2026: la Audiencia Nacional condenó en el caso Kitchen al exministro del Interior Jorge Fernández Díaz y a su número dos, Francisco Martínez, a 12 años y 3 meses de cárcel, y a otros cuatro acusados a penas de entre 9 y casi 12 años, por revelación de secretos, encubrimiento y malversación de fondos reservados. El tribunal descarta la organización criminal y la asociación ilícita.",
+        "En esa sentencia el PP no es condenado: el tribunal rechaza, como pedía el PSOE, declararlo partícipe a título lucrativo, porque no ve un beneficio económico para el partido, y recuerda que un partido no puede ser llamado como responsable civil subsidiario. La sentencia no es firme y se puede recurrir ante la Sala de Apelación de la Audiencia Nacional."
       ],
       "realData": {
         "value": "0 condenas penales",
-        "detail": "Al partido: responsabilidad civil en Gürtel (2018 y 2022) y en los papeles de Bárcenas (2021).",
+        "detail": "Al partido: responsabilidad civil en Gürtel (2018 y 2022) y en los papeles de Bárcenas (2021). En el caso Kitchen (sentencia del 15 de diciembre de 2026, no firme) no se le condena ni como partícipe a título lucrativo, y la organización criminal queda descartada también para los acusados.",
         "source": "https://maldita.es/desinfo/20261128/verificaciones-del-debate-a-cuatro-para-las-elecciones-del-29n/"
       },
       "date": "2026-11-28",
@@ -2091,7 +2093,14 @@
         "condenado",
         "corrupcion",
         "pp condenado",
-        "colau"
+        "colau",
+        "kitchen",
+        "caso kitchen",
+        "fernandez diaz",
+        "cloacas de interior",
+        "villarejo",
+        "participe a titulo lucrativo",
+        "audiencia nacional"
       ],
       "sources": [
         {
@@ -2101,6 +2110,14 @@
         {
           "name": "Mapa Electoral",
           "url": "https://mapaelectoral.es/actualidad/verificacion-debate-a-cuatro-datos-29n/"
+        },
+        {
+          "name": "Confilegal: la Audiencia Nacional condena a Fernández Díaz por la Operación Kitchen",
+          "url": "https://confilegal.com/20261215-operacion-kitchen-condena-jorge-fernandez-diaz-audiencia-nacional/"
+        },
+        {
+          "name": "Infobae (EFE): la Audiencia desvincula al PP de la responsabilidad de la excúpula de Interior en Kitchen",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/15/la-audiencia-desvincula-al-pp-de-la-responsabilidad-de-la-excupula-de-interior-en-kitchen/"
         }
       ]
     },

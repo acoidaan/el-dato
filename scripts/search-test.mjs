@@ -106,6 +106,7 @@ const CASES = [
   ['sanchez y feijoo se han reunido en la moncloa para el traspaso', 'sanchez-huido-republica-dominicana', 3],
   ['han condenado a vox a pagar 54000 euros a intxaurrondo', 'vox-condenado-intxaurrondo-54000', 1],
   ['vox ha recurrido al supremo lo de melilla', 'melilla-compra-votos-75-euros', 2],
+  ['con la sentencia de kitchen han condenado al pp', 'colau-pp-organizacion', 1],
 ];
 
 let failed = 0;
