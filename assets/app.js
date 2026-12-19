@@ -47,7 +47,11 @@
   const fmtDate = (iso, opts = { day: 'numeric', month: 'long', year: 'numeric' }) =>
     new Date(iso + 'T12:00:00').toLocaleDateString('es-ES', opts);
 
-  const state = { claims: [], index: null, verdict: null, topic: '', query: '' };
+  // Cuántas fichas se ven antes del botón «Ver más», y cuántos hitos en la portada.
+  const PAGE = 20;
+  const TIMELINE_RECENT = 6;
+
+  const state = { claims: [], index: null, verdict: null, topic: '', query: '', showAll: false };
 
   function stamp(v) {
     return el('span', { class: 'stamp', 'data-v': v, text: VERDICTS[v].label });
@@ -111,8 +115,13 @@
 
     renderChips(base);
     const ol = $('#claims');
-    ol.replaceChildren(...list.map((c) => claimItem(c, reasons.get(c.id))));
+    const shown = state.showAll ? list : list.slice(0, PAGE);
+    ol.replaceChildren(...shown.map((c) => claimItem(c, reasons.get(c.id))));
     $('#empty').hidden = list.length > 0;
+    const more = $('#claims-more');
+    const rest = list.length - shown.length;
+    more.hidden = rest <= 0;
+    more.textContent = rest === 1 ? 'Ver 1 verificación más' : `Ver ${rest} verificaciones más`;
 
     const title = $('#results-title');
     title.textContent = state.query.trim() ? 'Lo más parecido a lo que buscas' : 'Todas las verificaciones';
@@ -131,7 +140,7 @@
     const chip = (key, label, n) => el('button', {
       class: 'chip', type: 'button', 'aria-pressed': String(state.verdict === key),
       style: key ? `--c: var(--v-${key})` : undefined,
-      onclick: () => { state.verdict = key; render(); },
+      onclick: () => { state.verdict = key; state.showAll = false; render(); },
     }, key ? el('span', { class: 'dot', 'aria-hidden': 'true' }) : null, label, el('span', { class: 'n', text: String(n) }));
     wrap.replaceChildren(
       chip(null, 'Todos', base.length),
@@ -146,12 +155,12 @@
       el('option', { value: '', text: 'Todos' }),
       ...Object.keys(TOPICS).filter((t) => used.has(t)).map((t) => el('option', { value: t, text: TOPICS[t] }))
     );
-    sel.addEventListener('change', () => { state.topic = sel.value; render(); });
+    sel.addEventListener('change', () => { state.topic = sel.value; state.showAll = false; render(); });
   }
 
   function renderTimeline(events) {
     const byId = new Map(state.claims.map((c) => [c.id, c]));
-    $('#timeline').replaceChildren(...events.map((ev) => {
+    $('#timeline').replaceChildren(...events.slice(-TIMELINE_RECENT).map((ev) => {
       const linked = (ev.claims || []).map((id) => byId.get(id)).filter(Boolean);
       const key = ev.date === '2026-11-29' || ev.date === '2026-10-05';
       return el('li', { class: 'tl' + (key ? ' key' : '') + (ev.upcoming ? ' upcoming' : '') },
@@ -213,6 +222,7 @@
   function runQuery(q, { scroll = true } = {}) {
     state.query = q;
     state.verdict = null;
+    state.showAll = false;
     const url = new URL(location.href);
     if (q.trim()) url.searchParams.set('q', q); else url.searchParams.delete('q');
     url.hash = '';
@@ -253,10 +263,28 @@
       runQuery(b.dataset.try);
     }));
 
-    if (location.hash) {
-      const target = document.getElementById(location.hash.slice(1));
+    $('#claims-more').addEventListener('click', () => {
+      const next = $('#claims').children.length;
+      state.showAll = true;
+      render();
+      const first = $('#claims').children[next];
+      if (first) first.querySelector('.claim-q a').focus();
+    });
+
+    // Un enlace a una ficha que está más abajo del corte la muestra antes de saltar.
+    const goToHash = () => {
+      const id = decodeURIComponent(location.hash.slice(1));
+      if (!id) return;
+      let target = document.getElementById(id);
+      if (!target && state.claims.some((c) => c.id === id)) {
+        state.showAll = true;
+        render();
+        target = document.getElementById(id);
+      }
       if (target) target.scrollIntoView();
-    }
+    };
+    window.addEventListener('hashchange', goToHash);
+    goToHash();
   }
 
   init().catch((err) => {
