@@ -107,6 +107,10 @@ const CASES = [
   ['han condenado a vox a pagar 54000 euros a intxaurrondo', 'vox-condenado-intxaurrondo-54000', 1],
   ['vox ha recurrido al supremo lo de melilla', 'melilla-compra-votos-75-euros', 2],
   ['con la sentencia de kitchen han condenado al pp', 'colau-pp-organizacion', 1],
+  ['han votado dos millones de extranjeros al psoe', 'extranjeros-dos-millones-votan-psoe', 1],
+  ['el pnv ya no hace cordon sanitario a vox', 'pnv-cordon-sanitario-vox-superado', 1],
+  ['vox dice que no ha pedido ningun ministerio y que no entra si manda el ppe', 'vox-ppe-gobierno-feijoo-ministerios', 1],
+  ['los del psoe de melilla ya tienen las credenciales', 'melilla-compra-votos-75-euros', 2],
 ];
 
 let failed = 0;
