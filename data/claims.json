@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -3790,7 +3790,7 @@
       "id": "melilla-compra-votos-75-euros",
       "claim": "En Melilla hubo reparto de papeletas en las puertas de los colegios, votos pagados a 75 euros y vehículos nodriza para llevar votantes desde la frontera, con investigados de Coalición por Melilla trabajando para el PSOE",
       "verdict": "sin-pruebas",
-      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. Interior niega que la Policía o la Guardia Civil tengan abierta una investigación, y el 6 de diciembre la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por falta de datos suficientes y descartó repetir la votación; PP y Vox recurrieron, y el 11 de diciembre la Junta Electoral Central rechazó por unanimidad sus recursos por no ver indicios suficientes de fraude. El escaño queda para el PSOE salvo que un tribunal diga otra cosa: el 15 de diciembre Vox presentó un recurso contencioso-electoral para que el Tribunal Supremo anule la elección en Melilla. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
+      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. Interior niega que la Policía o la Guardia Civil tengan abierta una investigación, y el 6 de diciembre la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por falta de datos suficientes y descartó repetir la votación; PP y Vox recurrieron, y el 11 de diciembre la Junta Electoral Central rechazó por unanimidad sus recursos por no ver indicios suficientes de fraude. El escaño queda para el PSOE salvo que un tribunal diga otra cosa: el 15 de diciembre Vox presentó un recurso contencioso-electoral para que el Tribunal Supremo anule la elección en Melilla. Mientras tanto, el 17 de diciembre los electos del PSOE recogieron sus credenciales. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
       "facts": [
         "La causa de 2023 existe: la Operación Santiago-Rusadir investiga a 51 personas por compra de votos por correo en las municipales de 2023, con informes de la UDEF en un juzgado de Melilla. Sigue en instrucción, sin juicio. Coalición por Melilla (CpM) está en una de sus seis piezas.",
         "El Español identifica por sus iniciales a uno de esos investigados, que aparece en una imagen del PSOE de Melilla agradeciendo su ayuda en la campaña. Que fueran «hasta tres», y que la policía los vigilara el día de la votación, solo lo dicen fuentes anónimas.",
@@ -3810,6 +3810,7 @@
         "11 de diciembre: la Junta Electoral Central rechazó por unanimidad los recursos de PP y Vox. Según elDiario.es, no vio indicios suficientes del fraude denunciado. Según Maldita, incorporó al expediente los escritos del PP y dejó constancia de su protesta, pero no los envió a la Fiscalía (el PP no pedía anular la votación); a Vox le negó las comprobaciones y la anulación de mesas, porque eso corresponde a los tribunales y sus alegaciones no justifican suspender la proclamación. Solo le dio la razón en que no estaba justificado dar por válidos cinco votos que al principio se habían considerado nulos. El diputado de Melilla queda proclamado sin cambios en el escrutinio.",
         "Contra esa decisión ya solo cabe ir a los tribunales: acudir al Tribunal Supremo o al Constitucional. PP y Vox han dicho que lo harán «si fuera necesario». Según elDiario.es, el Constitucional solo admite repetir una votación cuando los indicios de fraude son claros.",
         "15 de diciembre: Vox presentó un recurso contencioso-electoral, a través de la Junta Electoral de Melilla, para que lo resuelva el Tribunal Supremo. Pide anular la elección al Congreso y al Senado en Melilla o, si no, la votación en cinco mesas concretas (05-003-A, B y C y 05-006-A y B) y otras de los distritos 4 y 5, además de los cinco votos recalificados en el escrutinio. Alega la participación de personas que no residirían en Melilla, la subida del PSOE y los casos anteriores de compra de votos en la ciudad, y pide al tribunal que compruebe el censo y los votos. No aporta pruebas nuevas conocidas sobre los pagos. Según la información publicada ese día, ni el PSOE ni el PP se habían pronunciado sobre el recurso.",
+        "17 de diciembre: los tres electos del PSOE por Melilla (el diputado Riduan Moh y los senadores Lucía Rubio y Manuel García) recogieron sus credenciales en la Junta Electoral de Zona mientras sigue pendiente el recurso de Vox ante el Supremo. El PP, por su parte, dice que irá «en las próximas semanas» a los juzgados ordinarios con una denuncia por presunto fraude electoral.",
         "11 de diciembre: también circula un vídeo de «jóvenes marroquíes» que dicen en laSexta que les pagaron 50 euros por empadronarse en Melilla y votar al PSOE. Está hecho con inteligencia artificial: ver la ficha melilla-video-ia-marroquies-50-euros."
       ],
       "realData": {
@@ -3870,7 +3871,10 @@
         "proclamado",
         "recurso contencioso-electoral",
         "anular elecciones melilla",
-        "vox recurre al supremo"
+        "vox recurre al supremo",
+        "credenciales",
+        "riduan moh",
+        "denuncia pp melilla"
       ],
       "sources": [
         {
@@ -3940,6 +3944,10 @@
         {
           "name": "Moncloa.com: qué pide Vox en su recurso sobre Melilla",
           "url": "https://moncloa.com/2026/12/15/vox-recurso-elecciones-melilla-29n-3487595"
+        },
+        {
+          "name": "Europa Press vía Infobae: los electos del PSOE por Melilla recogen sus credenciales",
+          "url": "https://infobae.com/espana/agencias/2026/12/17/los-tres-parlamentarios-del-psoe-por-melilla-recogen-credenciales-mientras-se-resuelven-los-recursos-por-presunto-fraude"
         }
       ]
     },
@@ -5465,6 +5473,173 @@
         {
           "name": "Maldita: no hay rastro de la condena a Vox por 54.000 euros",
           "url": "https://maldita.es/desinfo/20261216/abascal-es-condenado-indemnizar-a-la-periodista-intxaurrondo-54-mil-euros/"
+        }
+      ]
+    },
+    {
+      "id": "extranjeros-dos-millones-votan-psoe",
+      "claim": "Dos millones de extranjeros han votado al PSOE el 29N",
+      "verdict": "falso",
+      "summary": "En unas elecciones generales solo votan quienes tienen la nacionalidad española: los extranjeros residentes, regularizados o no, no pueden votar. Si «extranjeros» se refiere a los españoles que viven fuera (el voto exterior o CERA), tampoco cuadra: el PSOE sacó en el exterior unos 118.000 votos, y en total votaron desde fuera entre 340.000 y 380.000 personas, según el recuento.",
+      "facts": [
+        "Lo recoge la Buloteca de Maldita como caso abierto desde el 15 de diciembre, sin indicar dónde circula ni quién lo difunde.",
+        "Según Maldita, en las generales solo puede votar quien tenga la nacionalidad española. Estar empadronado o tener permiso de residencia no basta, y tampoco pudieron votar el 29N quienes se acogieron a la regularización extraordinaria de abril de 2026. Algunos extranjeros sí podrán votar en las municipales de 2027 (ciudadanos de la UE y de países con acuerdos de reciprocidad).",
+        "Los nacionalizados sí votan, porque ya son españoles. Maldita calcula unas 800.000 nacionalizaciones por residencia desde 2023, alrededor del 2% del censo de 38,7 millones de electores. Ni siquiera todos ellos sumarían dos millones.",
+        "Voto exterior (españoles residentes fuera): el PSOE ganó con 117.850 votos (35,2%), por delante del PP (101.093) y de Vox (49.800). En 2023 el PSOE tuvo 59.459.",
+        "Hay dos cifras de participación en el exterior: La Región da 380.742 votantes (14,29% de un censo de 2.663.679) y El Español, con el recuento de España Exterior acta por acta, 339.940 (12,2% de 2.776.645). Son datos provisionales hasta que la Junta Electoral Central publique los resultados oficiales en el BOE.",
+        "Los cerca de 163.000 nacionalizados por la «ley de nietos» no pudieron votar porque el Supremo lo suspendió de forma cautelar (ver la ficha nietos-163000-ganado-psoe)."
+      ],
+      "realData": {
+        "value": "0 extranjeros; 117.850 votos del PSOE en el exterior",
+        "detail": "Los extranjeros no pueden votar en las elecciones generales. Los españoles residentes en el extranjero dieron al PSOE 117.850 votos el 29N (35,2% del voto exterior), según el recuento de las juntas provinciales recopilado por El Español y La Región. Datos provisionales hasta su publicación oficial en el BOE.",
+        "source": "https://elespanol.com/espana/politica/20261212/psoe-obtenido-voto-exterior-frente-pp-vox-frente-amplio/1003744491959_0.html"
+      },
+      "date": "2026-12-15",
+      "topics": [
+        "migracion",
+        "censo",
+        "resultados"
+      ],
+      "about": [
+        "PSOE",
+        "Migrantes",
+        "Sistema electoral"
+      ],
+      "keywords": [
+        "dos millones",
+        "2 millones",
+        "2.000.000",
+        "extranjeros",
+        "inmigrantes",
+        "migrantes",
+        "moros",
+        "votan",
+        "han votado",
+        "votado al psoe",
+        "voto extranjero",
+        "pueden votar",
+        "nacionalidad",
+        "nacionalizados",
+        "regularizacion",
+        "regularizados",
+        "papeles",
+        "cera",
+        "voto exterior",
+        "residentes en el extranjero",
+        "empadronados"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: quién puede votar en las generales del 29N",
+          "url": "https://maldita.es/prebunking/20261119/migrantes-elecciones-voto-pucherazo/"
+        },
+        {
+          "name": "El Español: el voto exterior por partidos (recuento de España Exterior)",
+          "url": "https://elespanol.com/espana/politica/20261212/psoe-obtenido-voto-exterior-frente-pp-vox-frente-amplio/1003744491959_0.html"
+        },
+        {
+          "name": "La Región: qué dicen los datos del voto exterior",
+          "url": "https://www.laregion.es/lri/emigracion/dicen-datos-voto-exterior-teoria_1_20261214-4526099.html"
+        },
+        {
+          "name": "Maldita: caso abierto en la Buloteca",
+          "url": "https://maldita.es/buloteca/claim/dos-millones-de-extranjeros-han-votado-al-psoe"
+        }
+      ]
+    },
+    {
+      "id": "pnv-cordon-sanitario-vox-superado",
+      "claim": "El PNV dice que ya no hay cordón sanitario a Vox y que está abierto a negociar con ellos",
+      "verdict": "cierto",
+      "summary": "Lo dijo el portavoz del PNV en el Congreso, Aitor Esteban, en una entrevista en El Correo: el cordón sanitario «está ya superado» porque Vox tiene 52 escaños, y si Vox entra en el Gobierno el PNV tratará también con sus ministros. Eso no significa apoyo: Esteban avisó de que estará en contra de muchas de sus medidas y no ha dicho qué votará en la investidura.",
+      "facts": [
+        "La entrevista se publicó el domingo 13 de diciembre en El Correo; Moncloa.com la recogió al día siguiente.",
+        "Esteban explicó que el PNV mantuvo el cordón mientras el PSOE, ERC o Sumar se negaban a tratar con Vox, y que ahora, con 52 diputados, eso está superado. La relación con un futuro Gobierno del PP incluiría a ministros de Vox si los hay.",
+        "Avisó de que el PNV estará «en contra de muchísimas» medidas de un Gobierno de PP y Vox, sobre todo al principio, y puso como línea roja el Concierto Económico vasco.",
+        "Su voto en la investidura de Feijóo sigue sin decidir, según Moncloa.com.",
+        "El PNV bajó de cinco a tres diputados el 29N, por debajo de los cinco necesarios para tener grupo propio en el Congreso.",
+        "Maldita lo tiene como caso abierto en la Buloteca desde el 15 de diciembre."
+      ],
+      "date": "2026-12-13",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "PNV",
+        "Vox"
+      ],
+      "keywords": [
+        "pnv",
+        "aitor esteban",
+        "esteban",
+        "cordon sanitario",
+        "vox",
+        "negociar con vox",
+        "hablar con vox",
+        "ministros de vox",
+        "superado",
+        "nacionalistas vascos",
+        "concierto economico",
+        "el correo",
+        "investidura",
+        "feijoo"
+      ],
+      "sources": [
+        {
+          "name": "Moncloa.com: el PNV da por superado el cordón sanitario a Vox",
+          "url": "https://www.moncloa.com/2026/12/14/pnv-vox-negociacion-congreso-3486565/"
+        },
+        {
+          "name": "Maldita: caso abierto en la Buloteca",
+          "url": "https://maldita.es/buloteca/claim/el-pnv-declara-que-no-hay-cordon-sanitario-a-vox-y-que-esta-abierto-a-negociar-con-ellos"
+        }
+      ]
+    },
+    {
+      "id": "vox-ppe-gobierno-feijoo-ministerios",
+      "claim": "Vox avisa de que no entrará en un Gobierno de Feijóo si es el PP europeo quien decide sus políticas, y dice que no ha pedido ningún ministerio",
+      "verdict": "cierto",
+      "summary": "Vox lo publicó en redes sociales el 14 de diciembre: «No hemos pedido ningún ministerio» y, si el Partido Popular Europeo decide las políticas del PP, «no estaremos en ese gobierno». Fue su respuesta a fuentes del PPE que pedían a Feijóo no darle el Ministerio de Exteriores.",
+      "facts": [
+        "Según Demócrata, Vox negó haber pedido ministerios en las conversaciones con el equipo de Feijóo y dijo que lo que se discute es si hay un programa de coalición común.",
+        "El aviso responde a fuentes del PPE que, según la misma información, se oponían a que Vox se quedara con Exteriores por el papel de ese ministerio en la representación de España.",
+        "Vox criticó también el pacto del PPE con los socialistas europeos.",
+        "Vox ha aceptado participar en el traspaso de poderes, pero dice que eso no le compromete a nada.",
+        "Maldita lo tiene como caso abierto en la Buloteca desde el 15 de diciembre."
+      ],
+      "date": "2026-12-14",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "Vox",
+        "PP"
+      ],
+      "keywords": [
+        "vox",
+        "ppe",
+        "pp europeo",
+        "partido popular europeo",
+        "no entrara en el gobierno",
+        "gobierno de feijoo",
+        "coalicion",
+        "ministerios",
+        "ministerio",
+        "no hemos pedido ningun ministerio",
+        "exteriores",
+        "abascal",
+        "feijoo",
+        "negociacion",
+        "pacto pp vox"
+      ],
+      "sources": [
+        {
+          "name": "Demócrata: Vox advierte de que no entrará al Gobierno si el PPE marca las políticas del PP",
+          "url": "https://www.democrata.es/politica/politica-ppe-rechazo-vox-ministerio-exteriores-gobierno-feijoo/"
+        },
+        {
+          "name": "Maldita: caso abierto en la Buloteca",
+          "url": "https://maldita.es/buloteca/claim/vox-advierte-de-que-no-entrara-a-un-gobierno-de-feijoo-si-es-el-pp-europeo-es-quien-decide-sus-politicas-y-que-no-han-pedido-ningun-ministerio"
         }
       ]
     }
