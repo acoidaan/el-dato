@@ -111,6 +111,8 @@ const CASES = [
   ['el pnv ya no hace cordon sanitario a vox', 'pnv-cordon-sanitario-vox-superado', 1],
   ['vox dice que no ha pedido ningun ministerio y que no entra si manda el ppe', 'vox-ppe-gobierno-feijoo-ministerios', 1],
   ['los del psoe de melilla ya tienen las credenciales', 'melilla-compra-votos-75-euros', 2],
+  ['sanchez ha dado a los fondos buitre la gestion de los pisos publicos', 'casa47-contrato-140-millones-fondos-buitre', 1],
+  ['han registrado la sede de vox y el fiscal es hermano de uno del psoe', 'fiscalia-europea-registro-sede-vox', 1],
 ];
 
 let failed = 0;

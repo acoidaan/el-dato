@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -5640,6 +5640,139 @@
         {
           "name": "Maldita: caso abierto en la Buloteca",
           "url": "https://maldita.es/buloteca/claim/vox-advierte-de-que-no-entrara-a-un-gobierno-de-feijoo-si-es-el-pp-europeo-es-quien-decide-sus-politicas-y-que-no-han-pedido-ningun-ministerio"
+        }
+      ]
+    },
+    {
+      "id": "casa47-contrato-140-millones-fondos-buitre",
+      "claim": "Sánchez lanzó antes del 29N un contrato de 140 millones para dar a «fondos buitre» la gestión de miles de alquileres públicos",
+      "verdict": "contexto",
+      "summary": "El contrato existe y la cifra es correcta: Casa 47, la entidad pública de vivienda, ha sacado a concurso por 140,8 millones la gestión de los alquileres de su parque asequible durante tres años. Pero todavía no se ha adjudicado a nadie: las ofertas se pueden presentar hasta el 30 de diciembre, así que no se sabe qué empresas lo gestionarán ni si alguna es un fondo de inversión. Lo de «fondos buitre» es una etiqueta del artículo que lo difunde, no un dato del concurso. Sobre la fecha de lanzamiento las fuentes no coinciden.",
+      "facts": [
+        "Lo publicó OKDiario el 6 de diciembre y Maldita lo recoge en su Buloteca como caso abierto desde el 18 de diciembre, todavía sin veredicto.",
+        "Qué se contrata, según EFE: la gestión de los arrendamientos de las viviendas del parque de alquiler asequible de Casa 47 y los servicios de acompañamiento a los inquilinos (atención a hogares en riesgo de perder la vivienda, diagnóstico de cada caso y traspaso de la gestión). Valor estimado: 140.852.007,40 euros, para tres años.",
+        "Se divide en cuatro lotes por territorios (norte; centro e islas; solo Cataluña; sur y levante). Una empresa puede pujar a los cuatro, pero solo puede ganar dos. El precio pesa un 38% en la puntuación; el resto, la calidad de los servicios y la plantilla.",
+        "Nadie lo ha ganado todavía: el plazo de ofertas termina el 30 de diciembre de 2026. OKDiario no nombra ninguna empresa ni ningún fondo; dice que el concurso está abierto a una o varias empresas privadas.",
+        "Según Artículo 14, el pliego calcula unas 401.832 «unidades» mensuales en 36 meses, lo que equivale a unas 11.000 viviendas al mes, muchas procedentes de la Sareb. La empresa que gane tendrá que clasificar a los hogares por su vulnerabilidad y, antes de pedir un desahucio por impago, acreditar una fase de negociación obligatoria y entregar al juzgado un informe sobre la familia.",
+        "La fecha no está clara: OKDiario dice que se lanzó tres días antes del 29N; Artículo 14, que salió dos días después de las elecciones; el anuncio apareció en el BOE el viernes 11 de diciembre, según EFE y Público. Ninguno enlaza la ficha de la Plataforma de Contratación."
+      ],
+      "realData": {
+        "value": "140.852.007,40 euros, sin adjudicar",
+        "detail": "Valor estimado del contrato de Casa 47 para gestionar durante tres años los alquileres de su parque de vivienda asequible, en cuatro lotes. El plazo para presentar ofertas acaba el 30 de diciembre de 2026, así que aún no hay empresas adjudicatarias.",
+        "source": "https://www.infobae.com/espana/agencias/2026/12/11/casa-47-licita-la-gestion-de-los-alquileres-de-las-viviendas-asequibles-por-1408-millones/"
+      },
+      "date": "2026-12-18",
+      "topics": [
+        "vivienda",
+        "economia"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "casa 47",
+        "casa47",
+        "contrato",
+        "licitacion",
+        "concurso",
+        "140 millones",
+        "fondos buitre",
+        "fondos de inversion",
+        "alquiler publico",
+        "alquileres publicos",
+        "alquiler asequible",
+        "vivienda publica",
+        "pisos publicos",
+        "gestion",
+        "sareb",
+        "privatizar la vivienda",
+        "okdiario",
+        "regalar los alquileres"
+      ],
+      "sources": [
+        {
+          "name": "EFE vía Infobae: Casa 47 licita la gestión de los alquileres por 140,8 millones",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/11/casa-47-licita-la-gestion-de-los-alquileres-de-las-viviendas-asequibles-por-1408-millones/"
+        },
+        {
+          "name": "Artículo 14: qué incluye el contrato de Casa 47",
+          "url": "https://www.articulo14.es/economia/casa47-lanza-un-megacontrato-para-gestionar-de-alquiler-asequible-que-obliga-a-blindar-a-los-vulnerables-20261210.html"
+        },
+        {
+          "name": "Público: el anuncio en el BOE",
+          "url": "https://www.publico.es/economia/vivienda/casa-47-licita-gestion-alquileres-viviendas-asequibles-140-8-millones.html"
+        },
+        {
+          "name": "OKDiario: el artículo que lo difunde",
+          "url": "https://okdiario.com/economia/sanchez-lanzo-antes-del-29n-contrato-140-millones-dar-fondos-buitre-gestion-miles-alquileres-publicos-21349860"
+        },
+        {
+          "name": "Maldita: caso abierto en la Buloteca",
+          "url": "https://maldita.es/buloteca/claim/pedro-sanchez-lanzo-antes-del-29n-un-contrato-de-140-millones-para-dar-a-fondos-buitre-la-gestion-de-miles-de-alquileres-publicos"
+        }
+      ]
+    },
+    {
+      "id": "fiscalia-europea-registro-sede-vox",
+      "claim": "La Fiscalía Europea ha registrado la sede de Vox, y el fiscal que investiga a Vox es hermano de un exsenador del PSOE",
+      "verdict": "contexto",
+      "summary": "Las dos cosas tienen base, pero les falta contexto. El 17 de diciembre agentes de la UDEF entraron en la sede de Vox por orden de la Fiscalía Europea, que investiga los contratos de asistentes de la delegación de Vox en el Parlamento Europeo; Vox lo llama «requerimiento de información» y la Fiscalía dice que tenía autorización judicial para clonar ordenadores. El fiscal europeo por España, Ignacio de Lucas, sí es hermano de un exsenador del PSOE, pero según la prensa el caso lo lleva un fiscal europeo delegado en Madrid bajo su supervisión. A 18 de diciembre nadie estaba formalmente investigado.",
+      "facts": [
+        "16 de diciembre: la Fiscalía Europea pidió al Parlamento Europeo levantar la inmunidad de Jorge Buxadé, jefe de la delegación de Vox en la Eurocámara, para poder investigarlo.",
+        "17 de diciembre: agentes de la UDEF de la Policía Nacional estuvieron en la sede de Vox en la calle Bambú (Madrid) desde las 9:00 hasta cerca de las 19:00 y se llevaron correos, contratos y otros documentos, según elDiario.es. Según varios medios, el juez de la Audiencia Nacional Ismael Moreno autorizó copiar ordenadores y teléfonos y acceder a cuentas de correo.",
+        "La Fiscalía Europea habla de «medidas de investigación» en la sede y de posibles delitos de fraude contra el presupuesto de la UE, malversación y falsedad documental, por el uso de fondos europeos para contratar asistentes. Son sospechas, no acusaciones.",
+        "¿Registro o requerimiento? Buxadé dijo en Cuatro que fue un «requerimiento documental» y que Vox entregó todo. Según El Mundo y laSexta, la Fiscalía Europea negó que fuera una simple petición de información. Maldita no da por resuelta la discusión sobre la palabra.",
+        "Quién está investigado: la investigación se centra en Buxadé, que gestiona los asistentes que comparten los seis eurodiputados de Vox. Según El País, a 18 de diciembre no había nadie formalmente investigado.",
+        "El fiscal: Ignacio de Lucas es el fiscal europeo por España y es hermano menor de Javier de Lucas, senador del PSOE por Valencia entre 2019 y 2023, que lo confirmó a Maldita. Según El Mundo y laSexta, el caso lo lleva un fiscal europeo delegado en Madrid bajo la supervisión de De Lucas; la Fiscalía Europea no da nombres. El fiscal europeo de cada país lo nombra el Consejo de la UE entre tres candidatos que propone el Gobierno.",
+        "Vox sostiene que los contratos son legales y están validados por el Parlamento Europeo y la Seguridad Social, y lo llama persecución política del Gobierno."
+      ],
+      "date": "2026-12-18",
+      "topics": [
+        "economia"
+      ],
+      "about": [
+        "Vox",
+        "PSOE"
+      ],
+      "keywords": [
+        "fiscalia europea",
+        "fiscal europeo",
+        "eppo",
+        "registro",
+        "registran",
+        "registrado",
+        "sede de vox",
+        "bambu",
+        "udef",
+        "policia",
+        "buxade",
+        "inmunidad",
+        "suplicatorio",
+        "asistentes",
+        "eurodiputados",
+        "parlamento europeo",
+        "fondos europeos",
+        "malversacion",
+        "ignacio de lucas",
+        "javier de lucas",
+        "hermano",
+        "senador del psoe",
+        "requerimiento",
+        "persecucion",
+        "lawfare"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: el fiscal europeo y el «registro» de la sede de Vox, preguntas y respuestas",
+          "url": "https://maldita.es/desinfo/20261218/el%20fiscal%20europeo%20que%20%E2%80%9Cinvestiga%20a%20vox%E2%80%9D%20y%20el%20%E2%80%9Cregistro%E2%80%9D%20de%20la%20sede:%20preguntas%20y%20respuestas/"
+        },
+        {
+          "name": "elDiario.es: las horas de la UDEF en la sede de Vox",
+          "url": "https://www.eldiario.es/politica/volcado-correos-contratos-incautados-horas-udef-sede-vox_1_13745279.html"
+        },
+        {
+          "name": "Infobae: la autorización judicial y la respuesta de Vox",
+          "url": "https://www.infobae.com/espana/2026/12/17/la-fiscalia-europea-acude-a-la-sede-de-vox-en-su-investigacion-a-buxade-por-presunto-fraude-malversacion-de-fondos-publicos-y-falsedad-documental/"
         }
       ]
     }
