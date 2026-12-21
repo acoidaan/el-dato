@@ -113,6 +113,13 @@ const CASES = [
   ['los del psoe de melilla ya tienen las credenciales', 'melilla-compra-votos-75-euros', 2],
   ['sanchez ha dado a los fondos buitre la gestion de los pisos publicos', 'casa47-contrato-140-millones-fondos-buitre', 1],
   ['han registrado la sede de vox y el fiscal es hermano de uno del psoe', 'fiscalia-europea-registro-sede-vox', 1],
+  ['el del bng dijo en un audio que preferia que ganase la derecha', 'nestor-rego-audio-derecha', 1],
+  ['canal sur le cambio la voz a feijoo cuando dijo barbastro', 'canal-sur-feijoo-barbastro-barbate', 1],
+  ['hay 2,7 millones cobrando la paguita del ingreso minimo vital', 'imv-2-7-millones-460000', 2],
+  ['sanchez se ha gastado 50000 millones en la campaña', 'gasto-campana-50000-millones', 1],
+  ['los inmigrantes regularizados van a cobrar el imv automaticamente', 'imv-regularizados-automatico', 1],
+  ['aznar y rajoy tambien indultaron estando en funciones', 'saiz-indultos-en-funciones-aznar-rajoy', 1],
+  ['los papeles del traspaso de poderes estaban todos en internet', 'traspaso-poderes-98-9-internet', 1],
 ];
 
 let failed = 0;
