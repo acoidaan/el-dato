@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -5773,6 +5773,436 @@
         {
           "name": "Infobae: la autorización judicial y la respuesta de Vox",
           "url": "https://www.infobae.com/espana/2026/12/17/la-fiscalia-europea-acude-a-la-sede-de-vox-en-su-investigacion-a-buxade-por-presunto-fraude-malversacion-de-fondos-publicos-y-falsedad-documental/"
+        }
+      ]
+    },
+    {
+      "id": "nestor-rego-audio-derecha",
+      "claim": "Néstor Rego (BNG) reconoce en un audio que prefiere que gane la derecha si el BNG saca cinco escaños",
+      "verdict": "abierto",
+      "summary": "No está resuelto si el audio es auténtico. El Debate publicó el 7 de diciembre una grabación atribuida a Néstor Rego con esa idea; el diputado del BNG dice que está manipulada y que no corresponde a ninguna declaración suya. Maldita lo tiene como caso abierto y no se conoce ningún análisis independiente de la grabación.",
+      "facts": [
+        "Qué publicó El Debate: una conversación anterior al 29N en la que la voz atribuida a Rego dice que, si tuviera que elegir, preferiría que ganara la derecha con cinco diputados del BNG a que no ganara y el BNG se quedara en dos. Según el mismo artículo, también dice que habría preferido que ganara la izquierda. El periódico no explica cómo consiguió el audio.",
+        "Qué responde el BNG, según El Plural: Rego habla de audios «manipulados» y de una operación para desacreditar a su partido. Denuncia que se difundieron con correos anónimos que suplantaban a militantes y con memorias USB enviadas a varios partidos con remitentes falsos, y estudia acciones legales.",
+        "El BNG logró tres diputados la noche del 29N y se quedó en dos tras contar el voto exterior."
+      ],
+      "date": "2026-12-14",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "BNG"
+      ],
+      "keywords": [
+        "nestor rego",
+        "rego",
+        "bng",
+        "audio",
+        "audios",
+        "grabacion",
+        "galicia",
+        "cinco escanos",
+        "cinco diputados",
+        "prefiere que gane la derecha",
+        "manipulado",
+        "filtrado",
+        "el debate"
+      ],
+      "sources": [
+        {
+          "name": "El Debate: los audios atribuidos a Néstor Rego",
+          "url": "https://www.eldebate.com/espana/galicia/20261207/mi-me-da-audios-nestor-rego-antepone-avance-bng-frenar-derecha_488707.html"
+        },
+        {
+          "name": "El Plural: el BNG denuncia suplantaciones y audios manipulados",
+          "url": "https://www.elplural.com/autonomias/galicia/bng-denuncia-suplantaciones-identidad-difundir-audios-manipulados-nestor-rego_806563102"
+        },
+        {
+          "name": "Maldita: caso abierto en la Buloteca",
+          "url": "https://maldita.es/buloteca/claim/nestor-rego-reconoce-en-un-audio-que-prefiere-que-gane-la-derecha-si-el-bng-tiene-cinco-escanos"
+        }
+      ]
+    },
+    {
+      "id": "canal-sur-feijoo-barbastro-barbate",
+      "claim": "Canal Sur cambió la respuesta de Feijóo en una entrevista de campaña para que no se oyera que había dicho «Barbastro» en vez de «Barbate»",
+      "verdict": "cierto",
+      "summary": "Sí. En la entrevista que Canal Sur Televisión emitió el 27 de noviembre se oye «Barbate», pero en la grabación original Feijóo dijo «Barbastro». La cadena reconoce que la editó, pero niega que fuera una manipulación informativa y habla de corregir un lapsus. A los espectadores no se les avisó del cambio. El Consejo Profesional de la RTVA la considera una falta gravísima.",
+      "facts": [
+        "Qué dijo Feijóo: que se había reunido con las viudas de los guardias civiles y que había ido «a Barbastro» (Huesca). Se refería a Barbate (Cádiz), donde dos agentes murieron en febrero de 2024 persiguiendo a una narcolancha.",
+        "Cómo se cambió: un vídeo difundido después muestra que se le pidió repetir la frase y que ese audio sustituyó al original. Según Público y El Obrero, intervino Sebastián Torres, entonces director de comunicación de la Junta de Andalucía. Canal Sur Radio emitió la versión sin tocar.",
+        "Qué dice Canal Sur: el 17 de diciembre explicó que detectó el lapsus durante la grabación, que ofreció corregirlo al equipo del candidato y que su Libro de Estilo permite repetir una respuesta para ganar precisión.",
+        "Qué dice el Consejo Profesional de la RTVA (9 de diciembre): que cambiar el audio sin avisar vulnera el código deontológico y que lo correcto habría sido un rótulo aclaratorio. Ha pedido que lo estudien la FAPA y el Colegio de Periodistas de Andalucía.",
+        "La Junta Electoral no ha avalado ni condenado esta edición: según El Obrero, sus resoluciones del 29 de noviembre trataban otras denuncias del PSOE sobre la cobertura de Canal Sur.",
+        "¿Se reunió Feijóo con las viudas? No está comprobado. Una tía de Miguel Ángel González, uno de los dos agentes, lo niega en lo que toca a su familia: dice que su sobrino no dejó viuda y que Feijóo no ha hablado con ellos. No se ha encontrado una respuesta pública de la viuda del otro agente ni del PP nacional."
+      ],
+      "date": "2026-12-17",
+      "topics": [
+        "debate",
+        "seguridad"
+      ],
+      "about": [
+        "PP",
+        "Canal Sur"
+      ],
+      "keywords": [
+        "canal sur",
+        "barbastro",
+        "barbate",
+        "entrevista",
+        "feijoo",
+        "manipulo",
+        "manipulacion",
+        "edito",
+        "audio",
+        "lapsus",
+        "gazapo",
+        "guardias civiles",
+        "viudas",
+        "narcolancha",
+        "sebastian torres",
+        "la septima",
+        "rtva",
+        "imagenes ineditas",
+        "repite"
+      ],
+      "sources": [
+        {
+          "name": "Público: el vídeo de cómo se corrigió la frase",
+          "url": "https://www.publico.es/politica/partidos/repite-he-ido-barbate-video-revela-canal-sur-borro-error-feijoo-entrevista.html"
+        },
+        {
+          "name": "elDiario.es: periodistas de Canal Sur denuncian el cambio",
+          "url": "https://www.eldiario.es/andalucia/periodistas-canal-sur-acusan-direccion-manipular-entrevista-feijoo-taparle-error-barbate_1_13714095.html"
+        },
+        {
+          "name": "El Plural: el informe del Consejo Profesional de la RTVA",
+          "url": "https://www.elplural.com/autonomias/andalucia/consejo-profesional-rtva-lleva-manipulacion-audio-feijoo-fape-colegio-periodistas-pide-actuen-oficio_806596102"
+        },
+        {
+          "name": "El Obrero: la explicación de Canal Sur y qué resolvió la Junta Electoral",
+          "url": "https://elobrero.es/actualidad/2100-de-barbastro-a-barbate-canal-sur-corrigio-a-feijoo-pero-la-junta-electoral-no-juzgo-la-edicion.html"
+        },
+        {
+          "name": "La Voz del Sur: la tía de uno de los guardias civiles",
+          "url": "https://www.lavozdelsur.es/ediciones/provincia-cadiz/la-tia-de-uno-de-los-guardias-civiles-asesinados-en-barbate-critica-a-feijoo-por-sus-palabras-en-canal-sur.html"
+        },
+        {
+          "name": "Maldita: caso abierto en la Buloteca",
+          "url": "https://maldita.es/buloteca/claim/un-video-publicado-por-la-septima-muestra-imagenes-ineditas-que-demuestran-la-manipulacion-de-la-entrevista-a-feijoo-en-el-pulso-del-17-de-diciembre"
+        }
+      ]
+    },
+    {
+      "id": "imv-2-7-millones-460000",
+      "claim": "Sánchez se va con 2,7 millones de personas cobrando el ingreso mínimo vital, frente a las 460.000 de 2020",
+      "verdict": "contexto",
+      "summary": "Las dos cifras son oficiales, pero la comparación necesita contexto. El ingreso mínimo vital (IMV) se creó a mediados de 2020: las 460.000 personas son las de sus primeros seis meses, con cientos de miles de solicitudes aún sin resolver. Y los 2,7 millones cuentan a todas las personas de los hogares que lo reciben, incluidos 1,1 millones de menores; las prestaciones son unas 879.000.",
+      "facts": [
+        "Noviembre de 2026: 879.214 hogares con 2.711.251 personas, de las que 1.095.225 son menores (el 40,4%). La cuantía media es de 518,9 euros al mes por hogar.",
+        "Diciembre de 2020: casi 160.000 hogares con más de 460.000 personas. Era la séptima nómina de una prestación nueva, y quedaban 271.000 expedientes por analizar.",
+        "El IMV sigue creciendo de un año a otro: en noviembre de 2026 había 310.684 beneficiarios más que un año antes (+12,9%).",
+        "Respecto a octubre bajó en 70.428 personas. Según Libre Mercado, coincide con la revisión anual de ingresos."
+      ],
+      "realData": {
+        "value": "879.214 hogares y 2.711.251 personas",
+        "detail": "Hogares que cobran el IMV en noviembre de 2026 y personas que viven en ellos, según la Seguridad Social. En diciembre de 2020, seis meses después de crearse, eran casi 160.000 hogares y algo más de 460.000 personas.",
+        "source": "https://revista.seg-social.es/-/el-ingreso-minimo-vital-protege-en-noviembre-a-m%C3%A1s-de-2-7-millones-de-personas-que-viven-en-cerca-de-880.000-hogares"
+      },
+      "date": "2026-12-17",
+      "topics": [
+        "economia"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "ingreso minimo vital",
+        "imv",
+        "2,7 millones",
+        "2.7 millones",
+        "460.000",
+        "paguita",
+        "paguitas",
+        "ayudas",
+        "subsidio",
+        "subvencionados",
+        "beneficiarios",
+        "cobrando",
+        "sanchez se va"
+      ],
+      "sources": [
+        {
+          "name": "Seguridad Social: el IMV en noviembre de 2026",
+          "url": "https://revista.seg-social.es/-/el-ingreso-minimo-vital-protege-en-noviembre-a-m%C3%A1s-de-2-7-millones-de-personas-que-viven-en-cerca-de-880.000-hogares"
+        },
+        {
+          "name": "La Moncloa: el IMV en diciembre de 2020",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2020/161220-ingreso-vital.aspx"
+        },
+        {
+          "name": "Libre Mercado: el IMV pierde 70.428 beneficiarios en un mes",
+          "url": "https://www.libertaddigital.com/libremercado/2026-12-10/cambio-inesperado-en-el-imv-pierde-70-428-subsidiados-en-un-mes-7503411/"
+        },
+        {
+          "name": "Maldita: caso abierto en la Buloteca",
+          "url": "https://maldita.es/buloteca/claim/pedro-sanchez-se-va-con-2-7-millones-cobrando-el-ingreso-minimo-vital-frente-a-los-460-000-en-2020"
+        }
+      ]
+    },
+    {
+      "id": "gasto-campana-50000-millones",
+      "claim": "El Gobierno de Sánchez ha gastado 50.000 millones durante la campaña electoral y deja medidas irreversibles",
+      "verdict": "contexto",
+      "summary": "El Gobierno aprobó muchas medidas de gasto antes del 29N, pero no son 50.000 millones ya gastados. Las cifras que circulan son cálculos de prensa, distintos entre sí, sobre compromisos que en su mayoría se pagarían desde 2027; no hay un total oficial. Varias de esas medidas las convalidó el Congreso con el voto del PP. Que sean «irreversibles» no lo respalda ninguna de las fuentes consultadas.",
+      "facts": [
+        "El Español calculó unos 42.836 millones más de gasto en 2027. Habla de gasto comprometido y no separa cuánto es nuevo y cuánto se habría producido igualmente.",
+        "Vozpópuli suma unos 52.400 millones en cinco Consejos de Ministros, de los que algo más de 37.000 afectan a la próxima legislatura. Incluye partidas a varios años, como contratos de defensa pagaderos hasta en diez.",
+        "Qué hay dentro: subida de sueldo de los empleados públicos, deducción del IRPF para el salario mínimo, más dinero a cuenta para comunidades y ayuntamientos, dependencia, ayudas al transporte y defensa, entre otras.",
+        "El 26 de noviembre la Diputación Permanente del Congreso convalidó cinco decretos. El PP votó a favor de la subida a los empleados públicos y de la deducción del salario mínimo, se abstuvo en el de ciencia y votó en contra del de derechos de emisión. Vox no asistió.",
+        "El vídeo que mueve la frase es de Pablo Cambronero, exdiputado. Según Maldita, que lo tiene como caso abierto, en él se habla de 30.000 millones y su autor dice que «se han quedado cortos»."
+      ],
+      "realData": {
+        "value": "Entre 37.000 y 43.000 millones, según la prensa",
+        "detail": "Estimaciones de Vozpópuli y El Español del gasto comprometido antes del 29N que recae en 2027 o después. No es dinero ya gastado ni hay un total oficial; la suma de 52.400 millones de Vozpópuli añade partidas de otros años.",
+        "source": "https://www.vozpopuli.com/economia/macroeconomia/los-martes-electorales-endosan-una-factura-al-proximo-gobierno-de-casi-40000-millones-para-2027.html"
+      },
+      "date": "2026-12-17",
+      "topics": [
+        "economia"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "50.000 millones",
+        "50000 millones",
+        "40.000 millones",
+        "30.000 millones",
+        "gasto",
+        "gastado",
+        "despilfarro",
+        "campana electoral",
+        "consejo de ministros",
+        "decretos",
+        "irreversible",
+        "inasumible",
+        "comprar votos",
+        "cambronero",
+        "deuda",
+        "proximo gobierno"
+      ],
+      "sources": [
+        {
+          "name": "Vozpópuli: la factura de los Consejos de Ministros antes del 29N",
+          "url": "https://www.vozpopuli.com/economia/macroeconomia/los-martes-electorales-endosan-una-factura-al-proximo-gobierno-de-casi-40000-millones-para-2027.html"
+        },
+        {
+          "name": "El Español: 42.836 millones más de gasto en 2027",
+          "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261125/black-friday-sanchez-ue-pide-recortar-exceso-gasto-anade-comprar-votos/1003744470821_0.html"
+        },
+        {
+          "name": "Euronews: qué decretos se convalidaron y quién los votó",
+          "url": "https://es.euronews.com/2026/11/26/el-gobierno-espanol-saca-adelante-una-bateria-de-decretos"
+        },
+        {
+          "name": "Maldita: caso abierto en la Buloteca",
+          "url": "https://maldita.es/buloteca/claim/el-gobierno-de-pedro-sanchez-ha-gastado-50-000-millones-de-euros-durante-la-campana-electoral-dejando-al-proximo-gobierno-un-gasto-inasumible-y-medidas-irreversibles"
+        }
+      ]
+    },
+    {
+      "id": "imv-regularizados-automatico",
+      "claim": "3 millones de personas cobran el ingreso mínimo vital y otros 1.200.000 migrantes regularizados pasarán a cobrarlo automáticamente al año",
+      "verdict": "enganoso",
+      "summary": "Nadie pasa a cobrar el ingreso mínimo vital (IMV) de forma automática por llevar un año regularizado. Ese año de residencia legal es solo el primer requisito: además hay que pedirlo y demostrar que se tienen pocos ingresos y patrimonio, igual que cualquier otra persona. Y los 1,2 millones son las solicitudes de regularización presentadas, no las concedidas.",
+      "facts": [
+        "Lo que sí es cierto: tras un año de residencia legal y continuada, una persona regularizada puede solicitar el IMV si cumple el resto de requisitos. Lo confirmó el Ministerio de Inclusión en febrero. Antes de ese año no puede, y en situación irregular tampoco.",
+        "El IMV se tramita con una solicitud a la Seguridad Social, con documentos de identidad, residencia, convivencia e ingresos.",
+        "Regularización: se presentaron 1.174.978 solicitudes hasta el 30 de junio. Según el codirector general de CEAR, que cita datos del Gobierno, en diciembre estaba resuelto el 70%, con un 98% de respuestas favorables.",
+        "Muchas de esas personas trabajan: según datos de la Seguridad Social publicados el 2 de octubre, había 421.306 afiliados procedentes de la regularización. Tener ingresos por encima del límite deja fuera del IMV.",
+        "No son 3 millones: en noviembre de 2026 vivían en hogares con IMV 2.711.251 personas, de las que 1.095.225 eran menores."
+      ],
+      "realData": {
+        "value": "2.711.251 personas en 879.214 hogares",
+        "detail": "Personas que viven en hogares con IMV en noviembre de 2026, según la Seguridad Social. No hay ninguna cifra oficial de cuántas personas regularizadas lo pedirán o cumplirán los requisitos.",
+        "source": "https://revista.seg-social.es/-/el-ingreso-minimo-vital-protege-en-noviembre-a-m%C3%A1s-de-2-7-millones-de-personas-que-viven-en-cerca-de-880.000-hogares"
+      },
+      "date": "2026-12-18",
+      "topics": [
+        "migracion",
+        "economia"
+      ],
+      "about": [
+        "Migrantes",
+        "PSOE"
+      ],
+      "keywords": [
+        "ingreso minimo vital",
+        "imv",
+        "regularizados",
+        "regularizacion",
+        "migrantes",
+        "inmigrantes",
+        "automaticamente",
+        "automatico",
+        "al ano",
+        "1.200.000",
+        "1,2 millones",
+        "3 millones",
+        "paguita",
+        "paguitas",
+        "ayudas",
+        "papeles",
+        "residencia legal"
+      ],
+      "sources": [
+        {
+          "name": "Infobae: el año de residencia legal y los demás requisitos",
+          "url": "https://www.infobae.com/espana/2026/02/08/los-migrantes-de-la-regularizacion-extraordinaria-no-podran-acceder-al-ingreso-minimo-vital-hasta-que-cumplan-un-ano-de-residencia-legal/"
+        },
+        {
+          "name": "La Moncloa: qué es el IMV y cómo se solicita",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2023/030323-que-es-ingreso-minimo-vital-imv.aspx"
+        },
+        {
+          "name": "La Moncloa: 1.174.978 solicitudes de regularización",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/020726-balance-regularizacion-extraordinaria.aspx"
+        },
+        {
+          "name": "InfoMigrante: el 70% de las solicitudes, resuelto",
+          "url": "https://infomigrante.es/2026/12/18/regularizacion-extraordinaria-balance-diciembre-2026-cear/"
+        },
+        {
+          "name": "The Objective: los datos de afiliación de la regularización",
+          "url": "https://theobjective.com/espana/2026-11-26/gobierno-legislatura-inmigrantes-regularizacion/"
+        },
+        {
+          "name": "Seguridad Social: el IMV en noviembre de 2026",
+          "url": "https://revista.seg-social.es/-/el-ingreso-minimo-vital-protege-en-noviembre-a-m%C3%A1s-de-2-7-millones-de-personas-que-viven-en-cerca-de-880.000-hogares"
+        },
+        {
+          "name": "Maldita: caso abierto en la Buloteca",
+          "url": "https://maldita.es/buloteca/claim/en-espana-3-millones-de-personas-cobran-el-ingreso-minimo-vital-y-otros-1-200-000-migrantes-regularizados-por-pedro-sanchez-pasaran-a-cobrarlo-automaticamente-al-ano-de-su-regularizacion"
+        }
+      ]
+    },
+    {
+      "id": "saiz-indultos-en-funciones-aznar-rajoy",
+      "claim": "Elma Saiz: los Gobiernos en funciones de Aznar y Rajoy concedieron más de cien indultos",
+      "verdict": "cierto",
+      "summary": "La cifra cuadra con el recuento publicado a partir del BOE: 121 indultos con Aznar y Rajoy en funciones. Faltan dos datos para entenderla: los Gobiernos en funciones del PSOE concedieron más (169, con González y Zapatero) y Sánchez no había concedido ninguno estando en funciones hasta el 7 de diciembre. La ministra portavoz lo dijo el 18 de diciembre al hablar del posible indulto al ex fiscal general Álvaro García Ortiz.",
+      "facts": [
+        "El desglose, según el recuento de Estrella Digital que recoge La Voz del Sur: Aznar, 70 en 2000 (tras ganar) y 36 en 2004 (tras perder); Rajoy, 15 entre 2015 y 2016; González, 120 en 1996; Zapatero, 29 en 2008 y 20 en 2011.",
+        "Las cifras varían un poco según quién cuente: el Gobierno atribuye 16 a Rajoy, no 15.",
+        "¿Puede indultar un Gobierno en funciones? La ley lo limita al «despacho ordinario» y no prohíbe expresamente los indultos. En una sentencia del 2 de diciembre de 2005 el Supremo admitió que resolverlos puede entrar en ese despacho ordinario, atendiendo a cada caso; aquel asunto era una denegación.",
+        "Hay quien defiende que esa doctrina no sirve para García Ortiz: el abogado y exsenador Agustín Conde sostiene que este indulto sí tendría orientación política.",
+        "En 2023 el propio Gobierno de Sánchez informó al Congreso de que, por estar en funciones, solo había resuelto denegaciones de indulto. Ahora considera errónea aquella interpretación, según El Español."
+      ],
+      "realData": {
+        "value": "121 indultos",
+        "detail": "Concedidos por Gobiernos en funciones del PP tras unas generales: 70 (Aznar, 2000), 36 (Aznar, 2004) y 15 (Rajoy, 2015-2016). Con Gobiernos en funciones del PSOE fueron 169, de un total de 290 desde 1996. Recuento de Estrella Digital con los reales decretos del BOE.",
+        "source": "https://www.lavozdelsur.es/actualidad/politica/indultos-de-gobiernos-en-funciones-gonzalez-aznar-zapatero-y-rajoy-concedieron-290-y-sanchez-ninguno.html"
+      },
+      "date": "2026-12-18",
+      "topics": [
+        "debate"
+      ],
+      "about": [
+        "PSOE",
+        "PP"
+      ],
+      "keywords": [
+        "indulto",
+        "indultos",
+        "indultar",
+        "en funciones",
+        "gobierno en funciones",
+        "garcia ortiz",
+        "fiscal general",
+        "ex fiscal general",
+        "aznar",
+        "rajoy",
+        "elma saiz",
+        "cien indultos",
+        "100 indultos",
+        "perdonar",
+        "supremo",
+        "despacho ordinario"
+      ],
+      "sources": [
+        {
+          "name": "Europa Press vía Infobae: lo que dijo Elma Saiz",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/18/saiz-dice-sobre-el-indulto-a-garcia-ortiz-que-el-gobierno-no-ha-cambiado-de-opinion-con-la-condena-ya-he-contestado/"
+        },
+        {
+          "name": "La Voz del Sur: indultos de los Gobiernos en funciones desde 1996",
+          "url": "https://www.lavozdelsur.es/actualidad/politica/indultos-de-gobiernos-en-funciones-gonzalez-aznar-zapatero-y-rajoy-concedieron-290-y-sanchez-ninguno.html"
+        },
+        {
+          "name": "El Folio: qué permite la ley y qué ha dicho el Supremo",
+          "url": "https://elfolio.es/indulto-a-garcia-ortiz-gobierno-en-funciones/"
+        },
+        {
+          "name": "El Español: el informe del Gobierno al Congreso de 2023",
+          "url": "https://elespanol.com/espana/tribunales/20261220/gobierno-dijo-informe-congreso-solo-resuelto-denegaciones-indulto-funciones/1003744499340_0.html"
+        },
+        {
+          "name": "El Debate: la opinión contraria de Agustín Conde",
+          "url": "https://www.eldebate.com/espana/20261217/indulto-garcia-ortiz-no-encaja-doctrina-supremo-sobre-gobiernos-funciones_492587.html"
+        }
+      ]
+    },
+    {
+      "id": "traspaso-poderes-98-9-internet",
+      "claim": "PP y Vox: el 98,9% de las páginas que el Gobierno ha entregado para el traspaso de poderes ya estaba en internet",
+      "verdict": "contexto",
+      "summary": "El porcentaje es un cálculo del PP y no se conoce una comprobación independiente. El Gobierno no niega que muchos papeles sean públicos: responde que envió exactamente los que le pidieron y que ya avisó de ello en la reunión. La discusión es si basta con eso, no si los documentos están en internet.",
+      "facts": [
+        "Qué se entregó: 28 documentos, unas 2.200 páginas, el viernes 18 de diciembre, un día después de la reunión de los equipos.",
+        "Qué dice el PP: que 23 de los 28 documentos son públicos, que 20 son los mismos archivos que se descargan de webs oficiales y que solo 24 páginas y un Excel de tres pestañas son información interna. Echa en falta datos sobre Ceuta y sobre los fondos europeos en riesgo.",
+        "Qué dice Vox: lo llama «tomadura de pelo».",
+        "Qué dice la Moncloa: que el PP hizo 93 peticiones y muchas eran de documentos públicos, y que dará más información en reuniones técnicas."
+      ],
+      "realData": {
+        "value": "24 de unas 2.200 páginas, según el PP",
+        "detail": "Es lo que el PP considera información interna, más un Excel de tres pestañas; de ahí sale el 98,9% público. El Gobierno no ha dado un porcentaje propio.",
+        "source": "https://www.elindependiente.com/espana/2026/12/20/el-pp-y-vox-aseguran-que-moncloa-les-ha-enganado-la-informacion-proporcionada-para-el-traspaso-de-poder-esta-en-internet/"
+      },
+      "date": "2026-12-20",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "PSOE",
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "traspaso de poderes",
+        "traspaso",
+        "98,9%",
+        "98,9",
+        "98%",
+        "paginas",
+        "documentos",
+        "papeles",
+        "internet",
+        "publicos",
+        "moncloa",
+        "2.200 paginas",
+        "excel",
+        "tomadura de pelo",
+        "ocultan informacion"
+      ],
+      "sources": [
+        {
+          "name": "El Independiente: las quejas de PP y Vox y sus cifras",
+          "url": "https://www.elindependiente.com/espana/2026/12/20/el-pp-y-vox-aseguran-que-moncloa-les-ha-enganado-la-informacion-proporcionada-para-el-traspaso-de-poder-esta-en-internet/"
+        },
+        {
+          "name": "The Objective: la respuesta del Gobierno",
+          "url": "https://theobjective.com/espana/politica/2026-12-20/gobierno-pp-vox-documentos-feijoo/"
         }
       ]
     }
