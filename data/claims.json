@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -6203,6 +6203,116 @@
         {
           "name": "The Objective: la respuesta del Gobierno",
           "url": "https://theobjective.com/espana/politica/2026-12-20/gobierno-pp-vox-documentos-feijoo/"
+        }
+      ]
+    },
+    {
+      "id": "indulto-garcia-ortiz-ocultado-traspaso",
+      "claim": "El Gobierno ocultó al PP el indulto a García Ortiz en el traspaso de poderes",
+      "verdict": "contexto",
+      "summary": "Es cierto que la lista de asuntos del Consejo de Ministros que la Moncloa envió al PP antes del lunes 21 de diciembre no mencionaba el indulto, y que el ministro Bolaños solo avisó al PP esa mañana, cuando la noticia ya se había publicado. Pero no era una decisión secreta: el Gobierno había defendido públicamente la inocencia del exfiscal y el PP había pedido expresamente que no se le indultara. El Gobierno responde que envió los documentos que le pidieron.",
+      "facts": [
+        "Qué pidió el PP: Feijóo le pidió a Sánchez en la reunión del 14 de diciembre que no indultara al exfiscal general, y el 17 de diciembre el equipo del PP pidió a Bolaños el orden del día del Consejo de Ministros. En esa reunión Bolaños no mencionó el indulto, según The Objective.",
+        "Qué recibió el PP: una relación resumida de los asuntos del Consejo de Ministros del lunes, sin el indulto. Génova dice que se omitió «la decisión más sensible».",
+        "Cuándo se enteró: la noticia se filtró la noche del domingo 20. El lunes por la mañana Bolaños llamó a la vicesecretaria del PP Alma Ezcurra para comunicárselo, cuando el PP ya lo sabía por la prensa.",
+        "Qué es el indulto: parcial. Rebaja de dos años a un mes la inhabilitación para ser fiscal general a la que le condenó el Supremo por revelación de secretos. No toca la multa, la indemnización ni las costas, y no anula la sentencia. El Supremo había informado en contra.",
+        "Qué dice el Gobierno: lo justifica por «razones de justicia y equidad» y por el daño a la reputación del exfiscal, y recuerda que otros Gobiernos en funciones también indultaron. Sobre el traspaso, sostiene que mandó exactamente lo que el PP pidió.",
+        "Alberto González Amador, perjudicado por la filtración, ha anunciado que recurrirá el indulto ante el Supremo."
+      ],
+      "date": "2026-12-21",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "PSOE",
+        "PP"
+      ],
+      "keywords": [
+        "indulto",
+        "indultos",
+        "garcia ortiz",
+        "fiscal general",
+        "exfiscal",
+        "fiscal",
+        "ocultado",
+        "oculto",
+        "escondido",
+        "traspaso de poderes",
+        "traspaso",
+        "bolaños",
+        "consejo de ministros",
+        "orden del dia",
+        "indultando",
+        "se marcha indultando",
+        "gonzalez amador"
+      ],
+      "sources": [
+        {
+          "name": "The Objective: Bolaños avisó al PP del indulto tras publicarlo la prensa",
+          "url": "https://theobjective.com/espana/politica/2026-12-21/bolanos-pp-indulto-garcia-ortiz-prensa/"
+        },
+        {
+          "name": "Moncloa.com: la queja del PP sobre el orden del día",
+          "url": "https://www.moncloa.com/2026/12/21/pp-indulto-garcia-ortiz-traspaso-poderes-2-3491498"
+        },
+        {
+          "name": "Infobae (agencias): qué perdona y qué no el indulto",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/21/el-indulto-a-garcia-ortiz-acorta-de-forma-simbolica-la-condena-pero-solo-el-constitucional-puede-anular-la-sentencia/"
+        }
+      ]
+    },
+    {
+      "id": "aecid-ecuador-300000-en-funciones",
+      "claim": "El Gobierno en funciones de Sánchez concedió 300.000 euros a una ONG ecuatoriana diez días después de las elecciones del 29N",
+      "verdict": "abierto",
+      "summary": "Maldita lo tiene como caso abierto en la Buloteca, todavía sin investigar. Lo publican EDATV y La Bandera a partir de datos de la Base de Datos Nacional de Subvenciones que no enlazan, y aquí no se ha podido consultar el registro oficial. Según esos mismos medios, la convocatoria se registró el 13 de noviembre, antes de las elecciones, y la concesión se inscribió el 9 de diciembre.",
+      "facts": [
+        "Qué dicen EDATV y La Bandera: dos subvenciones de concesión directa de la Cooperación Española (AECID) al Fondo Ecuatoriano Populorum Progressio, de 225.040 y 74.960 euros, para conservación de ecosistemas de montaña y reducción de la pobreza en la provincia de Tungurahua hasta finales de 2028.",
+        "Fechas, según esos medios: la convocatoria (código 941967 de la Base de Datos Nacional de Subvenciones) se registró el 13 de noviembre y las concesiones el 9 de diciembre. Ninguno de los dos indica que se haya publicado en el BOE.",
+        "Las elecciones fueron el 29 de noviembre; desde el día siguiente el Gobierno de Sánchez está en funciones, limitado por ley al «despacho ordinario» de los asuntos públicos."
+      ],
+      "realData": {
+        "value": "300.000 euros en dos ayudas (225.040 y 74.960), según EDATV",
+        "detail": "Cifra no comprobada en el registro oficial. Los medios que la publican dicen que la convocatoria es del 13 de noviembre, antes del 29N, y la concesión del 9 de diciembre.",
+        "source": "https://edatv.news/politica/sanchez-concede-300000-euros-ong-ecuador-diez-dias-despues-29n"
+      },
+      "date": "2026-12-21",
+      "topics": [
+        "economia"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "ecuador",
+        "ecuatoriana",
+        "ong",
+        "300.000",
+        "300000",
+        "300.000 euros",
+        "aecid",
+        "cooperacion",
+        "subvencion",
+        "subvenciones",
+        "tungurahua",
+        "populorum progressio",
+        "fepp",
+        "gobierno en funciones",
+        "regala",
+        "dinero"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: caso abierto en la Buloteca",
+          "url": "https://maldita.es/buloteca/claim/el-gobierno-en-funciones-de-sanchez-concedio-300-000-euros-a-una-ong-ecuatoriana-diez-dias-despues-de-las-elecciones-del-29-n"
+        },
+        {
+          "name": "EDATV: la noticia que circula",
+          "url": "https://edatv.news/politica/sanchez-concede-300000-euros-ong-ecuador-diez-dias-despues-29n"
+        },
+        {
+          "name": "La Bandera: importes y fechas de la convocatoria",
+          "url": "https://labandera.es/el-gobierno-en-funciones-de-sanchez-regala-300-000-euros-a-ecuador-para-la-conservacion-medioambiental-en-tungurahua/"
         }
       ]
     }
