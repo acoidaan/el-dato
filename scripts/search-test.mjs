@@ -120,6 +120,8 @@ const CASES = [
   ['los inmigrantes regularizados van a cobrar el imv automaticamente', 'imv-regularizados-automatico', 1],
   ['aznar y rajoy tambien indultaron estando en funciones', 'saiz-indultos-en-funciones-aznar-rajoy', 1],
   ['los papeles del traspaso de poderes estaban todos en internet', 'traspaso-poderes-98-9-internet', 1],
+  ['moncloa le escondio al pp lo del indulto al fiscal', 'indulto-garcia-ortiz-ocultado-traspaso', 1],
+  ['sanchez le ha regalado 300000 euros a una ong de ecuador', 'aecid-ecuador-300000-en-funciones', 1],
 ];
 
 let failed = 0;
