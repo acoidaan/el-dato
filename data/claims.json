@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -6313,6 +6313,191 @@
         {
           "name": "La Bandera: importes y fechas de la convocatoria",
           "url": "https://labandera.es/el-gobierno-en-funciones-de-sanchez-regala-300-000-euros-a-ecuador-para-la-conservacion-medioambiental-en-tungurahua/"
+        }
+      ]
+    },
+    {
+      "id": "buxade-29-asesores-2-5-millones",
+      "claim": "Jorge Buxadé (Vox) tiene 29 asesores que cuestan 2,5 millones de euros al año",
+      "verdict": "enganoso",
+      "summary": "Los 29 asistentes no son solo de Buxadé: los comparten los seis eurodiputados de Vox, que forman una agrupación (22 son asistentes acreditados en Bruselas y 7 locales). Y los 2,5 millones no son un gasto comprobado: el tope de presupuesto para personal de los seis suma unos 2,3 millones al año, es un máximo e incluye también cotizaciones. Maldita no ha podido saber cuánto se gasta de verdad ni cuánto cobra cada asistente.",
+      "facts": [
+        "Según la web del Parlamento Europeo, los seis eurodiputados de Vox comparten 29 asistentes: 22 acreditados y 7 locales. Buxadé es el jefe de la delegación.",
+        "Las normas del Parlamento Europeo permiten a cada eurodiputado hasta cuatro asistentes acreditados y hasta diez locales. Los que comparten personal deciden entre ellos cómo reparten el coste.",
+        "En 2026 cada eurodiputado tiene como máximo 32.072 euros al mes para personal: 384.864 euros al año. Para los seis de Vox, el máximo es 2.309.184 euros al año.",
+        "Es un tope, no lo gastado, y cubre más que sueldos (por ejemplo, las cotizaciones sociales). El Parlamento Europeo no comenta casos concretos, y a 22 de diciembre ni Vox ni Patriotas por Europa habían respondido a Maldita.",
+        "El mensaje circula a raíz de la investigación de la Fiscalía Europea sobre los contratos de asistentes de Vox, que se centra en el trabajo de algunos de ellos, no en cuántos son."
+      ],
+      "realData": {
+        "value": "Hasta 2.309.184 € al año para los seis eurodiputados de Vox (384.864 € cada uno)",
+        "detail": "Es el presupuesto máximo de personal en 2026 (32.072 € al mes por eurodiputado), no el gasto real, que no se ha podido comprobar. Los 29 asistentes (22 acreditados y 7 locales) son de los seis, no solo de Buxadé.",
+        "source": "https://maldita.es/desinfo/20261222/jorge-buxade-vox-tiene-25-asesores-que-cuestan-2-5-millones-de-euros-al-ano/"
+      },
+      "date": "2026-12-22",
+      "topics": [
+        "economia"
+      ],
+      "about": [
+        "Vox"
+      ],
+      "keywords": [
+        "buxade",
+        "asesores",
+        "asistentes",
+        "29 asesores",
+        "2,5 millones",
+        "dos millones y medio",
+        "eurodiputados",
+        "parlamento europeo",
+        "bruselas",
+        "vox europa",
+        "patriotas por europa",
+        "sueldos",
+        "enchufados",
+        "sanitarios",
+        "medicos",
+        "enfermeras",
+        "fiscalia europea"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: los asistentes de Buxadé y lo que cuestan",
+          "url": "https://maldita.es/desinfo/20261222/jorge-buxade-vox-tiene-25-asesores-que-cuestan-2-5-millones-de-euros-al-ano/"
+        },
+        {
+          "name": "Parlamento Europeo: asistentes de Jorge Buxadé",
+          "url": "https://www.europarl.europa.eu/meps/es/assistants?searchType=BY_MEP&name=buxad%C3%A9&assistantType="
+        },
+        {
+          "name": "Parlamento Europeo: presupuesto de personal de los eurodiputados",
+          "url": "https://www.europarl.europa.eu/meps/es/about/meps"
+        }
+      ]
+    },
+    {
+      "id": "jose-maria-sanchez-asesor-vox-europa",
+      "claim": "El Congreso y el Parlamento Europeo dan la razón a Buxadé: la actividad de su asesor José María Sánchez, diputado de Vox, está regulada y autorizada",
+      "verdict": "contexto",
+      "summary": "Las normas del Parlamento Europeo sí permiten pagar a un asistente local con un contrato de servicios, que es lo que alega Vox. Pero ni el Congreso ni el Parlamento Europeo se han pronunciado sobre este caso concreto: el Parlamento Europeo no respondió a Maldita, y en el Congreso las últimas declaraciones de Sánchez son de agosto de 2023 y no recogen los informes para Vox Europa, que empezó a hacer en 2024. Tampoco hay información oficial sobre si es uno de los asistentes que mira la Fiscalía Europea.",
+      "facts": [
+        "José María Sánchez es diputado de Vox por Alicante desde 2019 y renovó el escaño el 29N. Aparece entre los siete asistentes locales de los eurodiputados de Vox.",
+        "El 18 de diciembre la Cadena SER contó que Vox le paga con dinero del Parlamento Europeo por informes jurídicos hechos desde su despacho. Él lo admitió: dice que envía informes mensuales sobre sentencias del Tribunal de Justicia de la UE y del Tribunal Europeo de Derechos Humanos.",
+        "Sánchez y la abogada de Vox, Marta Castro, dicen que es una relación mercantil, no laboral, y que las facturas no se pagan hasta que las valida el Parlamento Europeo. El estatuto de los asistentes permite contratar a los locales con contrato laboral o de servicios, pagados a través de un agente.",
+        "En el Congreso, sus últimas declaraciones de bienes y actividades son de agosto de 2023: recogen su despacho de abogados, pero no los trabajos para Vox Europa. Él dice que no tiene que declarar cada encargo y que lo incluirá al tomar posesión; la ley electoral (artículo 160.1) obliga a declarar las actividades que puedan dar ingresos y los cambios.",
+        "Buxadé dijo en Cuatro que la investigación busca comprobar si dos asistentes trabajan de verdad para los eurodiputados; Sánchez dice que le han trasladado que no va con él. A 22 de diciembre no había confirmación oficial de a quién afecta."
+      ],
+      "date": "2026-12-22",
+      "topics": [
+        "economia"
+      ],
+      "about": [
+        "Vox"
+      ],
+      "keywords": [
+        "jose maria sanchez",
+        "jose maria sanchez garcia",
+        "asesor",
+        "asistente local",
+        "informes juridicos",
+        "vox europa",
+        "buxade",
+        "congreso",
+        "parlamento europeo",
+        "declaracion de bienes",
+        "incompatibilidad",
+        "factura",
+        "facturas",
+        "cadena ser",
+        "diputado de vox",
+        "alicante",
+        "fiscalia europea"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: los servicios de José María Sánchez para Vox Europa",
+          "url": "https://maldita.es/desinfo/20261222/que-sabemos-sobre-los-servicios-del-diputado-jose-maria-sanchez-como-asesor-de-vox-europa-y-si-estan-declarados-ante-el-congreso-y-el-parlamento-europeo/"
+        },
+        {
+          "name": "Cadena SER: Vox paga con dinero del Parlamento Europeo a un diputado",
+          "url": "https://cadenaser.com/nacional/2026/12/18/vox-paga-con-dinero-del-parlamento-europeo-a-un-diputado-del-congreso-por-elaborar-informes-juridicos-cadena-ser/"
+        },
+        {
+          "name": "La Razón: la versión de José María Sánchez",
+          "url": "https://www.larazon.es/espana/jose-maria-sanchez-diputado-vox-facturas-retribuyen-que-valida-parlamento-europeo_202612196b256d48ca3ee244ee076a55.html"
+        },
+        {
+          "name": "BOE: estatuto de los asistentes de los diputados al Parlamento Europeo",
+          "url": "https://www.boe.es/buscar/doc.php?id=DOUE-Z-2024-70026"
+        }
+      ]
+    },
+    {
+      "id": "autonomos-cuota-minima-474",
+      "claim": "El Gobierno en funciones obligará a los autónomos a pagar una cuota mínima de 474 euros desde el 1 de enero",
+      "verdict": "contexto",
+      "summary": "No es para todos los autónomos. A la mayoría se les prorrogan en 2027 las tablas de cotización de 2026, con cuotas mínimas desde unos 207 euros al mes; el decreto lo convalidó la Diputación Permanente el 22 de diciembre. Los 474 euros son la cuota mínima prevista para los autónomos societarios y los familiares colaboradores (unos 1,3 millones), porque su base mínima va ligada por ley a la del grupo 7 del Régimen General, que sube con el salario mínimo. Es una previsión: depende de la orden de cotización de 2027, que el Ministerio tenía en audiencia pública.",
+      "facts": [
+        "De dónde sale la cifra: la base mínima de societarios y familiares colaboradores pasaría de 1.424,40 a 1.500,33 euros al mes y el tipo, del 31,5% al 31,6% (el Mecanismo de Equidad Intergeneracional sube del 0,9% al 1%). Resultado: 474,10 euros al mes, frente a 448,69 en 2026; unos 25 euros más al mes y unos 305 al año.",
+        "Por qué solo a ellos: el artículo 308.1.a de la Ley General de la Seguridad Social ata la base mínima de los societarios a la del grupo 7 del Régimen General, que fija cada año la orden de cotización. A 22 de diciembre esa orden era un borrador en audiencia pública, y la cifra final depende de la subida del salario mínimo.",
+        "A quién afecta: según UPTA, con datos de afiliación a 30 de septiembre, a 1.133.984 autónomos societarios y 166.449 familiares colaboradores. Quien ya cotiza por encima de esa base solo nota la décima más del MEI.",
+        "El resto de autónomos: el Real Decreto-ley 46/2026 (BOE del 16 de diciembre) mantiene en 2027 las tablas general y reducida de 2026, por segundo año seguido. Con las bases mínimas, las cuotas van de 206,53 a 609,28 euros al mes, y se mantiene la cuota reducida de 80 euros para quien empieza.",
+        "El 22 de diciembre la Diputación Permanente del Congreso convalidó ese decreto, el de la subida de las pensiones, con 63 votos a favor (también el PP) y 6 en contra.",
+        "La asociación de autónomos ATA critica la subida para societarios y que el Gobierno prorrogue las tablas sin negociarlo con las organizaciones de autónomos."
+      ],
+      "realData": {
+        "value": "474,10 € al mes, solo para autónomos societarios y familiares colaboradores (448,69 € en 2026)",
+        "detail": "Previsión pendiente de la orden de cotización de 2027. Para el resto de autónomos se prorrogan las tablas de 2026: con las bases mínimas, cuotas desde 206,53 € al mes.",
+        "source": "https://www.hoyaragon.es/bolsillo/seguridad-social-474-euros-cuota-autonomo-societario/20261222083507156352.html"
+      },
+      "date": "2026-12-22",
+      "topics": [
+        "economia"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "autonomos",
+        "autonomo",
+        "cuota",
+        "cuota de autonomos",
+        "cuota minima",
+        "474",
+        "474 euros",
+        "societarios",
+        "familiares colaboradores",
+        "seguridad social",
+        "cotizacion",
+        "subida",
+        "sablazo",
+        "1 de enero",
+        "gobierno en funciones",
+        "base minima",
+        "ata",
+        "upta",
+        "mei",
+        "tarifa"
+      ],
+      "sources": [
+        {
+          "name": "Hoy Aragón: la Seguridad Social prevé 474 euros para el autónomo societario",
+          "url": "https://www.hoyaragon.es/bolsillo/seguridad-social-474-euros-cuota-autonomo-societario/20261222083507156352.html"
+        },
+        {
+          "name": "Rankia: el cálculo de la cuota de societarios en 2027",
+          "url": "https://www.rankia.com/blog/autonomos-y-emprendedores/7578818-subida-cuota-autonomos-societarios-colaboradores"
+        },
+        {
+          "name": "Autónomos y Emprendedor: el BOE prorroga las tablas de cotización",
+          "url": "https://www.autonomosyemprendedor.es/autonomos/seguridad-social/boe-ha-publicado-cuotas-oficiales-que-tendran-que-pagar-autonomos-partir-enero/20261216163700057355.html"
+        },
+        {
+          "name": "Capital: la Diputación Permanente convalida el decreto",
+          "url": "https://capital.es/economia/el-congreso-convalida-la-subida-de-las-pensiones-del-3-5-y-prorroga-el-impuesto-a-la-banca/244163/"
+        },
+        {
+          "name": "Maldita: caso abierto en la Buloteca",
+          "url": "https://maldita.es/buloteca/claim/el-gobierno-en-funciones-obligara-a-los-autonomos-a-pagar-una-cuota-minima-de-474-euros-desde-el-1-de-enero"
         }
       ]
     }

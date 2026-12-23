@@ -122,6 +122,9 @@ const CASES = [
   ['los papeles del traspaso de poderes estaban todos en internet', 'traspaso-poderes-98-9-internet', 1],
   ['moncloa le escondio al pp lo del indulto al fiscal', 'indulto-garcia-ortiz-ocultado-traspaso', 1],
   ['sanchez le ha regalado 300000 euros a una ong de ecuador', 'aecid-ecuador-300000-en-funciones', 1],
+  ['buxade tiene 29 asesores que nos cuestan 2,5 millones', 'buxade-29-asesores-2-5-millones', 1],
+  ['el diputado de vox que cobra informes de vox europa esta autorizado', 'jose-maria-sanchez-asesor-vox-europa', 1],
+  ['los autonomos van a pagar 474 euros de cuota desde enero', 'autonomos-cuota-minima-474', 1],
 ];
 
 let failed = 0;
