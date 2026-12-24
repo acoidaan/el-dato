@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -5138,19 +5138,19 @@
     {
       "id": "andalucia-impuestos-ambientales",
       "claim": "PP y Vox eliminan en Andalucía los impuestos a las emisiones contaminantes, a los vertidos al mar y a las bolsas de plástico a partir del 1 de enero",
-      "verdict": "contexto",
-      "summary": "No está aprobado. Son enmiendas de Vox a los presupuestos andaluces de 2027, admitidas a trámite, que se votan el 21 y el 22 de diciembre. Quitar estos tres impuestos ya figuraba en el acuerdo de Gobierno de PP y Vox en Andalucía, así que es probable que salga adelante, pero hoy siguen en vigor. Además, cobrar las bolsas de plástico es obligatorio en toda España por un real decreto estatal.",
+      "verdict": "cierto",
+      "summary": "Ya está aprobado. El Parlamento andaluz aprobó el 22 de diciembre los presupuestos de 2027 con una enmienda de Vox que suprime los tres impuestos, con efecto desde el 1 de enero de 2027. La medida ya figuraba en el acuerdo de Gobierno de PP y Vox en Andalucía. Dos de los tres impuestos los pagaban empresas, no particulares, y las bolsas de plástico se seguirán cobrando porque lo exige un real decreto estatal.",
       "facts": [
-        "Una enmienda suprime los tres impuestos y otra elimina la Oficina Andaluza de Cambio Climático, cuyas funciones pasarían a la consejería competente.",
+        "22 de diciembre de 2026: el Parlamento andaluz aprueba los presupuestos de 2027 con la enmienda de Vox que elimina los tres impuestos a partir del 1 de enero de 2027. Maldita, que tenía la afirmación como «contexto» porque aún no se había votado, la pasó a «verdadero» el 23 de diciembre.",
+        "Los mismos presupuestos suprimen, también a propuesta de Vox, la Oficina Andaluza de Cambio Climático; sus funciones pasan a la consejería competente.",
         "Los impuestos sobre emisiones a la atmósfera (CO2, óxidos de nitrógeno y de azufre de instalaciones industriales) y sobre vertidos a aguas litorales son de 2003 y los pagan empresas, no particulares.",
         "El impuesto andaluz sobre bolsas de plástico de un solo uso es de 2010 (en vigor desde 2011) y supone 5 céntimos por bolsa. Desde 2018 un real decreto estatal obliga a cobrar las bolsas en toda España, así que quitar el impuesto autonómico no las hace gratis.",
-        "Los presupuestos se aprueban definitivamente en dos plenos, el 21 y el 22 de diciembre de 2026.",
-        "Que «las empresas ya pueden contaminar» sin coste es una valoración, no un dato: la medida no está aprobada y otras normas ambientales siguen vigentes."
+        "Vox habló en el pleno de un ahorro de unos 3 millones y la consejera de Hacienda, Carolina España (PP), dijo que la supresión apenas afecta a los ingresos. Según los datos de la propia Junta, la recaudación supera los 4 millones al año desde al menos 2022."
       ],
       "realData": {
         "value": "Algo más de 4 millones de euros en 2025",
-        "detail": "Lo que recaudaron los tres impuestos en 2025 según la Consejería de Economía (citada por Público): vertidos, 3,2 millones; emisiones, 1,1 millones; bolsas, unos 94.000 euros. Vox y la consejera Carolina España hablan de un ahorro de casi 3 millones.",
-        "source": "https://maldita.es/desinfo/20261211/pp-y-vox-eliminan-tres-impuestos-medioambientales-en-andalucia-que-gravaban-las-emisiones-de-gases-a-la-atmosfera-los-vertidos-a-las-aguas-litorales-y-las-bolsas-de-plastico-de-un-solo-uso/"
+        "detail": "Lo que recaudaron los tres impuestos en 2025 según la Consejería de Economía: vertidos, 3,24 millones; emisiones, 1,07 millones; bolsas, unos 94.000 euros. Vox y la consejera Carolina España hablan de un ahorro de unos 3 millones, por debajo de lo recaudado.",
+        "source": "https://maldita.es/desinfo/20261223/pp-y-vox-eliminan-tres-impuestos-medioambientales-en-andalucia-que-gravaban-las-emisiones-de-gases-a-la-atmosfera-los-vertidos-a-las-aguas-litorales-y-las-bolsas-de-plastico-de-un-solo-uso/"
       },
       "date": "2026-12-11",
       "topics": [
@@ -5181,9 +5181,16 @@
         "oficina de cambio climatico",
         "eliminan",
         "quitan",
-        "empresas"
+        "empresas",
+        "aprobado",
+        "aprueban",
+        "parlamento andaluz"
       ],
       "sources": [
+        {
+          "name": "Maldita: sí, PP y Vox han aprobado eliminar tres impuestos medioambientales en Andalucía (actualizado el 23 de diciembre)",
+          "url": "https://maldita.es/desinfo/20261223/pp-y-vox-eliminan-tres-impuestos-medioambientales-en-andalucia-que-gravaban-las-emisiones-de-gases-a-la-atmosfera-los-vertidos-a-las-aguas-litorales-y-las-bolsas-de-plastico-de-un-solo-uso/"
+        },
         {
           "name": "Maldita: qué sabemos de la eliminación de tres impuestos ambientales en Andalucía",
           "url": "https://maldita.es/desinfo/20261211/pp-y-vox-eliminan-tres-impuestos-medioambientales-en-andalucia-que-gravaban-las-emisiones-de-gases-a-la-atmosfera-los-vertidos-a-las-aguas-litorales-y-las-bolsas-de-plastico-de-un-solo-uso/"
@@ -5724,6 +5731,7 @@
         "¿Registro o requerimiento? Buxadé dijo en Cuatro que fue un «requerimiento documental» y que Vox entregó todo. Según El Mundo y laSexta, la Fiscalía Europea negó que fuera una simple petición de información. Maldita no da por resuelta la discusión sobre la palabra.",
         "Quién está investigado: la investigación se centra en Buxadé, que gestiona los asistentes que comparten los seis eurodiputados de Vox. Según El País, a 18 de diciembre no había nadie formalmente investigado.",
         "El fiscal: Ignacio de Lucas es el fiscal europeo por España y es hermano menor de Javier de Lucas, senador del PSOE por Valencia entre 2019 y 2023, que lo confirmó a Maldita. Según El Mundo y laSexta, el caso lo lleva un fiscal europeo delegado en Madrid bajo la supervisión de De Lucas; la Fiscalía Europea no da nombres. El fiscal europeo de cada país lo nombra el Consejo de la UE entre tres candidatos que propone el Gobierno.",
+        "También circula que De Lucas es «compañero de organización» del exfiscal general Álvaro García Ortiz y que lo propuso Sánchez. La Fiscalía Europea dijo a Maldita que nunca ha pertenecido a ninguna asociación de fiscales, tampoco a la UPF que presidió García Ortiz; la UPF no había respondido a Maldita a 23 de diciembre. En 2023 fue uno de los tres candidatos que eligió una comisión de selección del Ministerio de Justicia, y lo nombró el Consejo de la UE.",
         "Vox sostiene que los contratos son legales y están validados por el Parlamento Europeo y la Seguridad Social, y lo llama persecución política del Gobierno."
       ],
       "date": "2026-12-18",
@@ -5759,12 +5767,20 @@
         "senador del psoe",
         "requerimiento",
         "persecucion",
-        "lawfare"
+        "lawfare",
+        "garcia ortiz",
+        "alvaro ortiz",
+        "upf",
+        "asociacion de fiscales"
       ],
       "sources": [
         {
           "name": "Maldita: el fiscal europeo y el «registro» de la sede de Vox, preguntas y respuestas",
           "url": "https://maldita.es/desinfo/20261218/el%20fiscal%20europeo%20que%20%E2%80%9Cinvestiga%20a%20vox%E2%80%9D%20y%20el%20%E2%80%9Cregistro%E2%80%9D%20de%20la%20sede:%20preguntas%20y%20respuestas/"
+        },
+        {
+          "name": "Maldita: qué sabemos del fiscal europeo Ignacio de Lucas (23 de diciembre)",
+          "url": "https://maldita.es/desinfo/20261223/el-fiscal-europeo-que-investiga-a-buxade-es-ignacio-de-lucas-espanol-hermano-de-un-senador-socialista-y-companero-de-organizacion-de-alvaro-ortiz-propuesto-por-pedro-sanchez-en-2023/"
         },
         {
           "name": "elDiario.es: las horas de la UDEF en la sede de Vox",

@@ -340,9 +340,16 @@
     {
       "date": "2026-12-23",
       "title": "Se constituyen las Cortes",
-      "text": "Congreso y Senado eligen a sus presidentes y Mesas. Después vendrán las consultas del Rey; la investidura necesita 176 votos en la primera votación o más síes que noes en la segunda, 48 horas después.",
+      "text": "Cayetana Álvarez de Toledo (PP) preside el Congreso con 186 votos (PP, Vox y UPN), frente a 157 de Francina Armengol (PSOE); Pepa Millán (Vox) es vicepresidenta primera. Pedro Rollán (PP) sigue al frente del Senado, con Enrique García-Máiquez (Vox) de vicepresidente primero. El acuerdo de Gobierno entre PP y Vox sigue sin cerrar.",
       "claims": [],
-      "source": "https://www.eldiario.es/politica/plazos-hay-investidura-feijoo-negociaciones-son-fechas-clave_1_13704539.html",
+      "source": "https://infobae.com/espana/2026/12/23/constitucion-del-congreso-y-el-senado-en-directo-ultima-hora-sobre-los-nuevos-diputados-la-mayoria-pp-vox-y-cayetana-alvarez-de-toledo"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Ronda de consultas del Rey",
+      "text": "El Rey recibe a los partidos en la Zarzuela el 28 y el 29 de diciembre, de menor a mayor representación; Feijóo cierra la ronda. Después comunica a la presidenta del Congreso qué candidato propone para la investidura.",
+      "claims": [],
+      "source": "https://www.infobae.com/espana/2026/12/23/el-rey-inicia-este-lunes-28-su-ronda-de-consultas-para-preparar-la-investidura-de-feijoo-a-presidente-del-gobierno/",
       "upcoming": true
     }
   ]
