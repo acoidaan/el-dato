@@ -125,6 +125,8 @@ const CASES = [
   ['buxade tiene 29 asesores que nos cuestan 2,5 millones', 'buxade-29-asesores-2-5-millones', 1],
   ['el diputado de vox que cobra informes de vox europa esta autorizado', 'jose-maria-sanchez-asesor-vox-europa', 1],
   ['los autonomos van a pagar 474 euros de cuota desde enero', 'autonomos-cuota-minima-474', 1],
+  ['colau dijo que el viva españa del congreso es machismo', 'colau-viva-espana-congreso', 1],
+  ['cayetana obligo a la de bildu a jurar en castellano', 'alvarez-toledo-bildu-acatar-castellano', 1],
 ];
 
 let failed = 0;
