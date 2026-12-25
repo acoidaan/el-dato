@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -6458,7 +6458,8 @@
         "A quién afecta: según UPTA, con datos de afiliación a 30 de septiembre, a 1.133.984 autónomos societarios y 166.449 familiares colaboradores. Quien ya cotiza por encima de esa base solo nota la décima más del MEI.",
         "El resto de autónomos: el Real Decreto-ley 46/2026 (BOE del 16 de diciembre) mantiene en 2027 las tablas general y reducida de 2026, por segundo año seguido. Con las bases mínimas, las cuotas van de 206,53 a 609,28 euros al mes, y se mantiene la cuota reducida de 80 euros para quien empieza.",
         "El 22 de diciembre la Diputación Permanente del Congreso convalidó ese decreto, el de la subida de las pensiones, con 63 votos a favor (también el PP) y 6 en contra.",
-        "La asociación de autónomos ATA critica la subida para societarios y que el Gobierno prorrogue las tablas sin negociarlo con las organizaciones de autónomos."
+        "La asociación de autónomos ATA critica la subida para societarios y que el Gobierno prorrogue las tablas sin negociarlo con las organizaciones de autónomos.",
+        "24 de diciembre: Maldita publica su verificación y llega a la misma conclusión: la subida solo afecta a societarios y familiares colaboradores, y el resto de autónomos mantiene las tablas de 2026 (solo les sube una décima el MEI). Su cálculo da una base de 1.497,7 euros, redondeada a 1.500, y una cuota de unos 474 euros con un tipo del 31,6%. Avisa de que es provisional: la orden de cotización de 2027 era un borrador publicado el 18 de diciembre."
       ],
       "realData": {
         "value": "474,10 € al mes, solo para autónomos societarios y familiares colaboradores (448,69 € en 2026)",
@@ -6496,6 +6497,10 @@
       ],
       "sources": [
         {
+          "name": "Maldita: la cuota de 474 euros solo afectaría a societarios y familiares (24 de diciembre)",
+          "url": "https://maldita.es/desinfo/20261224/el-gobierno-en-funciones-obligara-a-los-autonomos-a-pagar-una-cuota-minima-de-474-euros-desde-el-1-de-enero/"
+        },
+        {
           "name": "Hoy Aragón: la Seguridad Social prevé 474 euros para el autónomo societario",
           "url": "https://www.hoyaragon.es/bolsillo/seguridad-social-474-euros-cuota-autonomo-societario/20261222083507156352.html"
         },
@@ -6512,8 +6517,122 @@
           "url": "https://capital.es/economia/el-congreso-convalida-la-subida-de-las-pensiones-del-3-5-y-prorroga-el-impuesto-a-la-banca/244163/"
         },
         {
+          "name": "Europa Press: el Gobierno en funciones congela las cuotas de 2027",
+          "url": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-funciones-congela-cuotas-autonomos-2027-segundo-ano-consecutivo-20261215133503.html"
+        }
+      ]
+    },
+    {
+      "id": "colau-viva-espana-congreso",
+      "claim": "Ada Colau exige que no se vuelva a decir «viva España» en el Congreso y dice que se sintió «violada» y que «es un acto de machismo»",
+      "verdict": "sin-pruebas",
+      "summary": "No hay ningún registro de esas declaraciones. Maldita las buscó en medios, en las redes de Colau y de Frente Amplio y en la grabación oficial de la sesión constitutiva del 23 de diciembre, y no aparecen. El mensaje no dice ni dónde ni cuándo las habría hecho.",
+      "facts": [
+        "La foto que acompaña al mensaje sale de un vídeo de Europa Press del 22 de diciembre en el que Colau aparece en el Congreso sin decir nada parecido.",
+        "En la sesión constitutiva del 23 de diciembre, el diputado de Vox Alberto Asarta, presidente de la Mesa de Edad, terminó su intervención con «Feliz Navidad y ¡viva España!».",
+        "Tras la sesión, Colau criticó en declaraciones a Europa Press el discurso de la nueva presidenta del Congreso, pero no habló del «viva España».",
+        "Maldita preguntó a Frente Amplio, que a 24 de diciembre no había respondido."
+      ],
+      "date": "2026-12-24",
+      "topics": [
+        "proceso"
+      ],
+      "about": [
+        "Sumar/izquierda",
+        "Vox"
+      ],
+      "keywords": [
+        "colau",
+        "ada colau",
+        "viva españa",
+        "congreso",
+        "violada",
+        "machismo",
+        "frente amplio",
+        "asarta",
+        "sesion constitutiva",
+        "prohibir",
+        "feliz navidad",
+        "diputada"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: no hay pruebas de que Colau dijera eso",
+          "url": "https://maldita.es/desinfo/20261224/ada-colau-exige-que-no-se-vuelva-a-decir-viva-espana-en-el-congreso-y-afirma-que-se-sintio-violada-y-que-cree-que-es-un-acto-de-machismo/"
+        },
+        {
+          "name": "Europa Press: Colau critica el discurso de la nueva presidenta del Congreso",
+          "url": "https://www.europapress.es/videos/video-ada-colau-critica-discurso-nueva-presidenta-congreso-20261223142130.html"
+        },
+        {
+          "name": "El País: el discurso de Asarta",
+          "url": "https://elpais.com/espana/2026-12-23/asarta-el-general-en-cuya-espana-no-caben-los-independentistas.html"
+        }
+      ]
+    },
+    {
+      "id": "alvarez-toledo-bildu-acatar-castellano",
+      "claim": "Cayetana Álvarez de Toledo obliga a una diputada de EH Bildu a acatar la Constitución en castellano por haberlo hecho en euskera",
+      "verdict": "contexto",
+      "summary": "Es verdad que la interrumpió y le pidió que lo repitiera, pero no consta que la obligara a jurar en castellano. Según elDiario.es y La Patilla, la presidenta dijo que no la había entendido porque en la sesión constitutiva no hay traducción simultánea y que quería dejar claro que había acatado; Eneka Maiz respondió «bai, sí» y la sesión siguió. Otros diputados acataron en catalán o valenciano sin que se les pidiera nada.",
+      "facts": [
+        "Ocurrió el 23 de diciembre, en la sesión constitutiva del Congreso. Maiz prometió en euskera con una fórmula que equivale a «por imperativo legal, doy mi palabra».",
+        "Álvarez de Toledo se apoyó en un acuerdo de la Mesa de 2024, según el cual la sesión constitutiva no tiene traducción simultánea. Sus palabras: «Lo que quiero es que quede claro que usted ha acatado. Entiendo que sí».",
+        "Los medios no coinciden en el final: elDiario.es y La Patilla cuentan que Maiz contestó «bai, sí» sin repetir la fórmula; Moncloa.com dice que la repitió en castellano.",
+        "Ese mismo día Francina Armengol, Inés Granollers, Gabriel Rufián o Ada Colau acataron en catalán, y diputados de Compromís en valenciano, sin que consten interrupciones.",
+        "El Reglamento del Congreso no fija en qué idioma debe acatarse la Constitución. Desde la reforma de 2023 las lenguas cooficiales se pueden usar en el resto de sesiones, con traducción.",
+        "Maldita lo tiene como caso abierto en su Buloteca."
+      ],
+      "date": "2026-12-23",
+      "topics": [
+        "proceso"
+      ],
+      "about": [
+        "PP",
+        "Sumar/izquierda"
+      ],
+      "keywords": [
+        "cayetana",
+        "alvarez de toledo",
+        "presidenta del congreso",
+        "bildu",
+        "eh bildu",
+        "eneka maiz",
+        "euskera",
+        "vasco",
+        "castellano",
+        "español",
+        "acatar",
+        "acatamiento",
+        "jurar",
+        "prometer",
+        "juramento",
+        "constitucion",
+        "lenguas cooficiales",
+        "traduccion",
+        "imperativo legal",
+        "sesion constitutiva"
+      ],
+      "sources": [
+        {
+          "name": "elDiario.es: lo que pasó con el acatamiento de Eneka Maiz",
+          "url": "https://www.eldiario.es/politica/ultima-hora-actualidad-politica-directo_6_13755059_1127439.amp.html"
+        },
+        {
+          "name": "Mallorcadiario: otros diputados acataron en catalán y valenciano",
+          "url": "https://www.mallorcadiario.com/alvarez-toledo-pide-diputada-bildu-acate-constitucion-espanol"
+        },
+        {
+          "name": "La Patilla: el cruce por el euskera",
+          "url": "https://lapatilla.com/2026/12/23/cayetana-alvarez-de-toledo-eneka-maiz-euskera-congreso-espanol/"
+        },
+        {
+          "name": "Moncloa.com: EH Bildu acata en euskera y la presidenta pide repetirlo",
+          "url": "https://www.moncloa.com/2026/12/23/eh-bildu-congreso-jura-euskera-3492728"
+        },
+        {
           "name": "Maldita: caso abierto en la Buloteca",
-          "url": "https://maldita.es/buloteca/claim/el-gobierno-en-funciones-obligara-a-los-autonomos-a-pagar-una-cuota-minima-de-474-euros-desde-el-1-de-enero"
+          "url": "https://maldita.es/buloteca/claim/cayetana-alvarez-de-toledo-obliga-a-una-diputada-de-eh-bildu-a-acatar-la-constitucion-en-castellano-por-haberlo-hecho-en-euskera"
         }
       ]
     }
