@@ -127,6 +127,9 @@ const CASES = [
   ['los autonomos van a pagar 474 euros de cuota desde enero', 'autonomos-cuota-minima-474', 1],
   ['colau dijo que el viva españa del congreso es machismo', 'colau-viva-espana-congreso', 1],
   ['cayetana obligo a la de bildu a jurar en castellano', 'alvarez-toledo-bildu-acatar-castellano', 1],
+  ['iratxe garcia tiene 41 asesores en bruselas', 'iratxe-garcia-41-asesores', 1],
+  ['pons el del pp tiene 26 asesores en el parlamento europeo', 'gonzalez-pons-26-asesores', 1],
+  ['el supremo tiene que decidir antes de reyes si se repiten las elecciones en melilla', 'melilla-compra-votos-75-euros', 2],
 ];
 
 let failed = 0;
