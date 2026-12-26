@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -3790,7 +3790,7 @@
       "id": "melilla-compra-votos-75-euros",
       "claim": "En Melilla hubo reparto de papeletas en las puertas de los colegios, votos pagados a 75 euros y vehículos nodriza para llevar votantes desde la frontera, con investigados de Coalición por Melilla trabajando para el PSOE",
       "verdict": "sin-pruebas",
-      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. Interior niega que la Policía o la Guardia Civil tengan abierta una investigación, y el 6 de diciembre la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por falta de datos suficientes y descartó repetir la votación; PP y Vox recurrieron, y el 11 de diciembre la Junta Electoral Central rechazó por unanimidad sus recursos por no ver indicios suficientes de fraude. El escaño queda para el PSOE salvo que un tribunal diga otra cosa: el 15 de diciembre Vox presentó un recurso contencioso-electoral para que el Tribunal Supremo anule la elección en Melilla. Mientras tanto, el 17 de diciembre los electos del PSOE recogieron sus credenciales. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
+      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. Interior niega que la Policía o la Guardia Civil tengan abierta una investigación, y el 6 de diciembre la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por falta de datos suficientes y descartó repetir la votación; PP y Vox recurrieron, y el 11 de diciembre la Junta Electoral Central rechazó por unanimidad sus recursos por no ver indicios suficientes de fraude. El escaño queda para el PSOE salvo que un tribunal diga otra cosa: el 15 de diciembre Vox presentó un recurso contencioso-electoral para que el Tribunal Supremo anule la elección en Melilla, y la ley obliga al Supremo a notificar la sentencia como tarde el 5 de enero. Mientras tanto, el 17 de diciembre los electos del PSOE recogieron sus credenciales. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
       "facts": [
         "La causa de 2023 existe: la Operación Santiago-Rusadir investiga a 51 personas por compra de votos por correo en las municipales de 2023, con informes de la UDEF en un juzgado de Melilla. Sigue en instrucción, sin juicio. Coalición por Melilla (CpM) está en una de sus seis piezas.",
         "El Español identifica por sus iniciales a uno de esos investigados, que aparece en una imagen del PSOE de Melilla agradeciendo su ayuda en la campaña. Que fueran «hasta tres», y que la policía los vigilara el día de la votación, solo lo dicen fuentes anónimas.",
@@ -3811,6 +3811,7 @@
         "Contra esa decisión ya solo cabe ir a los tribunales: acudir al Tribunal Supremo o al Constitucional. PP y Vox han dicho que lo harán «si fuera necesario». Según elDiario.es, el Constitucional solo admite repetir una votación cuando los indicios de fraude son claros.",
         "15 de diciembre: Vox presentó un recurso contencioso-electoral, a través de la Junta Electoral de Melilla, para que lo resuelva el Tribunal Supremo. Pide anular la elección al Congreso y al Senado en Melilla o, si no, la votación en cinco mesas concretas (05-003-A, B y C y 05-006-A y B) y otras de los distritos 4 y 5, además de los cinco votos recalificados en el escrutinio. Alega la participación de personas que no residirían en Melilla, la subida del PSOE y los casos anteriores de compra de votos en la ciudad, y pide al tribunal que compruebe el censo y los votos. No aporta pruebas nuevas conocidas sobre los pagos. Según la información publicada ese día, ni el PSOE ni el PP se habían pronunciado sobre el recurso.",
         "17 de diciembre: los tres electos del PSOE por Melilla (el diputado Riduan Moh y los senadores Lucía Rubio y Manuel García) recogieron sus credenciales en la Junta Electoral de Zona mientras sigue pendiente el recurso de Vox ante el Supremo. El PP, por su parte, dice que irá «en las próximas semanas» a los juzgados ordinarios con una denuncia por presunto fraude electoral.",
+        "19 de diciembre: la Sala de lo Contencioso-Administrativo del Supremo dio a la Fiscalía cuatro días improrrogables para alegar sobre el recurso de Vox; después puede abrir un periodo de prueba de hasta cinco días. Ni el PP ni el PSOE se personaron en plazo. Según la ley electoral (artículo 114), la sentencia debe notificarse como tarde el 5 de enero; contra ella solo cabe recurso de amparo ante el Constitucional, que se presenta en tres días y se resuelve en quince.",
         "11 de diciembre: también circula un vídeo de «jóvenes marroquíes» que dicen en laSexta que les pagaron 50 euros por empadronarse en Melilla y votar al PSOE. Está hecho con inteligencia artificial: ver la ficha melilla-video-ia-marroquies-50-euros."
       ],
       "realData": {
@@ -3948,6 +3949,10 @@
         {
           "name": "Europa Press vía Infobae: los electos del PSOE por Melilla recogen sus credenciales",
           "url": "https://infobae.com/espana/agencias/2026/12/17/los-tres-parlamentarios-del-psoe-por-melilla-recogen-credenciales-mientras-se-resuelven-los-recursos-por-presunto-fraude"
+        },
+        {
+          "name": "El Faro de Melilla: el Supremo resolverá antes de Reyes",
+          "url": "https://elfarodemelilla.es/el-supremo-resolvera-antes-de-reyes-si-se-anulan-las-elecciones-del-29n-en-melilla/"
         }
       ]
     },
@@ -6633,6 +6638,116 @@
         {
           "name": "Maldita: caso abierto en la Buloteca",
           "url": "https://maldita.es/buloteca/claim/cayetana-alvarez-de-toledo-obliga-a-una-diputada-de-eh-bildu-a-acatar-la-constitucion-en-castellano-por-haberlo-hecho-en-euskera"
+        }
+      ]
+    },
+    {
+      "id": "iratxe-garcia-41-asesores",
+      "claim": "La eurodiputada Iratxe García (PSOE) controla 41 asesores, aparte de los de los otros eurodiputados socialistas",
+      "verdict": "enganoso",
+      "summary": "Según su ficha en el Parlamento Europeo, Iratxe García tiene 42 asistentes, pero solo uno es un asistente acreditado individual suyo. Los otros 41 los comparte «en agrupación» con el resto de eurodiputados del PSOE, así que no son asesores aparte de los de sus compañeros.",
+      "facts": [
+        "El mensaje circuló en X el 22 de diciembre, después de que se pidiera levantar la inmunidad de Jorge Buxadé (Vox) por la investigación de la Fiscalía Europea sobre los asistentes de Vox.",
+        "Según Maldita, que consultó la web del Parlamento Europeo, García tiene 42 asistentes en total: uno acreditado individual y 41 compartidos con los demás eurodiputados socialistas.",
+        "Las normas del Parlamento Europeo permiten a cada eurodiputado hasta cuatro asistentes acreditados y hasta diez locales en su país, y dejan que los de un mismo grupo compartan personal.",
+        "Es la misma confusión que con Buxadé: se atribuyen a un solo eurodiputado los asistentes que comparte toda su delegación. Ver la ficha buxade-29-asesores-2-5-millones."
+      ],
+      "realData": {
+        "value": "1 asistente propio y 41 compartidos",
+        "detail": "Iratxe García figura con 42 asistentes en el Parlamento Europeo: uno acreditado individual y 41 «en agrupación» con el resto de eurodiputados del PSOE.",
+        "source": "https://maldita.es/desinfo/20261223/la-eurodiputada-iratxe-garcia-tiene-41-asesores/"
+      },
+      "date": "2026-12-23",
+      "topics": [
+        "economia"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "iratxe garcia",
+        "iratxe",
+        "asesores",
+        "asistentes",
+        "41 asesores",
+        "eurodiputada",
+        "eurodiputados",
+        "parlamento europeo",
+        "bruselas",
+        "psoe",
+        "socialistas",
+        "enchufados",
+        "agrupacion",
+        "buxade"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: cuántos asesores tiene Iratxe García",
+          "url": "https://maldita.es/desinfo/20261223/la-eurodiputada-iratxe-garcia-tiene-41-asesores/"
+        },
+        {
+          "name": "Parlamento Europeo: ficha de Iratxe García",
+          "url": "https://www.europarl.europa.eu/meps/es/28298/IRATXE_GARCIA+PEREZ/home"
+        },
+        {
+          "name": "BOE: estatuto de los asistentes de los diputados al Parlamento Europeo",
+          "url": "https://www.boe.es/buscar/doc.php?id=DOUE-Z-2024-70026"
+        }
+      ]
+    },
+    {
+      "id": "gonzalez-pons-26-asesores",
+      "claim": "El eurodiputado Esteban González Pons (PP) tiene 26 asesores, aparte de los de los otros eurodiputados del PP",
+      "verdict": "enganoso",
+      "summary": "La mayoría de esos asistentes no son solo suyos. Según Maldita, González Pons tiene uno asignado por ser vicepresidente del Parlamento Europeo y cuatro acreditados individuales; los demás (21) trabajan «en agrupación» para los 23 eurodiputados del PP.",
+      "facts": [
+        "El mensaje circuló en X a la vez que otro sobre Iratxe García (PSOE), después de que se pidiera levantar la inmunidad de Jorge Buxadé (Vox).",
+        "Según Maldita, González Pons tiene una asistente por su cargo de vicepresidente del Parlamento Europeo, que le ayuda en funciones como la Mesa o sus carteras, y cuatro asistentes acreditados individuales, el máximo que permiten las normas.",
+        "Los otros 21 los comparte con los demás eurodiputados del PP. Maldita da un total de 25, aunque su propio desglose (1 + 4 + 21) suma 26.",
+        "Las normas del Parlamento Europeo permiten hasta cuatro asistentes acreditados y diez locales por eurodiputado, y que los de un mismo grupo compartan personal. Es la misma confusión que con Buxadé: ver la ficha buxade-29-asesores-2-5-millones."
+      ],
+      "realData": {
+        "value": "5 asistentes propios (4 acreditados y 1 como vicepresidente); el resto, compartidos",
+        "detail": "Según Maldita, 21 de los asistentes de González Pons trabajan «en agrupación» con los otros 22 eurodiputados del PP. Maldita da un total de 25.",
+        "source": "https://maldita.es/desinfo/20261223/eurodiputado-gonzalez-pons-pp-tiene-26-asesores/"
+      },
+      "date": "2026-12-23",
+      "topics": [
+        "economia"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "gonzalez pons",
+        "pons",
+        "esteban gonzalez pons",
+        "asesores",
+        "asistentes",
+        "26 asesores",
+        "eurodiputado",
+        "eurodiputados",
+        "parlamento europeo",
+        "vicepresidente",
+        "bruselas",
+        "pp",
+        "ppe",
+        "enchufados",
+        "agrupacion",
+        "buxade"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: cuántos asesores tiene González Pons",
+          "url": "https://maldita.es/desinfo/20261223/eurodiputado-gonzalez-pons-pp-tiene-26-asesores/"
+        },
+        {
+          "name": "Parlamento Europeo: ficha de Esteban González Pons",
+          "url": "https://www.europarl.europa.eu/meps/en/125027/ESTEBAN_GONZALEZ+PONS/home"
+        },
+        {
+          "name": "BOE: estatuto de los asistentes de los diputados al Parlamento Europeo",
+          "url": "https://www.boe.es/buscar/doc.php?id=DOUE-Z-2024-70026"
         }
       ]
     }
