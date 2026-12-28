@@ -130,6 +130,9 @@ const CASES = [
   ['iratxe garcia tiene 41 asesores en bruselas', 'iratxe-garcia-41-asesores', 1],
   ['pons el del pp tiene 26 asesores en el parlamento europeo', 'gonzalez-pons-26-asesores', 1],
   ['el supremo tiene que decidir antes de reyes si se repiten las elecciones en melilla', 'melilla-compra-votos-75-euros', 2],
+  ['feijoo dijo que se iba a cargar la ley de eutanasia', 'feijoo-eutanasia-derogacion-total', 1],
+  ['el tribunal de cuentas ha denunciado a abascal por financiacion ilegal', 'tribunal-cuentas-denuncia-abascal-financiacion', 1],
+  ['el bono cultural de sanchez costo 296 millones sin ningun control', 'bono-cultural-296-millones-sin-controles', 1],
 ];
 
 let failed = 0;

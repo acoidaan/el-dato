@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -6748,6 +6748,181 @@
         {
           "name": "BOE: estatuto de los asistentes de los diputados al Parlamento Europeo",
           "url": "https://www.boe.es/buscar/doc.php?id=DOUE-Z-2024-70026"
+        }
+      ]
+    },
+    {
+      "id": "feijoo-eutanasia-derogacion-total",
+      "claim": "Feijóo planteó en campaña que podría derogar la ley de eutanasia",
+      "verdict": "cierto",
+      "summary": "Lo dijo en un pódcast de YouTube difundido el 18 de noviembre: el PP no está de acuerdo con la ley, quiere modificarla y esa modificación puede ser «una derogación total o parcial». En octubre había hablado solo de reformarla, y el programa del PP no menciona la eutanasia.",
+      "facts": [
+        "La entrevista es del pódcast «El sentido de la birra», del youtuber Ricardo Moya. Según Redacción Médica, se grabó el primer día de campaña y se publicó el miércoles 18 de noviembre.",
+        "Feijóo se hizo tres preguntas y las contestó: si el PP está de acuerdo con la ley de eutanasia («No»), si quiere modificarla («Sí») y si esa modificación puede ser una derogación total o parcial («Por supuesto»).",
+        "Antes, el 23 de octubre en la Cadena SER, había hablado de reformar la ley, no de derogarla. La responsable de Sanidad del PP, Carmen Fúnez, había descartado sustituirla.",
+        "El programa electoral del PP (249 medidas, presentado el 10 de noviembre) no dice qué hará con la ley de eutanasia. Propone una ley nacional de cuidados paliativos para que nadie se vea empujado a adelantar su muerte por falta de alternativas.",
+        "Newtral también concluyó el 10 de diciembre que Feijóo sí planteó en campaña la posibilidad de derogarla."
+      ],
+      "date": "2026-11-18",
+      "topics": [
+        "derechos",
+        "sanidad"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "feijoo",
+        "eutanasia",
+        "ley de eutanasia",
+        "muerte digna",
+        "derogar",
+        "derogacion",
+        "quitar",
+        "cargarse",
+        "suicidio asistido",
+        "cuidados paliativos",
+        "paliativos",
+        "pp",
+        "el sentido de la birra",
+        "ricardo moya",
+        "podcast",
+        "youtuber",
+        "derechos"
+      ],
+      "sources": [
+        {
+          "name": "Redacción Médica: Feijóo contempla la «derogación total» de la ley de eutanasia",
+          "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261118/feijoo-contempla-la-derogacion-total-de-ley-eutanasia-si-gobierna-tras-el/365786_0.html"
+        },
+        {
+          "name": "La Crónica del Henares: Feijóo y la eutanasia, ¿reformar o derogar?",
+          "url": "https://www.cronicadelhenares.com/2026/11/feijoo-eutanasia-derogar-reformar-analisis-29n.html"
+        },
+        {
+          "name": "Newtral: Feijóo sí planteó en campaña la posibilidad de derogar la ley de eutanasia",
+          "url": "https://www.newtral.es/feijoo-eutanasia-factcheck/20261210/"
+        }
+      ]
+    },
+    {
+      "id": "tribunal-cuentas-denuncia-abascal-financiacion",
+      "claim": "El Tribunal de Cuentas ha denunciado a Santiago Abascal por financiación ilegal de Vox",
+      "verdict": "enganoso",
+      "summary": "No hay ninguna denuncia contra Abascal. Lo que hizo el Tribunal de Cuentas el 2 de diciembre fue no emitir opinión sobre las cuentas de Vox de 2021 y 2022 porque el partido no le entregó toda la documentación. Según Verificat, eso podría ser una infracción leve, con multa.",
+      "facts": [
+        "El mensaje circuló en Instagram tras el 29N, con más de 98.000 «me gusta», según Verificat. Añadía que era la primera vez que el Tribunal «suspendía» al partido que iba a gobernar.",
+        "El Tribunal de Cuentas aprobó el 2 de diciembre su informe sobre las cuentas de los partidos de 2021 y 2022. Sobre Vox y el PDeCAT dice que no puede opinar porque no obtuvo pruebas suficientes y adecuadas: no lo hizo con ningún otro partido.",
+        "A Vox le faltaron documentos sobre compras y obras de sedes, el inventario de material promocional, el origen del efectivo cobrado en actos y diferencias en su cuenta bancaria principal. Vox presentó alegaciones y el Tribunal no las aceptó.",
+        "Según Verificat, no entregar esa documentación podría ser una infracción leve de la ley de financiación de partidos (artículo 19), con multas de 5.000 a 10.000 euros. No es una acusación de financiación ilegal ni una denuncia contra Abascal.",
+        "El Tribunal Supremo ya anuló una sanción de 860.000 euros que el Tribunal de Cuentas había puesto a Vox por ingresos de actividades promocionales de 2018 a 2020, porque carecía de base probatoria."
+      ],
+      "date": "2026-12-07",
+      "topics": [
+        "economia"
+      ],
+      "about": [
+        "Vox"
+      ],
+      "keywords": [
+        "tribunal de cuentas",
+        "abascal",
+        "vox",
+        "denuncia",
+        "denunciado",
+        "financiacion ilegal",
+        "financiacion",
+        "cuentas",
+        "cuentas de vox",
+        "suspende",
+        "suspendido",
+        "multa",
+        "sancion",
+        "dinero",
+        "caja b",
+        "informe",
+        "fiscalizacion"
+      ],
+      "sources": [
+        {
+          "name": "Verificat: el Tribunal de Cuentas no ha denunciado a Abascal por financiación ilegal",
+          "url": "https://www.verificat.cat/tribunal-comptes-no-denuncia-abascal-financament-illegal/"
+        },
+        {
+          "name": "Euronews: el Tribunal de Cuentas no avala las cuentas de Vox por limitaciones para acceder a los datos",
+          "url": "https://es.euronews.com/2026/12/03/tribunal-cuentas-rechaza-cuentas-vox-limitaciones-acceder-datos"
+        },
+        {
+          "name": "Tribunal de Cuentas: informe de fiscalización de los partidos políticos (2021-2022)",
+          "url": "https://www.tcu.es/export/sites/portal/repositorio2/INFORME/2026/I1711.pdf"
+        },
+        {
+          "name": "BOE: Ley Orgánica 8/2007, de financiación de los partidos políticos",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-13022"
+        },
+        {
+          "name": "Poder Judicial: el Supremo anula una sanción de 860.000 euros del Tribunal de Cuentas a Vox",
+          "url": "https://www.poderjudicial.es/cgpj/en/Judiciary/Supreme-Court/Judicial-News/El-Tribunal-Supremo-anula-una-sancion-de-860-000-euros-del-Tribunal-de-Cuentas-a-VOX-porque-carece-de-base-probatoria"
+        }
+      ]
+    },
+    {
+      "id": "bono-cultural-296-millones-sin-controles",
+      "claim": "Un informe del Tribunal de Cuentas dice que el Bono Cultural Joven de Sánchez costó 296 millones y no tiene controles",
+      "verdict": "contexto",
+      "summary": "La cifra es correcta: 296,5 millones entre 2022 y 2024, incluidos 36,9 de gestión y publicidad. Pero el informe no dice que no haya controles, sino que los que hay «han resultado insuficientes» y que tienen deficiencias importantes.",
+      "facts": [
+        "El Pleno del Tribunal de Cuentas aprobó el informe el 22 de diciembre. Analiza el Bono Cultural Joven de 2022 a 2024, que gestiona el Ministerio de Cultura.",
+        "Coste: 296,5 millones de euros, de los que 36,9 millones fueron gastos de gestión y publicidad.",
+        "Uso: se ejecutó el 41,2% de lo previsto al principio. De los 374,28 millones concedidos a los jóvenes se gastaron 259,55 (el 69,35%). Uno de cada tres jóvenes con derecho no lo pidió, y el gasto medio fue de 277 euros.",
+        "Control: solo el 56% del gasto tiene soporte documental verificable, hay más de 116 millones en transacciones pendientes de conciliar y el 27% de quienes gastaron no aportó justificantes. También detecta compras de productos no subvencionables y beneficiarios que superaron el límite.",
+        "El Tribunal añade que el bono se puso en marcha sin diagnóstico ni objetivos medibles, y que el Ministerio no tiene indicadores para saber si ha mejorado el acceso a la cultura, por lo que no puede acreditarse su eficacia.",
+        "Maldita recogió el mensaje en la Buloteca el 24 de diciembre como caso abierto, todavía sin veredicto."
+      ],
+      "realData": {
+        "value": "296,5 millones (2022-2024); controles «insuficientes», no inexistentes",
+        "detail": "Incluye 36,9 millones de gestión y publicidad. Solo el 56% del gasto tiene soporte documental verificable.",
+        "source": "https://www.infobae.com/america/agencias/2026/12/23/el-tribunal-de-cuentas-advierte-de-la-limitada-utilizacion-del-bono-cultural-y-de-deficiencias-en-su-gestion-y-control/"
+      },
+      "date": "2026-12-23",
+      "topics": [
+        "cultura",
+        "economia"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "bono cultural",
+        "bono cultural joven",
+        "400 euros",
+        "tribunal de cuentas",
+        "informe",
+        "296 millones",
+        "controles",
+        "sin control",
+        "descontrol",
+        "jovenes",
+        "ministerio de cultura",
+        "sanchez",
+        "gobierno",
+        "psoe",
+        "dinero",
+        "despilfarro",
+        "justificantes"
+      ],
+      "sources": [
+        {
+          "name": "Infobae (Europa Press): el Tribunal de Cuentas advierte de la limitada utilización del Bono Cultural",
+          "url": "https://www.infobae.com/america/agencias/2026/12/23/el-tribunal-de-cuentas-advierte-de-la-limitada-utilizacion-del-bono-cultural-y-de-deficiencias-en-su-gestion-y-control/"
+        },
+        {
+          "name": "elDiario.es: varapalo del Tribunal de Cuentas al Bono Cultural Joven",
+          "url": "https://www.eldiario.es/cultura/varapalo-tribunal-cuentas-bono-cultural-joven-no-acreditarse-eficacia_1_13758057.html"
+        },
+        {
+          "name": "Maldita (Buloteca): el bono cultural costó 296 millones y carece de controles",
+          "url": "https://maldita.es/buloteca/claim/un-inform-del-tribunal-de-cuentas-senala-que-el-bono-cultural-de-pedro-sanchez-costo-296-millones-de-euros-y-carece-de-controles"
         }
       ]
     }
