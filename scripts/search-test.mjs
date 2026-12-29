@@ -133,6 +133,7 @@ const CASES = [
   ['feijoo dijo que se iba a cargar la ley de eutanasia', 'feijoo-eutanasia-derogacion-total', 1],
   ['el tribunal de cuentas ha denunciado a abascal por financiacion ilegal', 'tribunal-cuentas-denuncia-abascal-financiacion', 1],
   ['el bono cultural de sanchez costo 296 millones sin ningun control', 'bono-cultural-296-millones-sin-controles', 1],
+  ['ya ha salido la lista de ministros de pp y vox', 'organigrama-gobierno-pp-vox-inocentada', 1],
 ];
 
 let failed = 0;
