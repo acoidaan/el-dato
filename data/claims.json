@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -6923,6 +6923,59 @@
         {
           "name": "Maldita (Buloteca): el bono cultural costó 296 millones y carece de controles",
           "url": "https://maldita.es/buloteca/claim/un-inform-del-tribunal-de-cuentas-senala-que-el-bono-cultural-de-pedro-sanchez-costo-296-millones-de-euros-y-carece-de-controles"
+        }
+      ]
+    },
+    {
+      "id": "organigrama-gobierno-pp-vox-inocentada",
+      "claim": "Este es el organigrama del nuevo Gobierno de PP y Vox, «Prioridad España»",
+      "verdict": "falso",
+      "summary": "La imagen, que reparte ministerios entre PP y Vox, es una inocentada del 28 de diciembre, según Maldita, que atribuye la broma a electomanía. No hay ningún reparto de carteras anunciado: a 29 de diciembre PP y Vox siguen negociando y Vox no ha dicho si entrará en el Gobierno.",
+      "facts": [
+        "Maldita la calificó de falsa el 28 de diciembre, Día de los Inocentes: el supuesto organigrama «no es real, es una inocentada» y procede de una publicación de electomanía.",
+        "Ese mismo día circularon otras bromas parecidas, como un reparto ficticio de carteras en un Gobierno de Feijóo publicado por Madridiario o un falso comunicado de Feijóo anunciando una coalición con el PSOE.",
+        "Situación real, según Europa Press: el Rey cierra el 29 de diciembre la ronda de consultas con Vox, PSOE y PP. Vox garantiza su apoyo a la investidura de Feijóo, pero PP y Vox todavía negocian el acuerdo programático y Vox no ha aclarado si formará parte del Gobierno.",
+        "Tampoco hay fecha de investidura: la fijará la presidenta del Congreso, Cayetana Álvarez de Toledo, y el PP aspira a que sea la semana del 11 de enero."
+      ],
+      "date": "2026-12-28",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "PP",
+        "Vox"
+      ],
+      "keywords": [
+        "organigrama",
+        "nuevo gobierno",
+        "ministros",
+        "ministerios",
+        "lista de ministros",
+        "reparto de carteras",
+        "carteras",
+        "prioridad españa",
+        "inocentada",
+        "inocentes",
+        "28 de diciembre",
+        "electomania",
+        "feijoo",
+        "abascal",
+        "gobierno de coalicion",
+        "pp",
+        "vox"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: este «organigrama del nuevo Gobierno» es falso, es una inocentada",
+          "url": "https://maldita.es/desinfo/20261228/esta-imagen-muestra-el-organigrama-del-nuevo-gobierno/"
+        },
+        {
+          "name": "Infobae (Europa Press): el Rey cierra con Abascal, Armengol y Feijóo la ronda de consultas",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/29/el-rey-cierra-con-abascal-armengol-y-feijoo-la-ronda-de-consultas-previa-a-la-investidura/"
+        },
+        {
+          "name": "El Diario de Madrid: las inocentadas del 28 de diciembre",
+          "url": "https://www.eldiariodemadrid.es/sociedad/vinicius-barca-ayuso-ministra-metro-asientos-inocentadas-que-han-sorprendido-28-diciembre/20261228172032150326.html"
         }
       ]
     }
