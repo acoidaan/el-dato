@@ -358,8 +358,26 @@
       "title": "Ronda de consultas del Rey",
       "text": "El Rey recibe en la Zarzuela a nueve líderes: el lunes 28, a UPN, Coalición Canaria, Primero Canarias, PNV, Front Valencià y Frente Amplio; el martes 29, a Vox, PSOE y PP. ERC, Junts, EH Bildu, BNG y Adelante Andalucía no acuden.",
       "claims": [],
-      "source": "https://www.elespanol.com/espana/politica/20261228/cristina-ibarrola-feijoo-lideres-acuden-ronda-consultas-rey-daran-planton/1003744508173_0.html",
-      "upcoming": true
+      "source": "https://www.elespanol.com/espana/politica/20261228/cristina-ibarrola-feijoo-lideres-acuden-ronda-consultas-rey-daran-planton/1003744508173_0.html"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "El Supremo valida el resultado de Melilla",
+      "text": "La Sala de lo Contencioso-Administrativo del Tribunal Supremo desestima el recurso de Vox contra la elección en Melilla y declara válida la proclamación del diputado y los senadores del PSOE. Solo cabe recurso de amparo ante el Constitucional.",
+      "claims": [
+        "melilla-compra-votos-75-euros",
+        "melilla-marruecos-frontera"
+      ],
+      "source": "https://www.publico.es/politica/tribunales/supremo-rechaza-recurso-vox-resultados-29n-melilla.html"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "El Rey propone a Feijóo como candidato a la investidura",
+      "text": "Tras dos días de consultas, Felipe VI propone a Alberto Núñez Feijóo. Vox y UPN anuncian su apoyo: con el PP suman 186 escaños. La fecha del debate la fija la presidenta del Congreso; Feijóo se ofrece para la semana del 11 de enero. PP y Vox siguen negociando el acuerdo programático.",
+      "claims": [
+        "moncloa-cajas"
+      ],
+      "source": "https://www.infobae.com/espana/agencias/2026/12/29/el-rey-propone-a-feijoo-que-se-someta-al-debate-de-investidura-para-ser-designado-presidente-del-gobierno/"
     }
   ]
 }
