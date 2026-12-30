@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -2709,7 +2709,8 @@
       "verdict": "abierto",
       "summary": "Circula en un reel de Instagram con el texto «el Gobierno de España comienza la mudanza». Maldita lo tiene como caso abierto, todavía sin investigar. Sánchez sigue en funciones hasta que haya un nuevo presidente investido.",
       "facts": [
-        "Según el calendario oficial, las Cortes se constituyen el 23 de diciembre y la investidura no llegaría antes de la segunda mitad de enero."
+        "Según el calendario oficial, las Cortes se constituyen el 23 de diciembre y la investidura no llegaría antes de la segunda mitad de enero.",
+        "29 de diciembre: tras la ronda de consultas, el Rey propuso a Feijóo como candidato a la investidura, según Europa Press. Aún no hay fecha para el debate: la fija la presidenta del Congreso. Feijóo se ha ofrecido para la semana del 11 de enero y cuenta con PP, Vox y UPN (186 escaños). Hasta que un nuevo presidente tome posesión, Sánchez sigue en funciones."
       ],
       "date": "2026-11-30",
       "topics": [
@@ -2735,6 +2736,14 @@
         {
           "name": "elDiario.es: plazos de la investidura",
           "url": "https://www.eldiario.es/politica/plazos-hay-investidura-feijoo-negociaciones-son-fechas-clave_1_13704539.html"
+        },
+        {
+          "name": "Infobae (Europa Press): el Rey propone a Feijóo como candidato a la investidura",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/29/el-rey-propone-a-feijoo-que-se-someta-al-debate-de-investidura-para-ser-designado-presidente-del-gobierno/"
+        },
+        {
+          "name": "Última Hora: Feijóo plantea su investidura la semana del 11 de enero",
+          "url": "https://www.ultimahora.es/noticias/nacional/2026/12/29/2779039/feijoo-pone-fecha-investidura-abrira-ronda-partidos-puerta-esta-abierta.html"
         }
       ]
     },
@@ -2857,7 +2866,7 @@
       "id": "melilla-marruecos-frontera",
       "claim": "Marruecos facilitó el cruce de votantes a Melilla, donde el PSOE logró un histórico 50%",
       "verdict": "contexto",
-      "summary": "El PSOE sacó el 50,01% en Melilla y recuperó el escaño por primera vez desde 1993. Que Marruecos facilitara el paso lo dice el presidente de Melilla, Juan José Imbroda (PP), autor de la frase «entraron, votaron y se fueron», y lo recogen medios citando fuentes sin nombre: más policía marroquí ordenando el tráfico y casi sin colas en la frontera. No hay datos oficiales de cruces ni ninguna denuncia, la Junta Electoral de Melilla rechazó el 6 de diciembre las reclamaciones de PP y Vox (y la Junta Electoral Central confirmó el rechazo el 11 de diciembre), Interior niega que la policía tenga abierta una investigación, y cruzar la frontera para votar es legal para quien está inscrito en el censo de Melilla.",
+      "summary": "El PSOE sacó el 50,01% en Melilla y recuperó el escaño por primera vez desde 1993. Que Marruecos facilitara el paso lo dice el presidente de Melilla, Juan José Imbroda (PP), autor de la frase «entraron, votaron y se fueron», y lo recogen medios citando fuentes sin nombre: más policía marroquí ordenando el tráfico y casi sin colas en la frontera. No hay datos oficiales de cruces ni ninguna denuncia, la Junta Electoral de Melilla rechazó el 6 de diciembre las reclamaciones de PP y Vox, la Junta Electoral Central confirmó el rechazo el 11 de diciembre y el Tribunal Supremo desestimó el 29 de diciembre el recurso de Vox, Interior niega que la policía tenga abierta una investigación, y cruzar la frontera para votar es legal para quien está inscrito en el censo de Melilla.",
       "facts": [
         "Resultado del 29N en Melilla: PSOE 19.990 votos (50,01%), PP 15.308 (38,29%) y Vox 3.681 (9,20%). En 2023 el PSOE sacó 6.943 votos (alrededor del 25%) y el PP 13.446 (49,16%).",
         "Coalición por Melilla, que en 2023 se presentó por separado, no se presentó esta vez y pidió el voto para el PSOE.",
@@ -2875,7 +2884,8 @@
         "6 de diciembre: Feijóo dijo en una conversación informal con periodistas en el Congreso que ni el resultado ni la participación en Melilla fueron «normales», que hubo mesas con un 98% de participación y que personas llegadas de Marruecos votaron «en masa» con la frontera «abierta», y pidió una investigación. No identificó esas mesas ni aportó datos; no hemos encontrado datos publicados de participación por mesa que permitan comprobar el 98%. La participación del conjunto de Melilla fue del 70,61%.",
         "La portavoz del PP en el Congreso, Ester Muñoz, dijo en Telemadrid que las «primeras investigaciones» apuntan a personas con doble nacionalidad que cobran el ingreso mínimo vital y viven fuera de España. No precisó qué investigaciones ni aportó datos.",
         "Ese mismo día la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por considerar insuficientes los datos aportados. La delegada del Gobierno y líder del PSOE en Melilla, Sabrina Moh, negó la compra de votos y acusó a PP y Vox de cuestionar el sistema cuando los resultados no les favorecen.",
-        "11 de diciembre: la Junta Electoral Central rechazó por unanimidad los recursos de PP y Vox para repetir la votación en Melilla por no ver indicios suficientes de fraude, y rechazó las comprobaciones que pedía Vox, entre ellas si residentes en Marruecos votaron en mesas de la ciudad. Esa comprobación queda, si la piden, para los tribunales."
+        "11 de diciembre: la Junta Electoral Central rechazó por unanimidad los recursos de PP y Vox para repetir la votación en Melilla por no ver indicios suficientes de fraude, y rechazó las comprobaciones que pedía Vox, entre ellas si residentes en Marruecos votaron en mesas de la ciudad. Esa comprobación queda, si la piden, para los tribunales.",
+        "29 de diciembre: el Tribunal Supremo desestimó el recurso contencioso-electoral de Vox, que alegaba que votaron personas que no residen en Melilla, y declaró válida la proclamación de los electos. Según Público, no ve un «indicio objetivo suficiente» de que se alterara el resultado. Solo cabe recurso de amparo ante el Constitucional."
       ],
       "realData": {
         "value": "50,01%",
@@ -2953,6 +2963,10 @@
         {
           "name": "elDiario.es: la Junta Electoral Central rechaza por unanimidad repetir las elecciones en Melilla",
           "url": "https://www.eldiario.es/politica/junta-electoral-rechaza-unanimidad-recurso-vox-pp-repetir-elecciones-melilla_1_13730201.html"
+        },
+        {
+          "name": "Público: el Supremo rechaza el recurso de Vox sobre Melilla",
+          "url": "https://www.publico.es/politica/tribunales/supremo-rechaza-recurso-vox-resultados-29n-melilla.html"
         }
       ]
     },
@@ -3790,7 +3804,7 @@
       "id": "melilla-compra-votos-75-euros",
       "claim": "En Melilla hubo reparto de papeletas en las puertas de los colegios, votos pagados a 75 euros y vehículos nodriza para llevar votantes desde la frontera, con investigados de Coalición por Melilla trabajando para el PSOE",
       "verdict": "sin-pruebas",
-      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. Interior niega que la Policía o la Guardia Civil tengan abierta una investigación, y el 6 de diciembre la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por falta de datos suficientes y descartó repetir la votación; PP y Vox recurrieron, y el 11 de diciembre la Junta Electoral Central rechazó por unanimidad sus recursos por no ver indicios suficientes de fraude. El escaño queda para el PSOE salvo que un tribunal diga otra cosa: el 15 de diciembre Vox presentó un recurso contencioso-electoral para que el Tribunal Supremo anule la elección en Melilla, y la ley obliga al Supremo a notificar la sentencia como tarde el 5 de enero. Mientras tanto, el 17 de diciembre los electos del PSOE recogieron sus credenciales. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
+      "summary": "Los pagos de 75 euros, el reparto de papeletas y los vehículos «nodriza» los publica El Español citando a «fuentes de inteligencia» y a fuentes del PP sin nombre, sin testigos identificados, vídeos ni documentos. Interior niega que la Policía o la Guardia Civil tengan abierta una investigación, y el 6 de diciembre la Junta Electoral de Melilla rechazó las reclamaciones de PP y Vox por falta de datos suficientes y descartó repetir la votación; PP y Vox recurrieron, y el 11 de diciembre la Junta Electoral Central rechazó por unanimidad sus recursos por no ver indicios suficientes de fraude. Vox llevó el caso al Tribunal Supremo, que el 29 de diciembre desestimó su recurso: no ve «indicio objetivo suficiente» de que el resultado se alterara y declara válida la proclamación de los electos del PSOE por Melilla. Solo queda el recurso de amparo ante el Constitucional. Sí están documentados la causa de 2023 y que al menos un investigado en ella colaboró en la campaña del PSOE.",
       "facts": [
         "La causa de 2023 existe: la Operación Santiago-Rusadir investiga a 51 personas por compra de votos por correo en las municipales de 2023, con informes de la UDEF en un juzgado de Melilla. Sigue en instrucción, sin juicio. Coalición por Melilla (CpM) está en una de sus seis piezas.",
         "El Español identifica por sus iniciales a uno de esos investigados, que aparece en una imagen del PSOE de Melilla agradeciendo su ayuda en la campaña. Que fueran «hasta tres», y que la policía los vigilara el día de la votación, solo lo dicen fuentes anónimas.",
@@ -3812,7 +3826,8 @@
         "15 de diciembre: Vox presentó un recurso contencioso-electoral, a través de la Junta Electoral de Melilla, para que lo resuelva el Tribunal Supremo. Pide anular la elección al Congreso y al Senado en Melilla o, si no, la votación en cinco mesas concretas (05-003-A, B y C y 05-006-A y B) y otras de los distritos 4 y 5, además de los cinco votos recalificados en el escrutinio. Alega la participación de personas que no residirían en Melilla, la subida del PSOE y los casos anteriores de compra de votos en la ciudad, y pide al tribunal que compruebe el censo y los votos. No aporta pruebas nuevas conocidas sobre los pagos. Según la información publicada ese día, ni el PSOE ni el PP se habían pronunciado sobre el recurso.",
         "17 de diciembre: los tres electos del PSOE por Melilla (el diputado Riduan Moh y los senadores Lucía Rubio y Manuel García) recogieron sus credenciales en la Junta Electoral de Zona mientras sigue pendiente el recurso de Vox ante el Supremo. El PP, por su parte, dice que irá «en las próximas semanas» a los juzgados ordinarios con una denuncia por presunto fraude electoral.",
         "19 de diciembre: la Sala de lo Contencioso-Administrativo del Supremo dio a la Fiscalía cuatro días improrrogables para alegar sobre el recurso de Vox; después puede abrir un periodo de prueba de hasta cinco días. Ni el PP ni el PSOE se personaron en plazo. Según la ley electoral (artículo 114), la sentencia debe notificarse como tarde el 5 de enero; contra ella solo cabe recurso de amparo ante el Constitucional, que se presenta en tres días y se resuelve en quince.",
-        "11 de diciembre: también circula un vídeo de «jóvenes marroquíes» que dicen en laSexta que les pagaron 50 euros por empadronarse en Melilla y votar al PSOE. Está hecho con inteligencia artificial: ver la ficha melilla-video-ia-marroquies-50-euros."
+        "11 de diciembre: también circula un vídeo de «jóvenes marroquíes» que dicen en laSexta que les pagaron 50 euros por empadronarse en Melilla y votar al PSOE. Está hecho con inteligencia artificial: ver la ficha melilla-video-ia-marroquies-50-euros.",
+        "29 de diciembre: la Sección Cuarta de la Sala de lo Contencioso-Administrativo del Supremo desestimó el recurso de Vox y declaró válida la proclamación del diputado y los senadores electos por Melilla. Según Público, la sentencia dice que no hay un «indicio objetivo suficiente» que cree una duda razonable sobre una alteración del resultado. No cabe recurso ordinario ni extraordinario, pero sí de amparo ante el Tribunal Constitucional. Abascal dijo que acata la sentencia."
       ],
       "realData": {
         "value": "4.781 votos",
@@ -3953,6 +3968,14 @@
         {
           "name": "El Faro de Melilla: el Supremo resolverá antes de Reyes",
           "url": "https://elfarodemelilla.es/el-supremo-resolvera-antes-de-reyes-si-se-anulan-las-elecciones-del-29n-en-melilla/"
+        },
+        {
+          "name": "Público: el Supremo rechaza el recurso de Vox sobre Melilla",
+          "url": "https://www.publico.es/politica/tribunales/supremo-rechaza-recurso-vox-resultados-29n-melilla.html"
+        },
+        {
+          "name": "El Español: el Supremo valida la proclamación de los electos por Melilla",
+          "url": "https://www.elespanol.com/espana/tribunales/20261229/tribunal-supremo-rechaza-recurso-electoral-vox-resultado-melilla/1003744509867_0.html"
         }
       ]
     },
@@ -6976,6 +6999,50 @@
         {
           "name": "El Diario de Madrid: las inocentadas del 28 de diciembre",
           "url": "https://www.eldiariodemadrid.es/sociedad/vinicius-barca-ayuso-ministra-metro-asientos-inocentadas-que-han-sorprendido-28-diciembre/20261228172032150326.html"
+        }
+      ]
+    },
+    {
+      "id": "cayetana-padre-videla-foto",
+      "claim": "Esta foto muestra al padre de Cayetana Álvarez de Toledo, la presidenta del Congreso, junto al dictador argentino Jorge Rafael Videla",
+      "verdict": "falso",
+      "summary": "El hombre que aparece junto a Videla no es el padre de Álvarez de Toledo, sino Patricio Peralta Ramos, exdirector del diario argentino La Razón y pariente de la familia materna de la presidenta del Congreso, según Maldita. La foto es de 1978, de la inauguración de la planta de Papel Prensa.",
+      "facts": [
+        "Según Maldita, la imagen empezó a circular a finales de diciembre, después de que Álvarez de Toledo fuera elegida presidenta del Congreso el 23 de diciembre.",
+        "La foto es del 27 de septiembre de 1978, según el fotógrafo argentino Hugo Banegas, y corresponde a la inauguración de la imprenta de Papel Prensa, la empresa que suministraba papel a los periódicos argentinos.",
+        "Maldita identifica al hombre como Patricio Peralta Ramos, director de La Razón entre 1972 y 1986, a partir de un vídeo de la televisión pública argentina en el que asiste a ese acto. Según Vanity Fair, era pariente de la familia materna de Álvarez de Toledo. Murió en 2010.",
+        "El padre de Álvarez de Toledo fue Juan Illán Álvarez de Toledo y Giraud, marqués de Casa Fuerte, que murió en 2012. Maldita compara su aspecto con el del hombre de la foto y concluye que no es él.",
+        "La justicia argentina investigó desde 2010 la compra de Papel Prensa durante la dictadura. Una sentencia de 2016 no dio por probada la relación con delitos de lesa humanidad y en 2017 se sobreseyó a los directivos de Clarín y La Nación; Peralta Ramos murió sin llegar a declarar.",
+        "Maldita escribió a Álvarez de Toledo el 28 de diciembre y no había recibido respuesta al publicar."
+      ],
+      "date": "2026-12-29",
+      "topics": [
+        "resultados"
+      ],
+      "about": [
+        "PP"
+      ],
+      "keywords": [
+        "cayetana",
+        "alvarez de toledo",
+        "cayetana alvarez de toledo",
+        "presidenta del congreso",
+        "padre",
+        "videla",
+        "dictador",
+        "argentina",
+        "dictadura argentina",
+        "foto",
+        "imagen",
+        "peralta ramos",
+        "papel prensa",
+        "marques de casa fuerte",
+        "marquesa"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: no es el padre de Cayetana Álvarez de Toledo con Videla",
+          "url": "https://maldita.es/desinfo/20261229/esta-imagen-muestra-al-padre-de-cayetana-alvarez-de-toledo-junto-al-dictador-argentino-jorge-rafael-videla/"
         }
       ]
     }

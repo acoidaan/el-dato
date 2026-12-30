@@ -134,6 +134,8 @@ const CASES = [
   ['el tribunal de cuentas ha denunciado a abascal por financiacion ilegal', 'tribunal-cuentas-denuncia-abascal-financiacion', 1],
   ['el bono cultural de sanchez costo 296 millones sin ningun control', 'bono-cultural-296-millones-sin-controles', 1],
   ['ya ha salido la lista de ministros de pp y vox', 'organigrama-gobierno-pp-vox-inocentada', 1],
+  ['la foto del padre de cayetana con videla', 'cayetana-padre-videla-foto', 1],
+  ['el supremo ha dicho que lo de melilla es valido', 'melilla-compra-votos-75-euros', 2],
 ];
 
 let failed = 0;
