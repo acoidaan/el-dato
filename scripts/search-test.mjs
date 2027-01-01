@@ -136,6 +136,9 @@ const CASES = [
   ['ya ha salido la lista de ministros de pp y vox', 'organigrama-gobierno-pp-vox-inocentada', 1],
   ['la foto del padre de cayetana con videla', 'cayetana-padre-videla-foto', 1],
   ['el supremo ha dicho que lo de melilla es valido', 'melilla-compra-votos-75-euros', 2],
+  ['moncloa se ha gastado 645 millones en propaganda de sanchez', 'moncloa-645-millones-publicidad', 1],
+  ['vox lo financian los terroristas iranies del mek', 'vox-financiado-mek', 1],
+  ['cuando es la investidura de feijoo', 'moncloa-cajas', 3],
 ];
 
 let failed = 0;

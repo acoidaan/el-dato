@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "claims": [
     {
       "id": "retroceso-derechos",
@@ -2710,7 +2710,8 @@
       "summary": "Circula en un reel de Instagram con el texto «el Gobierno de España comienza la mudanza». Maldita lo tiene como caso abierto, todavía sin investigar. Sánchez sigue en funciones hasta que haya un nuevo presidente investido.",
       "facts": [
         "Según el calendario oficial, las Cortes se constituyen el 23 de diciembre y la investidura no llegaría antes de la segunda mitad de enero.",
-        "29 de diciembre: tras la ronda de consultas, el Rey propuso a Feijóo como candidato a la investidura, según Europa Press. Aún no hay fecha para el debate: la fija la presidenta del Congreso. Feijóo se ha ofrecido para la semana del 11 de enero y cuenta con PP, Vox y UPN (186 escaños). Hasta que un nuevo presidente tome posesión, Sánchez sigue en funciones."
+        "29 de diciembre: tras la ronda de consultas, el Rey propuso a Feijóo como candidato a la investidura, según Europa Press. Cuenta con PP, Vox y UPN (186 escaños). Hasta que un nuevo presidente tome posesión, Sánchez sigue en funciones.",
+        "Ese mismo 29 de diciembre la presidenta del Congreso, Cayetana Álvarez de Toledo, convocó el debate de investidura para el 12 y 13 de enero, según Público."
       ],
       "date": "2026-11-30",
       "topics": [
@@ -2726,7 +2727,11 @@
         "sanchez se va",
         "sacan cajas",
         "gobierno en funciones",
-        "se van de moncloa"
+        "se van de moncloa",
+        "investidura",
+        "fecha investidura",
+        "investidura de feijoo",
+        "nuevo gobierno"
       ],
       "sources": [
         {
@@ -2744,6 +2749,10 @@
         {
           "name": "Última Hora: Feijóo plantea su investidura la semana del 11 de enero",
           "url": "https://www.ultimahora.es/noticias/nacional/2026/12/29/2779039/feijoo-pone-fecha-investidura-abrira-ronda-partidos-puerta-esta-abierta.html"
+        },
+        {
+          "name": "Público: el debate de investidura será el 12 y 13 de enero",
+          "url": "https://www.publico.es/politica/debate-investidura-feijoo-sera-dias-12-13-enero.html"
         }
       ]
     },
@@ -7043,6 +7052,131 @@
         {
           "name": "Maldita: no es el padre de Cayetana Álvarez de Toledo con Videla",
           "url": "https://maldita.es/desinfo/20261229/esta-imagen-muestra-al-padre-de-cayetana-alvarez-de-toledo-junto-al-dictador-argentino-jorge-rafael-videla/"
+        }
+      ]
+    },
+    {
+      "id": "moncloa-645-millones-publicidad",
+      "claim": "La Moncloa se ha gastado 645 millones en ensalzar a Sánchez",
+      "verdict": "enganoso",
+      "summary": "La cifra sale de sumar lo que gastó toda la Administración General del Estado en campañas institucionales desde 2018 (unos 489 millones, según los informes oficiales) con los 155,6 millones que el plan de 2026 prevé gastar, que todavía no es gasto realizado. Son campañas de todos los ministerios, no de la Moncloa, y el gasto real suele quedarse muy por debajo de lo planificado.",
+      "facts": [
+        "La cifra la publicó Vozpópuli el 27 de diciembre y la recoge el propio artículo como suma de 489,26 millones ejecutados entre 2018 y 2025 y 155,6 millones previstos para 2026. Maldita la tiene como caso abierto en la Buloteca.",
+        "Gasto ejecutado en campañas institucionales, según la Comisión de Publicidad y Comunicación Institucional: 21,5 millones en 2018, 25,9 en 2019, 47,9 en 2020, 42,6 en 2021, 102,6 en 2022, 90,4 en 2023, 70,4 en 2024 y 88,1 en 2025. Suman 489,3 millones.",
+        "El Plan de 2026 prevé 124 campañas por 155,6 millones. Los ministerios con más presupuesto son Transición Ecológica (17,1 millones), Igualdad (14,2) y Agricultura (12,1).",
+        "Lo planificado no suele gastarse entero: en 2025 el plan era de 161,2 millones y se ejecutaron 88,1; en 2024, 138,3 previstos y 70,4 ejecutados.",
+        "Los informes son de toda la Administración General del Estado (ministerios y organismos), no de la Presidencia del Gobierno. Los publica la Secretaría de Estado de Comunicación, que depende de la Moncloa.",
+        "Para comparar, según la misma serie oficial: 269,5 millones ejecutados en 2007, 134,5 en 2008 y 19,8 en 2012 y 2013.",
+        "Que esas campañas sirvan para «ensalzar» al presidente es una valoración: los informes oficiales clasifican las campañas por ministerio y objetivo, no por ese criterio."
+      ],
+      "realData": {
+        "value": "489,3 millones gastados (2018-2025) + 155,6 previstos en 2026",
+        "detail": "Gasto ejecutado en campañas institucionales de toda la Administración General del Estado entre 2018 y 2025, según los informes anuales de la Comisión de Publicidad y Comunicación Institucional. Los 155,6 millones de 2026 son lo planificado, no lo gastado. Con ellos, 644,9 millones.",
+        "source": "https://www.lamoncloa.gob.es/serviciosdeprensa/cpci/Documents/Evolucion_planes_e_informes_2024.pdf"
+      },
+      "date": "2026-12-27",
+      "topics": [
+        "economia"
+      ],
+      "about": [
+        "PSOE"
+      ],
+      "keywords": [
+        "645 millones",
+        "645",
+        "moncloa",
+        "publicidad",
+        "publicidad institucional",
+        "propaganda",
+        "campanas",
+        "autobombo",
+        "ensalzar",
+        "sanchez",
+        "anuncios",
+        "gasto en publicidad",
+        "medios",
+        "comunicacion institucional"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: caso abierto en la Buloteca",
+          "url": "https://maldita.es/buloteca/claim/moncloa-se-ha-gastado-645-millones-en-ensalzar-a-sanchez"
+        },
+        {
+          "name": "Vozpópuli: de dónde sale la cifra de 645 millones",
+          "url": "https://www.vozpopuli.com/espana/politica/moncloa-cierra-la-mayor-maquina-de-propaganda-de-la-democracia-con-645-millones-gastados-para-ensalzar-a-sanchez.html"
+        },
+        {
+          "name": "La Moncloa: evolución de planes e informes de publicidad institucional",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/cpci/Documents/Evolucion_planes_e_informes_2024.pdf"
+        },
+        {
+          "name": "La Moncloa: informe de publicidad institucional 2025",
+          "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/cpci/Documents/Informe%202025.pdf"
+        },
+        {
+          "name": "Portal de Transparencia: Plan de publicidad institucional 2026",
+          "url": "https://transparencia.gob.es/content/dam/transparencia_home/publicidadactiva/planificacion/planes-comunicacion-institucional/Plan2026.pdf"
+        }
+      ]
+    },
+    {
+      "id": "vox-financiado-mek",
+      "claim": "Vox está financiado por el MEK, un grupo terrorista iraní que actúa al servicio de EEUU e Israel",
+      "verdict": "contexto",
+      "summary": "Está documentado que Vox recibió dinero de simpatizantes del exilio iraní del CNRI (el entorno del MEK) en su fundación, entre 2013 y las europeas de 2014, y que el partido lo reconoció en 2019. Las fuentes consultadas no recogen financiación de ese grupo en la actualidad. El grupo estuvo en la lista de organizaciones terroristas de EEUU hasta 2012. Que actúe «al servicio» de otros países es una valoración que no se verifica aquí.",
+      "facts": [
+        "El País informó en enero de 2019, según EFE, de que casi un millón de euros procedente de transferencias de seguidores del Consejo Nacional de la Resistencia de Irán (CNRI) llegó a Vox desde su creación en 2013 hasta las europeas de 2014. Se usó para la sede, los salarios (entre ellos el de Abascal, entonces secretario general) y el material de oficina.",
+        "Según elDiario.es, Vox reconoció en 2019 donaciones de ese entorno por 800.000 euros, el 80% de lo que recibió en donaciones para las europeas de 2014. No fue sancionado por ello.",
+        "El CNRI es el nombre que adoptó la organización de los Muyahidines del Pueblo de Irán (MEK), según elDiario.es. Según EFE, el grupo tuvo un brazo armado y figuró en la lista de organizaciones terroristas de EEUU hasta 2012.",
+        "El artículo de elDiario.es de diciembre de 2026 repasa esa financiación de 2014 y no informa de pagos del MEK en la actualidad. Sí cita un préstamo de un banco húngaro en 2023.",
+        "La frase circula desde mediados de diciembre, en plena investigación de la Fiscalía Europea sobre el uso de fondos del Parlamento Europeo por la delegación de Vox. Maldita la tiene como caso abierto en la Buloteca."
+      ],
+      "realData": {
+        "value": "800.000 euros reconocidos (casi un millón según El País), entre 2013 y 2014",
+        "detail": "Donaciones de simpatizantes del CNRI al nacer Vox y para las europeas de 2014, reconocidas por el partido en 2019. Las fuentes no recogen financiación de ese grupo después.",
+        "source": "https://eldiario.es/politica/fondos-iran-traspasos-disenso-cuentas-opacas-buxade-sospechosa-relacion-vox-dinero-publico_1_13745954.html"
+      },
+      "date": "2026-12-17",
+      "topics": [
+        "economia"
+      ],
+      "about": [
+        "Vox"
+      ],
+      "keywords": [
+        "mek",
+        "cnri",
+        "iran",
+        "irani",
+        "exilio irani",
+        "muyahidines",
+        "financiado",
+        "financiacion",
+        "dinero",
+        "terrorista",
+        "grupo terrorista",
+        "israel",
+        "estados unidos",
+        "eeuu",
+        "vidal quadras",
+        "millon",
+        "800.000",
+        "europeas 2014",
+        "quien paga a vox"
+      ],
+      "sources": [
+        {
+          "name": "Maldita: caso abierto en la Buloteca",
+          "url": "https://maldita.es/buloteca/claim/el-partido-fascista-espanol-vox-esta-financiado-por-el-mek-un-grupo-terrorista-que-actua-como-proxy-de-estados-unidos-e-israel"
+        },
+        {
+          "name": "elDiario.es: los fondos de Irán y las cuentas de Vox",
+          "url": "https://eldiario.es/politica/fondos-iran-traspasos-disenso-cuentas-opacas-buxade-sospechosa-relacion-vox-dinero-publico_1_13745954.html"
+        },
+        {
+          "name": "Última Hora (EFE): Vox se fundó con un millón donado por el exilio iraní, según El País",
+          "url": "https://www.ultimahora.es/noticias/nacional/2019/01/21/1052201/vox-fundo-millon-euros-donado-por-exilio-irani-segun-pais.html"
         }
       ]
     }
